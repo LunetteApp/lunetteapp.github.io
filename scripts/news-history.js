@@ -65,6 +65,9 @@ function validateArticleHistory(history) {
         && !validISODate(record.event_first_published_at)) {
       throw new Error(`Article-history record has invalid event_first_published_at: ${canonicalURL}`);
     }
+    if (Object.hasOwn(record, "image_lookup_retry_after") && !validISODate(record.image_lookup_retry_after)) {
+      throw new Error(`Article-history record has invalid image_lookup_retry_after: ${canonicalURL}`);
+    }
     for (const flag of [
       "marketing",
       "off_topic",

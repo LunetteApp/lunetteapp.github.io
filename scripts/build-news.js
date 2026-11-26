@@ -294,7 +294,9 @@ const ARTICLE_METADATA_FETCH_CONCURRENCY = 8;
 // Fill in social images missing from the feed, reusing the previous news.json
 // before fetching an article page. Reading time is intentionally not estimated:
 // the title-only analysis pipeline does not read or retain full article text.
-async function attachArticleMetadata(items, existingNews, history, checkedAt, timeoutMs) {
+async function attachArticleMetadata(items, existingNews, history, checkedAt, timeoutMs, { fetchPage = fetchArticlePage } = {}) {
+  const needsImageLookup = (item, record) => !item.image
+    && !(Date.parse(record?.image_lookup_retry_after || "") > checkedAt.getTime());
   const cached = new Map();
   for (const item of Array.isArray(existingNews?.items) ? existingNews.items : []) {
     cached.set(canonicalNewsURL(item.url), item);
@@ -307,7 +309,9 @@ async function attachArticleMetadata(items, existingNews, history, checkedAt, ti
     if (!item.image && cachedItem?.image) {
       item.image = cachedItem.image;
     }
-    const needsImage = !item.image && record?.skip_image_lookup !== true;
+    // Old skip flags had no expiry, including flags written after timeouts.
+    // Retry those once and give every new failure a bounded cooldown.
+    const needsImage = needsImageLookup(item, record);
     if (needsImage) {
       toFetch.push(item);
     }
@@ -319,7 +323,7 @@ async function attachArticleMetadata(items, existingNews, history, checkedAt, ti
   }
 
   const missingImages = toFetch.filter((item) =>
-    !item.image && historyRecord(history, item.url)?.skip_image_lookup !== true
+    needsImageLookup(item, historyRecord(history, item.url))
   ).length;
   console.log(
     `Article metadata: fetching ${toFetch.length} page(s) with concurrency ${ARTICLE_METADATA_FETCH_CONCURRENCY}; missing images=${missingImages}`
@@ -333,19 +337,24 @@ async function attachArticleMetadata(items, existingNews, history, checkedAt, ti
       const item = toFetch[cursor];
       cursor += 1;
       const record = upsertHistoryRecord(history, item, checkedAt);
-      const needsImage = !item.image && record.skip_image_lookup !== true;
+      const needsImage = needsImageLookup(item, record);
 
       try {
-        const page = await fetchArticlePage(item.url, timeoutMs);
+        const page = await fetchPage(item.url, timeoutMs);
         if (needsImage) {
           const image = page ? absolutize(extractPageImage(page), item.url) : null;
           if (image) {
             item.image = image;
             delete record.skip_image_lookup;
+            delete record.image_lookup_retry_after;
             resolvedImages += 1;
             console.log(`  [image] resolved for ${item.url}`);
           } else {
-            record.skip_image_lookup = true;
+            if (page) record.skip_image_lookup = true;
+            else delete record.skip_image_lookup;
+            record.image_lookup_retry_after = new Date(
+              checkedAt.getTime() + (page ? 24 : 1) * 3600_000
+            ).toISOString();
             unresolvedImages += 1;
             console.warn(
               `  [image] missing for ${item.url} (page ${page ? "has no social image" : "unreachable"})`
@@ -354,7 +363,8 @@ async function attachArticleMetadata(items, existingNews, history, checkedAt, ti
         }
       } catch (error) {
         if (needsImage) {
-          record.skip_image_lookup = true;
+          delete record.skip_image_lookup;
+          record.image_lookup_retry_after = new Date(checkedAt.getTime() + 3600_000).toISOString();
           unresolvedImages += 1;
         }
         console.warn(`  [metadata] failed for ${item.url} - ${error?.message ?? error}`);
