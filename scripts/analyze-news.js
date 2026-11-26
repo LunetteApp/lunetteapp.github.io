@@ -697,6 +697,10 @@ function applyClusterGroups(articles, groups) {
   const previousClusters = new Map(
     articles.map((article) => [compactArticleID(article.url), article.cluster])
   );
+  const previousClusterCounts = new Map();
+  for (const cluster of previousClusters.values()) {
+    previousClusterCounts.set(cluster, (previousClusterCounts.get(cluster) ?? 0) + 1);
+  }
   // Assign groups first, reserving each id, so a singleton that seeded an
   // inherited id (a former cluster member the model left out this run) cannot
   // reuse it. Otherwise the group and that singleton would share one id, each
@@ -721,7 +725,12 @@ function applyClusterGroups(articles, groups) {
 
   for (const article of articles) {
     if (grouped.has(article)) continue;
-    const cluster = uniqueClusterID(singletonClusterID(article), usedClusters);
+    const previous = previousClusters.get(compactArticleID(article.url));
+    // A lone survivor is not evidence that the model split an old event. Keep
+    // its identity and historical age unless a returned group already owns it.
+    const preserve = typeof previous === "string" && previous.trim()
+      && previousClusterCounts.get(previous) === 1 && !usedClusters.has(previous);
+    const cluster = uniqueClusterID(preserve ? previous : singletonClusterID(article), usedClusters);
     usedClusters.add(cluster);
     article.cluster = cluster;
     article.cluster_main = true;

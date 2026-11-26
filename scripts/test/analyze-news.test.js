@@ -460,11 +460,37 @@ test("splitting an incorrect old cluster gives a distinct story its own date", (
     event_cluster_id: "incorrect-old-cluster",
     event_first_published_at: "2026-09-22T13:00:00.000Z"
   };
-  applyClusterGroups([articleItem], []);
+  // Two surviving members being split is evidence of a corrected grouping.
+  // A lone survivor instead needs to keep the event's established identity.
+  const other = article({ title: "The original announcement", url: "https://old.example/original",
+    published: "2026-09-22T13:00:00.000Z", cluster: "incorrect-old-cluster" });
+  applyClusterGroups([articleItem, other], []);
   normalizeEventNotifications([articleItem], new Date("2026-09-26T15:00:00.000Z"), history);
 
   assert.equal(articleItem.score_notif, 72);
   assert.equal(history.articles[articleItem.url].event_first_published_at, "2026-09-26T13:30:00.000Z");
+});
+
+test("a historical cluster reduced to one member preserves its id and original event age", () => {
+  const survivor = article({ title: "Later report", url: "https://example.com/survivor",
+    published: "2026-09-26T13:00:00.000Z", cluster: "established-event" });
+  survivor.score_notif = 75;
+  const history = historyFor([survivor]);
+  history.articles[survivor.url] = { event_cluster_id: "established-event",
+    event_first_published_at: "2026-09-22T13:00:00.000Z" };
+
+  applyClusterGroups([survivor], []);
+  normalizeEventNotifications([survivor], new Date("2026-09-26T15:00:00.000Z"), history);
+
+  assert.equal(survivor.cluster, "established-event");
+  assert.equal(survivor.cluster_main, true);
+  assert.equal(survivor.score_notif, 34);
+  assert.equal(history.articles[survivor.url].event_first_published_at, "2026-09-22T13:00:00.000Z");
+  // A new report arriving on a later run must still join this event identity.
+  const followup = article({ title: "Another report", url: "https://example.com/followup" });
+  const ids = [survivor, followup].map(item => compactArticleID(item.url));
+  applyClusterGroups([survivor, followup], [{ articleIDs: ids }]);
+  assert.deepEqual([survivor.cluster, followup.cluster], ["established-event", "established-event"]);
 });
 
 test("a member dropped from an inherited cluster does not become a second main", () => {
