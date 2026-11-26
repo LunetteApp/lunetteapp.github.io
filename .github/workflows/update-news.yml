@@ -25,6 +25,9 @@ jobs:
       # stories. New candidates stay outside the public feed until a later review.
       NEWS_SKIP_INFERENCE: ${{ vars.NEWS_SKIP_INFERENCE || 'false' }}
       NEWS_FORCE_RESCORING: ${{ inputs.force_rescoring && 'true' || 'false' }}
+      # Opt in after checking matching quality; forced rescoring always uses
+      # full context. No repository variable means existing production behavior.
+      NEWS_INCREMENTAL_ANALYSIS: ${{ vars.NEWS_INCREMENTAL_ANALYSIS || 'false' }}
       LLM_MODEL: ${{ vars.NEWS_LLM_MODEL || 'gpt-5.4' }}
       LLM_REASONING_EFFORT: ${{ vars.NEWS_LLM_REASONING_EFFORT || 'medium' }}
       # Rates come from scripts/llm-prices.js by model name. Set these variables
