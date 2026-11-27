@@ -51,6 +51,9 @@ jobs:
       - name: Install runtime dependencies
         run: npm ci
 
+      - name: Run news regression tests before fetching or paying for inference
+        run: node --test scripts/test/*.test.js
+
       - name: Ensure headless browsers are available
         shell: bash
         run: |
@@ -115,6 +118,12 @@ jobs:
           tar -xzf "$cli_dir/openai.tar.gz" -C "$cli_dir" openai
           echo "$cli_dir" >> "$GITHUB_PATH"
           "$cli_dir/openai" --version
+
+      - name: Verify pinned CLI against a local mock API
+        if: ${{ steps.news_delta.outputs.needs_inference == 'true' }}
+        env:
+          OPENAI_CLI_TEST_PATH: openai
+        run: node --test --test-name-pattern='pinned CLI' scripts/test/llm-provider.test.js
 
       - name: Analyse pending news with OpenAI CLI
         id: analyse_news

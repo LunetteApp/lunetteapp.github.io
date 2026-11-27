@@ -1,0 +1,36 @@
+name: News regression checks
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/*news*.yml"
+      - "package*.json"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/*news*.yml"
+      - "package*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: news-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - name: Test feed generation, analysis and publication without API calls
+        run: node --test scripts/test/*.test.js

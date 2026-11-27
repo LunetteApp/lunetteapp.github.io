@@ -27,8 +27,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Check the comparison runner without API calls
-        run: node --test scripts/test/news-test.test.js
+      - name: Run news regression tests without API calls
+        run: node --test scripts/test/*.test.js
 
       - name: Install OpenAI CLI
         shell: bash
@@ -42,6 +42,11 @@ jobs:
           echo "7c3e79d0a4254d4ae9039384fb2fb8920cddf53017541fe5463d9a61c50cfd4c  $cli_dir/openai.tar.gz" | sha256sum --check
           tar -xzf "$cli_dir/openai.tar.gz" -C "$cli_dir" openai
           echo "$cli_dir" >> "$GITHUB_PATH"
+
+      - name: Verify pinned CLI against a local mock API
+        env:
+          OPENAI_CLI_TEST_PATH: openai
+        run: node --test --test-name-pattern='pinned CLI' scripts/test/llm-provider.test.js
 
       - name: Evaluate GPT-5.4
         env:
