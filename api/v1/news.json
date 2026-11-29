@@ -1,6 +1,6 @@
 {
-  "content_hash": "1f39fb4c5a958fc98000002c87f3b68b015af0e1109955dcdad8045320a57f6e",
-  "last_updated": "2026-11-29T14:47:21.857Z",
+  "content_hash": "55ce72c7a45af81a5b59592ffe2c84b2611673bccd849fcc43e799d81c7c7d0a",
+  "last_updated": "2026-11-29T23:46:54.401Z",
   "premium": {
     "links": []
   },
@@ -9,20 +9,20 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-29T10:00:42.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-29T23:01:14.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.8,
+      "estimated_articles_per_day": 1.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-28T15:00:47.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
+      "estimated_articles_per_day": 3.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-29T10:35:03.000Z"
     },
@@ -58,7 +58,7 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-29T13:30:00.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-29T14:30:40.000Z"
     },
     {
@@ -113,35 +113,35 @@
     {
       "source_name": "Giornale degli Orologi",
       "lang": "it",
-      "estimated_articles_per_day": 0.5,
+      "estimated_articles_per_day": 0.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-27T10:00:00.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
       "lang": "it",
-      "estimated_articles_per_day": 0.8,
+      "estimated_articles_per_day": 0.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-27T18:41:05.000Z"
     },
     {
       "source_name": "Mr Montre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.7,
+      "estimated_articles_per_day": 0.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-27T06:30:00.000Z"
     },
     {
       "source_name": "Le Calibre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.1,
+      "estimated_articles_per_day": 0,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-01T15:45:11.000Z"
     },
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.1,
+      "estimated_articles_per_day": 1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-27T23:57:46.000Z"
     },
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "CIGA Design Unveils The Zodiac Year Of The Goat Regulator Tourbillon",
+      "url": "https://www.fratellowatches.com/ciga-design-unveils-the-zodiac-year-of-the-goat-regulator-tourbillon/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/%E8%B5%84%E6%BA%90-2-%E6%8B%B7%E8%B4%9D.jpg",
+      "peek_preview": "CIGA Design marks the approaching Chinese New Year with its first regulator tourbillon. The Year of the Goat joins the brand’s Zodiac collection and draws on the animal’s place in traditional Eastern blessings. This wat...",
+      "categories": [
+        "Topic of the Week",
+        "Watch Releases"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-29T23:01:14.000Z",
+      "score_quality": 74,
+      "score_notif": 63,
+      "cluster": "20261129-4c78d172c4d5",
+      "cluster_main": true
+    },
     {
       "title": "KNIS Kyoto introduces new KOKU model that takes marking the time literally",
       "url": "https://timeandtidewatches.com/knis-kyoto-introduces-new-koku-model-that-takes-marking-the-time-literally/",
@@ -894,7 +912,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Lex’s Best Watches Of 2026: Going To Extremes In Alphabetical Order",
@@ -1196,7 +1214,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Anoma A2, Twisting Cases To Turn Heads",
@@ -1211,7 +1229,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein (1950 -2026): A Eulogy",
@@ -1230,7 +1248,7 @@
       "score_quality": 75,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -1327,23 +1345,6 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-5e83e1c66db9",
-      "cluster_main": true
-    },
-    {
-      "title": "Fratello Talks: Sleeper Hits Of 2026",
-      "url": "https://www.fratellowatches.com/fratello-talks-sleeper-hits-of-2026/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Jaeger-LeCoultre-Reverso-Tribute-Duoface-Small-Seconds-43mm-Q3908410-12.jpg",
-      "peek_preview": "Every year, the watch industry brings a flood of new releases. A handful dominate the headlines, while plenty of other interesting watches receive less attention than they deserve. Sometimes, the most memorable releases...",
-      "categories": [
-        "Podcast"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T05:00:11.000Z",
-      "score_quality": 47,
-      "score_notif": 24,
-      "cluster": "20261126-c024e54efd48",
       "cluster_main": true
     },
     {
