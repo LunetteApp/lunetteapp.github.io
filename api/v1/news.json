@@ -1,6 +1,6 @@
 {
-  "content_hash": "060e9aa16a4af9f859d4075e6cd68a8e10cdd4a3e313715b611de585bfb885c5",
-  "last_updated": "2026-11-29T08:47:30.638Z",
+  "content_hash": "e5ab454123acb10919830d88017369ac3d14f1723e5fbcff5cbe295748ff9118",
+  "last_updated": "2026-11-29T10:46:58.980Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-29T06:00:34.000Z"
+      "estimated_articles_per_day": 3.7,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-29T10:00:42.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-28T15:00:33.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-29T10:35:03.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -176,6 +176,49 @@
   ],
   "items": [
     {
+      "title": "Buying Guide – Five Dive Watches Taking Things to the Extreme",
+      "url": "https://monochrome-watches.com/buying-guide-ultra-deep-dive-watches-oris-montblanc-delma-omega-rolex-specs-review-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2023/08/Oris-AquisPro-4000m-Calibre-400-Deep-Diver-watch-hands-on-7-600x237.jpg",
+      "peek_preview": "Just last week, we covered a series of deep-dive watches ranging from relatively accessible to luxury. Spanning a range of just under 1,000 bucks to just over 12,000 and from 500 meters to 3,000 meters, this week we’re...",
+      "categories": [
+        "Delma",
+        "Montblanc",
+        "Omega",
+        "Oris",
+        "Rolex",
+        "2026",
+        "Buying Guide",
+        "Dive Watches",
+        "Sports watch"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-29T10:35:03.000Z",
+      "score_quality": 60,
+      "score_notif": 24,
+      "cluster": "20261129-dc3430ef65b1",
+      "cluster_main": true
+    },
+    {
+      "title": "The Watch And The Wearer: Rosemary Arnold And Her Breitling Navitimer Cosmonaute",
+      "url": "https://www.fratellowatches.com/rosemary-arnold-and-her-breitling-navitimer-cosmonaute/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Resemary-Arnold-Cosmonaute-cover.jpg",
+      "peek_preview": "In this new Fratello series, we’ll explore the stories of people and their watches. In 1965, Rosemary Arnold became Australia’s first female helicopter pilot. For decades, a gold-plated Breitling Navitimer Cosmonaute ac...",
+      "categories": [
+        "Watch Talk",
+        "Breitling"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-29T10:00:42.000Z",
+      "score_quality": 76,
+      "score_notif": 31,
+      "cluster": "20261129-49f05529a4d4",
+      "cluster_main": true
+    },
+    {
       "title": "Watch Review: Two Points Of View About The Fossil Machine X1",
       "url": "https://www.ablogtowatch.com/watch-review-two-points-of-view-about-the-fossil-machine-x1/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/09/Fossil-Machine-X1-Watch-FEATURE-768x346.jpg",
@@ -212,7 +255,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Sunday Morning Showdown: Casio CMK-100 Vs. Citizen NJ0180",
@@ -344,7 +387,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Disco Fever: Atelier Wen Unveils The Ancestra Bǎishí For TimeForArt",
@@ -360,7 +403,7 @@
       "featured": false,
       "published_at": "2026-11-28T10:00:40.000Z",
       "score_quality": 78,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261128-ac7aa8b7db8b",
       "cluster_main": true
     },
@@ -807,7 +850,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Lex’s Best Watches Of 2026: Going To Extremes In Alphabetical Order",
@@ -995,8 +1038,8 @@
       "published_at": "2026-11-26T16:36:42.000Z",
       "score_quality": 70,
       "score_notif": 34,
-      "cluster": "20261125-46d3d11f8120",
-      "cluster_main": false
+      "cluster": "20261126-d75ee58db575",
+      "cluster_main": true
     },
     {
       "title": "Review: the Anoma A2",
@@ -1181,7 +1224,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing – Lebois & Co Expands its Heritage Chronograph Collection with Two New Editions",
@@ -1202,26 +1245,6 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261126-0cd0294b4402",
-      "cluster_main": true
-    },
-    {
-      "title": "News – In Memory of Alain Silberstein (1950-2026), The Singular Watch Designer",
-      "url": "https://monochrome-watches.com/in-memory-of-alain-silberstein-1950-2026-the-singular-watch-designer/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/11/In-Memory-of-Alain-Silberstein-French-watch-designer-1950-2026-600x237.jpg",
-      "peek_preview": "Alain Silberstein, born in 1950 in Paris, was one of the most distinctive and unconventional figures in contemporary independent watchmaking. An architect and interior designer by training, he brought a unique visual la...",
-      "categories": [
-        "Alain Silberstein",
-        "2026",
-        "Independent Watchmaking",
-        "News"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T09:25:40.000Z",
-      "score_quality": 88,
-      "score_notif": 34,
-      "cluster": "20261126-ba4ac11adc29",
       "cluster_main": true
     },
     {
@@ -1431,24 +1454,6 @@
       "cluster_main": true
     },
     {
-      "title": "The Unimatic × Massena Lab Ghost Collection Explores The Effectiveness Of Monochromatic Camouflage",
-      "url": "https://www.fratellowatches.com/unimatic-x-massena-lab-ghost-collection/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Unimatic_UT5-G-DS_Macro02-scaled.jpg",
-      "peek_preview": "Unimatic and Massena Lab have a history of making special limited-edition versions of the Italian brand’s popular watches. For their latest project, the two collaborators introduce the new Ghost collection. This Unimati...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-25T15:00:31.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261125-46d3d11f8120",
-      "cluster_main": true
-    },
-    {
       "title": "Il Breguet Classique Souscription Sposa il platino",
       "url": "https://www.watchinsanity.it/breguet-classique-souscription-platinum/",
       "image": "https://www.watchinsanity.it/wp-content/uploads/2026/11/Breguet_Classique_Souscription_Watch_Insanity_05-1024x682.jpg",
@@ -1524,7 +1529,7 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Talking Watches: With Brad Pitt And David Fincher",
@@ -1574,7 +1579,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Blaue Uhren 2026: 9 Shades of Blue",
@@ -1933,7 +1938,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "OraOrea Coriolis Pointer Date Review: What Happens When A Watch Journalist Makes A Watch?",
