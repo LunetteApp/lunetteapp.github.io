@@ -1,6 +1,6 @@
 {
-  "content_hash": "0b7ff4fb9bff61b4bb90ef36a49ba56d199812c337032462637983124150fd97",
-  "last_updated": "2026-11-30T10:48:02.840Z",
+  "content_hash": "d38d4eec760572938fac45b893d40484be97118da7ae728615a530ab8f608858",
+  "last_updated": "2026-11-30T11:47:51.165Z",
   "premium": {
     "links": []
   },
@@ -8,8 +8,8 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.6,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T10:00:54.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T10:00:18.000Z"
     },
     {
@@ -37,8 +37,8 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-24T13:47:42.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T11:03:19.000Z"
     },
     {
       "source_name": "Teddy Baldassarre",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T09:55:22.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "How Ming fixed the world timer’s 90-year-old problem | Real Review",
+      "url": "https://www.unpolishedwatches.com/p/how-ming-fixed-the-world-timers-90",
+      "image": "https://substackcdn.com/image/fetch/$s_!5oAx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F275271b5-f260-4c31-95ba-d7dfde11a8b8_2048x1365.jpeg",
+      "peek_preview": "The Ming 57.05 Comet",
+      "categories": [],
+      "source_name": "Unpolished Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T11:03:19.000Z",
+      "score_quality": 79,
+      "score_notif": 54,
+      "cluster": "20261130-18652580c6ce",
+      "cluster_main": true
+    },
     {
       "title": "Introducing The Louis Vuitton Tambour Convergence Mirror Steel: U Can’t Touch This",
       "url": "https://www.fratellowatches.com/introducing-the-louis-vuitton-tambour-convergence-mirror-steel/",
@@ -229,7 +244,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -270,8 +285,8 @@
       "published_at": "2026-11-30T08:01:15.000Z",
       "score_quality": 71,
       "score_notif": 34,
-      "cluster": "20261123-1117786cf8c7",
-      "cluster_main": false
+      "cluster": "20261130-71d076d3000d",
+      "cluster_main": true
     },
     {
       "title": "Introducing – Discovering Ukiyo Watches, a New French Brand Specialised in Grand Feu Enamel Dials",
@@ -331,7 +346,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261124-1f8fdad2fba2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "ボール ウォッチが創業135周年記念モデル「トレインマスター ヘリテージ 36」を発売",
@@ -592,7 +607,7 @@
       "title": "The ABCs of Time – The History of French Watchmaking",
       "url": "https://monochrome-watches.com/history-of-french-watchmaking-abcs-of-time/",
       "image": "https://monochrome-watches.com/app/uploads/2022/06/Collector-Guide-Breguet-Type-XX-3800St-1-600x237.jpg",
-      "peek_preview": "Similar to American watchmaking, French watchmaking is enjoying a 21st-century rebound with in-house calibres, compelling designs and the return of historical brands. It’s not rivalling European counterparts like Switze...",
+      "peek_preview": "Similar to American watchmaking, French watchmaking is enjoying a 21st-century rebound with in-house calibres, compelling designs and the return of historical brands. While it’s not rivalling European counterparts like...",
       "categories": [
         "Baltic",
         "Bell & Ross",
@@ -1414,7 +1429,7 @@
       "score_quality": 75,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -1903,7 +1918,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261124-1f8fdad2fba2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Nivada Grenchen Introduces the Colorama, in Four Enthusiast Focused Sets Built for Customization",
@@ -2489,37 +2504,6 @@
       "score_quality": 72,
       "score_notif": 30,
       "cluster": "20261120-be52f91c6894",
-      "cluster_main": true
-    },
-    {
-      "title": "Rolex Oyster Perpetual 41 100 years: Ein Jahrhundert Oyster am Handgelenk",
-      "url": "https://www.uhrenkosmos.com/rolex-oyster-perpetual-41-100-years/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Rolex-Oyster-Perpetual-100-years-Aufmacher-Uhrenkosmos.jpg",
-      "peek_preview": "Elf Sekunden in vier Wochen, kaum sichtbare Jubiläumshinweise und eine Geschichte, die 1927 im Ärmelkanal geschrieben wurde: Die Rolex Oyster Perpetual 41 „100 years“ feiert ein Jahrhundert Oyster ohne großes Getöse. Ic...",
-      "categories": [
-        "Aktuell",
-        "Aktuelle Uhren",
-        "Marken & Macher",
-        "Meilensteine",
-        "Watch of Fame",
-        "100 Jahre Rolex Oyster",
-        "Mercedes Gleitze Rolex",
-        "Rolex 134303",
-        "Rolex 134303 Preis",
-        "Rolex 134303 Wertentwicklung",
-        "Rolex Jubiläumsuhr 2026",
-        "Rolex Kaliber 3230",
-        "Rolex Oyster Perpetual 36 126003",
-        "Rolex Oyster Perpetual 41 100 Years",
-        "Rolex Oyster Perpetual Rolesor"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-21T14:23:10.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261121-3cdf06826181",
       "cluster_main": true
     }
   ]
