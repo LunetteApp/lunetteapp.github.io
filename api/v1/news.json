@@ -1,6 +1,6 @@
 {
-  "content_hash": "d38d4eec760572938fac45b893d40484be97118da7ae728615a530ab8f608858",
-  "last_updated": "2026-11-30T11:47:51.165Z",
+  "content_hash": "71d4cc66b1cf5534451c5453ad1e10f31836147024b848b69fe33468f8b8e60b",
+  "last_updated": "2026-11-30T13:47:59.577Z",
   "premium": {
     "links": []
   },
@@ -29,7 +29,7 @@
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
+      "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T08:01:15.000Z"
     },
@@ -37,7 +37,7 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T11:03:19.000Z"
     },
     {
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-29T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -85,7 +85,7 @@
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
-      "estimated_articles_per_day": 1.1,
+      "estimated_articles_per_day": 1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-28T15:21:08.000Z"
     },
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Renaud Tixier Monday Skeleton: Hands-on Review",
+      "url": "https://deployant.com/renaud-tixier-monday-skeleton-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=renaud-tixier-monday-skeleton-hands-on-review",
+      "image": "https://deployant.com/wp-content/uploads/2026/11/renaud-tixier-wrist.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors The Monday Skeleton is my favourite version of the Renaud Tixier Monday so far. In petrol blue, the skeletonised movement gives the watch a different characte...",
+      "categories": [
+        "Reviews",
+        "Watches",
+        "dominique renaud",
+        "skeleton"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T13:30:00.000Z",
+      "score_quality": 82,
+      "score_notif": 46,
+      "cluster": "20261130-830f0ac52d1d",
+      "cluster_main": true
+    },
     {
       "title": "How Ming fixed the world timer’s 90-year-old problem | Real Review",
       "url": "https://www.unpolishedwatches.com/p/how-ming-fixed-the-world-timers-90",
@@ -285,8 +305,8 @@
       "published_at": "2026-11-30T08:01:15.000Z",
       "score_quality": 71,
       "score_notif": 34,
-      "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
+      "cluster": "20261123-1117786cf8c7",
+      "cluster_main": false
     },
     {
       "title": "Introducing – Discovering Ukiyo Watches, a New French Brand Specialised in Grand Feu Enamel Dials",
@@ -587,7 +607,7 @@
       "cluster_main": false
     },
     {
-      "title": "Weekend Reads: Blancpain Tilts the Tourbillon 30 Degrees, a Puerto Rican Surfer Catches the Watch Bug, and Diamond Cellar Brings Rolex to Houston's Galleria",
+      "title": "Weekend Reads: Blancpain Tilts the Carrousel 30 Degrees, a Puerto Rican Surfer Catches the Watch Bug, and Diamond Cellar Brings Rolex to Houston's Galleria",
       "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-11-28",
       "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1774702794192-LS3ATJJL6124AKU9OF9O/Weekend+Reads+WatchCollectingLifestyle.webp?format=1500w",
       "peek_preview": "Each week at WCL delivers editorial coverage across the spectrum of serious watch collecting—from industry analysis and new-release evaluations to hands-on reviews and first-person experiences. Weekend Reads curates the...",
@@ -669,7 +689,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Disco Fever: Atelier Wen Unveils The Ancestra Bǎishí For TimeForArt",
@@ -1225,8 +1245,8 @@
       "published_at": "2026-11-26T21:00:37.000Z",
       "score_quality": 28,
       "score_notif": 30,
-      "cluster": "20261120-be52f91c6894",
-      "cluster_main": false
+      "cluster": "20261126-a85707415a4b",
+      "cluster_main": true
     },
     {
       "title": "The March LA.B Belza Twin slims down and bronzes up",
@@ -1467,7 +1487,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: Speake Marin Ripples Kármán Line Watch Quietly Sets New Bar For The Brand",
@@ -1568,7 +1588,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing the Hanhart 417 C Panna Flyback",
@@ -1765,7 +1785,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Blaue Uhren 2026: 9 Shades of Blue",
@@ -2030,7 +2050,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Da 650 a 8.700 euro: Rolex svela quanto costa davvero una revisione",
@@ -2094,7 +2114,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "[인터뷰] 나오야 히다 앤 코의 창립자 나오야 히다",
@@ -2477,33 +2497,6 @@
       "score_quality": 60,
       "score_notif": 15,
       "cluster": "20261122-afc271dc1b6b",
-      "cluster_main": true
-    },
-    {
-      "title": "Alpina Startimer Pilot Solarmetre Galaga: Insert Coin für die Fliegeruhr",
-      "url": "https://www.uhrenkosmos.com/alpina-startimer-pilot-solarmetre-galaga/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Alpina-Startimer-Pilot-Solarmetre-Galaga-Aufmacher-Uhrenkosmos-scaled-e1795357074275.jpg",
-      "peek_preview": "Mit der Startimer Pilot Solarmetre Galaga holt Alpina die Invasoren des Arcade-Klassikers von 1981 auf das Zifferblatt einer 38-Millimeter-Fliegeruhr, limitiert auf 1981 Exemplare.",
-      "categories": [
-        "Aktuell",
-        "Aktuelle Uhren",
-        "Alpina",
-        "Marken & Macher",
-        "Alpina Startimer",
-        "Alpina Startimer Pilot",
-        "Alpina Startimer Pilot Solarmetre Galaga",
-        "Fliegeruhr",
-        "limitierte Edition",
-        "Solar-Zifferblatt",
-        "Solaruhr"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-22T14:52:02.000Z",
-      "score_quality": 72,
-      "score_notif": 30,
-      "cluster": "20261120-be52f91c6894",
       "cluster_main": true
     }
   ]
