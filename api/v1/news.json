@@ -1,6 +1,6 @@
 {
-  "content_hash": "71d4cc66b1cf5534451c5453ad1e10f31836147024b848b69fe33468f8b8e60b",
-  "last_updated": "2026-11-30T13:47:59.577Z",
+  "content_hash": "d16be12a2abec9ce45bbff5a6195c46fa69bdd8e070fef3ce03fbee2773b50f8",
+  "last_updated": "2026-11-30T14:47:50.000Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-30T10:00:18.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T14:00:49.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-27T16:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T14:45:08.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-30T07:00:17.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T14:30:47.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -176,6 +176,61 @@
   ],
   "items": [
     {
+      "title": "Seiko teams up with Honda to celebrate one of Japan’s coolest little motorcycles",
+      "url": "https://timeandtidewatches.com/seiko-motocompo-seiko-5-video/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-seiko-motocompo-seiko-5-sports.jpg",
+      "peek_preview": "Seiko celebrates Honda’s iconic Motocompo folding scooter with a yellow-dialled, 36.4mm Seiko 5 Sports Field Series limited to 8,000 pieces. The post Seiko teams up with Honda to celebrate one of Japan’s coolest little...",
+      "categories": [
+        "Video",
+        "meta:short",
+        "Seiko",
+        "seiko 5"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T14:30:47.000Z",
+      "score_quality": 72,
+      "score_notif": 66,
+      "cluster": "20261130-2f693cebc7d4",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing – The New Mido Commander 1959 with a Textured Salmon-Pink Dial",
+      "url": "https://monochrome-watches.com/mido-commander-1959-textured-salmon-pink-dial-mesh-steel-bracelet-2026-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/11/Mido-Commander-1959-pink-guilloche-style-dial-milanese-steel-bracelet-M8429.4.77.11-1-600x237.jpg",
+      "peek_preview": "Mido was founded in 1918 by Georges Schaeren in Bienne, Switzerland, and became known for producing robust, waterproof watches. Introduced in 1959, the Mido Commander combined a single-shell case with the brand’s innova...",
+      "categories": [
+        "Mido",
+        "2026",
+        "Novelty",
+        "Value Proposition"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T14:00:49.000Z",
+      "score_quality": 78,
+      "score_notif": 60,
+      "cluster": "20261130-f089498850e4",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing: Simon Brette And Anita Porchet's Chronomètre Artisans \"Sound in the Mist,\" Offered For Charity At Time For Art",
+      "url": "https://www.hodinkee.com/articles/simon-brette-and-anita-porchets-chronometre-artisans-sound-in-the-mist-offered-for-charity-at-time-f",
+      "image": "https://hodinkee.imgix.net/uploads/articles/a00b5216-3efd-4d31-b916-e31a1839d579/Simon-Brette_CA-SBxAP_Studio-2_Med_-R-Anne.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The watch, offered on December 5th at Phillips, is the first and likely only collaboration between Brette and Porchet. And it's hauntingly beautiful.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T14:00:00.000Z",
+      "score_quality": 86,
+      "score_notif": 67,
+      "cluster": "20261130-1155bdfaaf49",
+      "cluster_main": true
+    },
+    {
       "title": "Renaud Tixier Monday Skeleton: Hands-on Review",
       "url": "https://deployant.com/renaud-tixier-monday-skeleton-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=renaud-tixier-monday-skeleton-hands-on-review",
       "image": "https://deployant.com/wp-content/uploads/2026/11/renaud-tixier-wrist.jpg",
@@ -264,7 +319,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -286,7 +341,7 @@
       "cluster_main": false
     },
     {
-      "title": "Hands-On: Limited-Edition Citizen ATTESA Ever Since Blends Atomic Precision With Wintry Magic",
+      "title": "Hands-On: The Citizen ATTESA Ever Since Blends Atomic Precision With Wintry Magic",
       "url": "https://www.ablogtowatch.com/hands-on-limited-edition-citizen-attesa-ever-since-blends-atomic-precision-with-wintry-magic/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Citizen-Atteas-Ever-Since-LOR-Crop-768x346.jpg",
       "peek_preview": "Despite living in the sunshine and near-perpetual summertime of coastal Southern California, I’ve always loved winter weather, especially around the holidays. There’s a sort of peace and clarity to snowy holiday nights...",
@@ -366,7 +421,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261124-1f8fdad2fba2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "ボール ウォッチが創業135周年記念モデル「トレインマスター ヘリテージ 36」を発売",
@@ -448,7 +503,7 @@
       "featured": false,
       "published_at": "2026-11-29T14:30:40.000Z",
       "score_quality": 62,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261129-28c8c5348de4",
       "cluster_main": true
     },
@@ -689,7 +744,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Disco Fever: Atelier Wen Unveils The Ancestra Bǎishí For TimeForArt",
@@ -1227,8 +1282,8 @@
       "published_at": "2026-11-26T21:09:33.000Z",
       "score_quality": 70,
       "score_notif": 34,
-      "cluster": "20261126-8d685f67d03e",
-      "cluster_main": false
+      "cluster": "20261126-8118f2b2138d",
+      "cluster_main": true
     },
     {
       "title": "Gamers, Your Wallet Might Lose the Battle to This New Arcade-Inspired Model from Alpina",
@@ -1302,26 +1357,6 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261126-95ead21e7e19",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing – The Jaeger-LeCoultre Reverso Classic Monoface Small Seconds in a New Mid-Size Gold Case",
-      "url": "https://monochrome-watches.com/jaeger-lecoultre-reverso-classic-monoface-small-seconds-in-a-new-mid-size-gold-case-q3862520-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Reverso-Classic-Monoface-Small-Seconds-Pink-Gold-New-Size-2026-reference-Q3862520-1-600x237.jpg",
-      "peek_preview": "Jaeger-LeCoultre’s famous swivelling Reverso watch was born in 1931 on the polo fields of British colonial India, following a request by army officers for a watch tough enough to survive a match without shattering its g...",
-      "categories": [
-        "Jaeger-LeCoultre",
-        "2026",
-        "Dress Watches",
-        "Novelty"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T17:05:47.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261126-8d685f67d03e",
       "cluster_main": true
     },
     {
@@ -1449,7 +1484,7 @@
       "score_quality": 75,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -1487,7 +1522,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: Speake Marin Ripples Kármán Line Watch Quietly Sets New Bar For The Brand",
@@ -1588,7 +1623,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing the Hanhart 417 C Panna Flyback",
@@ -1735,7 +1770,7 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Talking Watches: With Brad Pitt And David Fincher",
@@ -1938,7 +1973,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261124-1f8fdad2fba2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Nivada Grenchen Introduces the Colorama, in Four Enthusiast Focused Sets Built for Customization",
@@ -2097,21 +2132,6 @@
       "featured": false,
       "published_at": "2026-11-24T09:00:40.000Z",
       "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261124-d067ba094d24",
-      "cluster_main": false
-    },
-    {
-      "title": "Hands-On: The Blancpain Carrousel Incliné — On Tilt, Immaculately Finished, And Incredibly Accurate",
-      "url": "https://www.hodinkee.com/articles/the-blancpain-carrousel-returnson-tilt-immaculately-finished-and-increasingly-accurate",
-      "image": "https://hodinkee.imgix.net/uploads/articles/8a3e5b46-71db-4031-a30a-4f2ef1e142c5/20261015_BlancpainCarrousel_005.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Blancpain brings back one of its signature complications with a tilt.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-24T09:00:00.000Z",
-      "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
       "cluster_main": false
@@ -2321,21 +2341,6 @@
       "score_quality": 46,
       "score_notif": 34,
       "cluster": "20261123-4d201c2e0925",
-      "cluster_main": true
-    },
-    {
-      "title": "Just Because: Hunting for Vintage Watch Ads In A Brooklyn Basement",
-      "url": "https://www.hodinkee.com/articles/hunting-for-vintage-watch-ads-in-a-brooklyn-basement",
-      "image": "https://hodinkee.imgix.net/uploads/articles/ce8a1ca4-efa9-405d-8a44-67a49b5da77b/Ad-Patina-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Nick Federowicz sources watch ads from vintage magazines and sells them as collectible art. We spent the afternoon leafing through hundreds of issues, looking for the good stuff.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-23T16:00:00.000Z",
-      "score_quality": 80,
-      "score_notif": 24,
-      "cluster": "20261123-85590b8ca184",
       "cluster_main": true
     },
     {
