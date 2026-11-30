@@ -1,6 +1,6 @@
 {
-  "content_hash": "de6ce99e52e1ba62ee5f32299b20f74e79c108f941fcfcba279ed93a9516253c",
-  "last_updated": "2026-11-30T19:47:27.196Z",
+  "content_hash": "e8f4997fe8ef854947d72e4255a282d47b6ea2118e7d6b1956b048e6904cf3a9",
+  "last_updated": "2026-11-30T20:47:50.820Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-28T15:00:47.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T20:00:58.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -44,15 +44,15 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T19:18:40.000Z"
     },
     {
       "source_name": "A Timely Perspective",
       "lang": "en",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-27T10:53:54.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T20:36:59.000Z"
     },
     {
       "source_name": "Deployant",
@@ -175,6 +175,53 @@
     }
   ],
   "items": [
+    {
+      "title": "Part 1: Vacheron Constantin, Phillips And Eight Concours Winners",
+      "url": "https://www.atimelyperspective.com/part-1-vacheron-constantin-phillips-and-eight-concours-winners/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/Ref-6448_1962-819x1024.jpg",
+      "peek_preview": "Sometimes, it takes a little distance from an extraordinary event to fully appreciate its significance. Such is the case with the inaugural Vacheron Constantin Concours d’Élégance Horlogère, the culmination of which too...",
+      "categories": [
+        "2026 Watch Shows, Events",
+        "Artistic watches",
+        "Astronomical Watches",
+        "Chronograph Watches",
+        "Collectors' Corner",
+        "Complicated Watches",
+        "GMT, Multi-time, World-time Watches",
+        "Grand Complication Watches",
+        "Repeating Watches",
+        "Timepieces News, Reviews and Articles",
+        "Tourbillon Watches",
+        "Vacheron Constantin",
+        "Vacheron Constantin Concours d' Elegance Horlogere with Phillips"
+      ],
+      "source_name": "A Timely Perspective",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T20:36:59.000Z",
+      "score_quality": 54,
+      "score_notif": 27,
+      "cluster": "20261130-ad3bc3de2b33",
+      "cluster_main": true
+    },
+    {
+      "title": "Swatch Introduces a Winter Themed MoonSwatch Mission to Earthphase",
+      "url": "https://wornandwound.com/swatch-introduces-a-winter-themed-moonswatch-mission-to-earthphase/",
+      "image": "https://wornandwound.com/library/uploads/2026/11/Swatch-Missin-to-Earthphase-Silver-11.jpg",
+      "peek_preview": "I could probably use Claude to reliably count the words I’ve written about various MoonSwatch releases over the years, but it would be a waste of water and time. I know the answer already: more than I’m comfortable with...",
+      "categories": [
+        "News & Releases",
+        "swatch"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T20:00:58.000Z",
+      "score_quality": 62,
+      "score_notif": 34,
+      "cluster": "20261125-d73255aa98ca",
+      "cluster_main": false
+    },
     {
       "title": "Casio G-Shock x Pokémon Review: Celebrating 30 Years of Catching ’Em All",
       "url": "https://teddybaldassarre.com/blogs/watches/casio-g-shock-pokemon-review",
@@ -501,7 +548,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261127-28ba058e332c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Citizen ATTESA Ever Since Blends Atomic Precision With Wintry Magic",
@@ -523,8 +570,8 @@
       "published_at": "2026-11-30T08:01:15.000Z",
       "score_quality": 71,
       "score_notif": 34,
-      "cluster": "20261123-1117786cf8c7",
-      "cluster_main": false
+      "cluster": "20261130-71d076d3000d",
+      "cluster_main": true
     },
     {
       "title": "Introducing – Discovering Ukiyo Watches, a New French Brand Specialised in Grand Feu Enamel Dials",
@@ -1091,7 +1138,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261127-28ba058e332c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Watch Spotting in 10 of This Year’s Top Films",
@@ -1766,7 +1813,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing the Hanhart 417 C Panna Flyback",
@@ -1963,7 +2010,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Blaue Uhren 2026: 9 Shades of Blue",
@@ -2293,7 +2340,7 @@
       "published_at": "2026-11-24T04:02:05.000Z",
       "score_quality": 68,
       "score_notif": 34,
-      "cluster": "20261124-0dc77958597b",
+      "cluster": "20261124-1086e8cefcca",
       "cluster_main": true
     },
     {
@@ -2330,7 +2377,7 @@
       "score_quality": 44,
       "score_notif": 34,
       "cluster": "20261124-1086e8cefcca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "RM 07-01, 완벽함을 예술의 경지로",
@@ -2467,41 +2514,6 @@
       "score_quality": 46,
       "score_notif": 34,
       "cluster": "20261123-4d201c2e0925",
-      "cluster_main": true
-    },
-    {
-      "title": "In Singapore, Even Immigration Wears a Submariner | Singapore Dispatch",
-      "url": "https://www.unpolishedwatches.com/p/in-singapore-even-immigration-wears",
-      "image": "https://substackcdn.com/image/fetch/$s_!QxML!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F318cdfec-4a92-4c45-a687-1fcecd962d61_6000x4000.jpeg",
-      "peek_preview": "Three watch fairs, one weekend, and Roger Smith on why George Daniels might’ve embraced CNC.",
-      "categories": [],
-      "source_name": "Unpolished Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-23T15:48:09.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261123-a9e81bee7f52",
-      "cluster_main": true
-    },
-    {
-      "title": "Citizen Attesa H800 Hazy White and Hazy Black: Full Sapphire Bezel",
-      "url": "https://deployant.com/new-citizen-attesa-h800-full-sapphire-bezel-hazy-white-hazy-black/?utm_source=rss&utm_medium=rss&utm_campaign=new-citizen-attesa-h800-full-sapphire-bezel-hazy-white-hazy-black",
-      "image": "https://deployant.com/wp-content/uploads/2026/11/07_release_yoko-for-deployant.jpeg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Citizen introduces two new limited editions to the Attesa H800 collection, the Hazy White and Hazy Black. Both feature a full sapphire bezel construction, wit...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "Citizen"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-23T13:30:00.000Z",
-      "score_quality": 64,
-      "score_notif": 34,
-      "cluster": "20261123-1117786cf8c7",
       "cluster_main": true
     }
   ]
