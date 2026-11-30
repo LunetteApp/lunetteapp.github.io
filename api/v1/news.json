@@ -1,6 +1,6 @@
 {
-  "content_hash": "f3fab0dbe704ab264e82754f15ae8ceaa3e56875d66eb5bbcddae16af4e9e9fb",
-  "last_updated": "2026-11-30T21:47:36.099Z",
+  "content_hash": "6ca0cc8ce1ae4730a548d420d851735642c7d75fa6c3d639d64ce444a450576b",
+  "last_updated": "2026-11-30T23:47:46.662Z",
   "premium": {
     "links": []
   },
@@ -72,7 +72,7 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-11-30T21:43:40.000Z"
     },
     {
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-30T16:25:04.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-11-30T23:10:34.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: Jaeger-LeCoultre Reverso Classic Monoface Small Seconds in 18K Pink Gold—The 1931 Proportions Return in Warmer Metal",
+      "url": "https://www.watchcollectinglifestyle.com/home/jaeger-lecoultre-reverso-classic-monoface-small-seconds-18k-pink-gold",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796079686272-LKC65ZCY82QZ30LMTWUN/Jaeger-LeCoultre+Reverso+Classic+Monoface+Pink+Gold+-1+copy.jpg?format=1500w",
+      "peek_preview": "Jaeger-LeCoultre has dressed its Reverso Classic Monoface Small Seconds in 18K pink gold, pairing the new metal with the smaller case size introduced in 2024. The result is a Reverso that sits closer to the 1931 origina...",
+      "categories": [
+        "Jaeger-LeCoultre"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-30T23:10:34.000Z",
+      "score_quality": 74,
+      "score_notif": 32,
+      "cluster": "20261126-8118f2b2138d",
+      "cluster_main": true
+    },
     {
       "title": "Simon Brette Headlines TimeForArt Charity Auction",
       "url": "https://watchesbysjx.com/2026/12/simon-brette-headlines-timeforart-charity-auction.html",
@@ -714,7 +731,7 @@
       "featured": false,
       "published_at": "2026-11-29T23:01:14.000Z",
       "score_quality": 74,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261129-4c78d172c4d5",
       "cluster_main": true
     },
@@ -1491,9 +1508,9 @@
       "featured": false,
       "published_at": "2026-11-26T21:09:33.000Z",
       "score_quality": 70,
-      "score_notif": 34,
+      "score_notif": 32,
       "cluster": "20261126-8118f2b2138d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Gamers, Your Wallet Might Lose the Battle to This New Arcade-Inspired Model from Alpina",
@@ -2360,7 +2377,7 @@
       "published_at": "2026-11-24T04:02:05.000Z",
       "score_quality": 68,
       "score_notif": 34,
-      "cluster": "20261124-1086e8cefcca",
+      "cluster": "20261124-0dc77958597b",
       "cluster_main": true
     },
     {
@@ -2397,7 +2414,7 @@
       "score_quality": 44,
       "score_notif": 34,
       "cluster": "20261124-1086e8cefcca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "RM 07-01, 완벽함을 예술의 경지로",
@@ -2482,36 +2499,6 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261123-879778129558",
-      "cluster_main": true
-    },
-    {
-      "title": "Seiko, questo Panda ti è sfuggito di mano!",
-      "url": "https://italianwatchspotter.com/seiko-power-design-project-panda/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/11/image-147-edited-1024x1024.png",
-      "peek_preview": "E se bastasse osservare con maggiore attenzione un cronografo panda per accorgersi che, forse, non assomiglia abbastanza a un panda? In orologeria è ormai consuetudine ricorrere all’utilizzo di soprannomi di facile rico...",
-      "categories": [
-        "Starting Watches",
-        "chrono",
-        "chronograph",
-        "Cronografi",
-        "design",
-        "HHK001",
-        "HHK002",
-        "Limited Edition",
-        "Orologi Giapponesi",
-        "Panda",
-        "Panda Dial",
-        "seiko",
-        "Seiko Panda",
-        "Seiko Power Design Project"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-23T17:25:27.000Z",
-      "score_quality": 41,
-      "score_notif": 34,
-      "cluster": "20261123-a60c4347a4bc",
       "cluster_main": true
     }
   ]
