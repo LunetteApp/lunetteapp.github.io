@@ -1,6 +1,6 @@
 {
-  "content_hash": "76e563f1d1a82fd096c1b34c3bd04986c3f233eacaa199e2e731ebe687ef3969",
-  "last_updated": "2026-12-01T15:47:56.901Z",
+  "content_hash": "ca125723409db7d0857d37f5e630449de52bc1c81c8019f493ab0b869563ad49",
+  "last_updated": "2026-12-01T16:47:28.243Z",
   "premium": {
     "links": []
   },
@@ -9,21 +9,21 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:00:37.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:00:04.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:01:42.000Z"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:00:01.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:00:28.000Z"
     },
     {
@@ -100,8 +100,8 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-25T13:55:16.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-01T16:37:47.000Z"
     },
     {
       "source_name": "Orologi di Classe",
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
+      "url": "https://www.watchinsanity.it/alain-silberstein-40th-anniversary/",
+      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Alain_Silberstein_40th_Anniversary_Watch_Insanity_10-1024x682.jpg",
+      "peek_preview": "A quasi quarant’anni dal debutto, il marchio Alain Silberstein torna con tre orologi inediti che celebrano il talento e l’eredità creativa del designer francese. The post Alain Silberstein: 40 anni di creatività e un’er...",
+      "categories": [
+        "News",
+        "Timepieces",
+        "Alain Silberstein",
+        "Independents"
+      ],
+      "source_name": "Watch Insanity",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-01T16:37:47.000Z",
+      "score_quality": 46,
+      "score_notif": 77,
+      "cluster": "20261201-21ee8b071d09",
+      "cluster_main": false
+    },
     {
       "title": "First Look – Baltic Launches the Stepgraph Pebble Collection, Compact Chronographs with Stone Dials",
       "url": "https://monochrome-watches.com/baltic-stepgraph-pebble-collection-37mm-hand-wound-chronograph-stone-sector-dials-review-price/",
@@ -780,7 +800,7 @@
       "featured": false,
       "published_at": "2026-11-30T16:25:04.000Z",
       "score_quality": 64,
-      "score_notif": 52,
+      "score_notif": 34,
       "cluster": "20261130-b9c30b15c2a1",
       "cluster_main": true
     },
@@ -809,7 +829,7 @@
       "featured": false,
       "published_at": "2026-11-30T16:05:51.000Z",
       "score_quality": 67,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261130-95cd329b2917",
       "cluster_main": true
     },
@@ -1007,7 +1027,7 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -1948,7 +1968,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Anoma A2, Twisting Cases To Turn Heads",
@@ -1963,7 +1983,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein (1950 -2026): A Eulogy",
@@ -1982,7 +2002,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -2423,6 +2443,55 @@
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
       "cluster_main": true
+    },
+    {
+      "title": "Da 650 a 8.700 euro: Rolex svela quanto costa davvero una revisione",
+      "url": "https://italianwatchspotter.com/revisione-rolex-prezzi-2026/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/11/rolex-servicing-first-class-service-sav-barcelona-tousrolexboutique-2019gv-1124.avif",
+      "peek_preview": "650 euro per un Datejust, 760 euro per un Submariner, 920 euro per un Daytona. Ma se al polso avete un Paul Newman, preparatevi a spendere 5.440 euro. E per alcune delle referenze più rare mai prodotte dalla Maison gine...",
+      "categories": [
+        "Guide ed Approfondimenti",
+        "Manutenzione Rolex",
+        "Orologeria",
+        "Revisione Rolex",
+        "rolex",
+        "Rolex Datejust",
+        "Rolex Day-Date",
+        "rolex daytona",
+        "Rolex GMT-Master",
+        "Rolex Paul Newman",
+        "Rolex Prezzi",
+        "Rolex Service",
+        "rolex submariner",
+        "Rolex vintage"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-11-24T11:26:01.000Z",
+      "score_quality": 74,
+      "score_notif": 30,
+      "cluster": "20261124-5d2e60ad3c71",
+      "cluster_main": true
+    },
+    {
+      "title": "Blancpain’s Carrousel Incliné is Inclined to Perform",
+      "url": "https://watchesbysjx.com/2026/11/blancpain-carrousel-incline.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/11/Blancpain-Carrousel-Incline-Wrist-1-300x200.jpg",
+      "peek_preview": "With the aptly named Carrousel Incliné, Blancpain approaches the tourbillon’s more complicated but potentially more performant cousin from a new angle — specifically 30°. Far from being thrown off kilter, this high-spee...",
+      "categories": [
+        "News",
+        "Blancpain",
+        "New Watches 2026"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-24T09:00:40.000Z",
+      "score_quality": 76,
+      "score_notif": 34,
+      "cluster": "20261124-d067ba094d24",
+      "cluster_main": false
     }
   ]
 }
