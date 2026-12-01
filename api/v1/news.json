@@ -1,6 +1,6 @@
 {
-  "content_hash": "995ca06cc6b3360eb8f08dc3d7d4679f119feb4aeee328238c0c7831782883dd",
-  "last_updated": "2026-12-01T08:47:17.357Z",
+  "content_hash": "7aa482ca934d94ad762fb5e265d2b5ae04bd2cbdc1729bd10135c7166b7820ad",
+  "last_updated": "2026-12-01T09:47:31.506Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T08:00:17.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T08:01:31.000Z"
     },
     {
@@ -733,7 +733,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -1158,7 +1158,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Disco Fever: Atelier Wen Unveils The Ancestra Bǎishí For TimeForArt",
@@ -1580,7 +1580,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Artur Akmaev Charts New Course with the Time Adrift",
@@ -1878,7 +1878,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: Speake Marin Ripples Kármán Line Watch Quietly Sets New Bar For The Brand",
@@ -2457,8 +2457,25 @@
       "published_at": "2026-11-24T04:02:05.000Z",
       "score_quality": 68,
       "score_notif": 34,
-      "cluster": "20261124-0dc77958597b",
+      "cluster": "20261124-1086e8cefcca",
       "cluster_main": true
+    },
+    {
+      "title": "[인터뷰] 로힛 데슈판데 하버드대학교 경영대학원 교수",
+      "url": "https://www.gmtkoreaseoul.com/post/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EB%A1%9C%ED%9E%9B-%EB%8D%B0%EC%8A%88%ED%8C%90%EB%8D%B0-%ED%95%98%EB%B2%84%EB%93%9C%EB%8C%80%ED%95%99%EA%B5%90-%EA%B2%BD%EC%98%81%EB%8C%80%ED%95%99%EC%9B%90-%EA%B5%90%EC%88%98",
+      "image": "https://static.wixstatic.com/media/bd93d4_ca253320766d4b4a9880bf2ff12065f1~mv2.jpeg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+      "peek_preview": "커피 한 잔을 사이에 두고 어린 시절 시계에 매료되어 수집의 길에 들어선 사연에서 시작해 오늘날 럭셔리 산업이 그려가는 궤적, 예술 비즈니스의 이면, 그리고 독립 시계 브랜드를 향한 각별한 관심까지. 그와 마주 앉으면 시간이 흐르는 줄 모를 만큼 다채로운 주제로 대화가 이어진다.",
+      "categories": [
+        "COLUMN"
+      ],
+      "source_name": "GMT Korea",
+      "lang": "ko",
+      "featured": false,
+      "published_at": "2026-11-24T02:52:58.000Z",
+      "score_quality": 72,
+      "score_notif": 34,
+      "cluster": "20261124-1086e8cefcca",
+      "cluster_main": false
     }
   ]
 }
