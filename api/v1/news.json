@@ -1,6 +1,6 @@
 {
-  "content_hash": "1060f97394d4ad0cda3301022b0f82ed5f3d8e06b09cea45aaed5e94c938f572",
-  "last_updated": "2026-12-02T14:48:18.296Z",
+  "content_hash": "6cd563b1f38bffbbee2d3ec30263bc374d9d945a07f1e5822a253d95e8c9ca3c",
+  "last_updated": "2026-12-02T15:47:45.942Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T14:23:26.000Z"
     },
     {
@@ -23,15 +23,15 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T13:00:49.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T15:00:33.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T08:01:42.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T15:00:51.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T14:30:57.000Z"
     },
     {
@@ -128,8 +128,8 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T06:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T15:25:26.000Z"
     },
     {
       "source_name": "Le Calibre",
@@ -175,6 +175,65 @@
     }
   ],
   "items": [
+    {
+      "title": "Anoma A2 : un ruban de Möbius au poignet",
+      "url": "https://www.welovewatches.fr/anoma-a2-un-ruban-de-mobius-au-poignet.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/anoma-a2-une-1940x1280-1.jpg",
+      "peek_preview": "Après l’A1 triangulaire, Anoma dévoile sa deuxième montre. Sur l’A2, le boîtier ovale en acier et le verre saphir se tordent en sens inverse. Inclinez la montre et leurs contours se confondent par endroits. Même...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-02T15:25:26.000Z",
+      "score_quality": 68,
+      "score_notif": 34,
+      "cluster": "20261126-3caa203ed08e",
+      "cluster_main": false
+    },
+    {
+      "title": "New Release: Chronoswiss ReSec Final Edition Manufacture Watch",
+      "url": "https://www.ablogtowatch.com/new-release-chronoswiss-resec-final-edition-manufacture-watch/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Chronoswiss-ReSec-Final-Edition-featured-768x346.jpg",
+      "peek_preview": "The end of an era: eight years of “modern mechanical” in true Chronoswiss style ends in one final statement: the ReSec Final Edition Manufacture. Introduced in 2018, the ReSec quickly redefined the brand’s design langua...",
+      "categories": [
+        "Watch Releases",
+        "Regulator Watches",
+        "Watch Releases 2026"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T15:00:51.000Z",
+      "score_quality": 62,
+      "score_notif": 64,
+      "cluster": "20261202-71152058ef3c",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing – The Lebois & Co Heritage Atelier Chronograph Grain d’Orge, Hand-Guilloché by Jochen Benzinger",
+      "url": "https://monochrome-watches.com/lebois-co-heritage-atelier-chronograph-grain-dorge-hand-guilloche-dial-by-jochen-benzinger-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Lebois-Co-Heritage-Atelier-Chronograph-Grain-dOrge-x-Jochen-Benzinger-10-600x237.jpg",
+      "peek_preview": "Following its exploration of enamel dials, with one recent exemplar we reviewed here, the two-tone enamel model named Bleu-sur-Blanc, Lebois & Co turns to another traditional decorative craft for its latest Heritage Ate...",
+      "categories": [
+        "Lebois & Co",
+        "2026",
+        "Chronographs",
+        "Independent Watchmaking",
+        "Luxury watch",
+        "Metiers d'Arts",
+        "Novelty"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T15:00:33.000Z",
+      "score_quality": 80,
+      "score_notif": 63,
+      "cluster": "20261202-174c641d0b16",
+      "cluster_main": true
+    },
     {
       "title": "Tusenö gives its Shellback model a multi-timezone update with new Shellback GMT",
       "url": "https://timeandtidewatches.com/tuseno-shellback-gmt-hands-on/",
@@ -561,7 +620,7 @@
       "featured": false,
       "published_at": "2026-12-01T21:00:42.000Z",
       "score_quality": 52,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
       "cluster_main": false
     },
@@ -698,7 +757,7 @@
       "featured": false,
       "published_at": "2026-12-01T15:01:42.000Z",
       "score_quality": 85,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
       "cluster_main": true
     },
@@ -717,7 +776,7 @@
       "featured": false,
       "published_at": "2026-12-01T15:00:37.000Z",
       "score_quality": 78,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
       "cluster_main": false
     },
@@ -751,7 +810,7 @@
       "featured": false,
       "published_at": "2026-12-01T15:00:01.000Z",
       "score_quality": 80,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261201-f29c766dbd79",
       "cluster_main": true
     },
@@ -766,7 +825,7 @@
       "featured": false,
       "published_at": "2026-12-01T15:00:00.000Z",
       "score_quality": 83,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
       "cluster_main": false
     },
@@ -1357,26 +1416,6 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261130-2f693cebc7d4",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing – The New Mido Commander 1959 with a Textured Salmon-Pink Dial",
-      "url": "https://monochrome-watches.com/mido-commander-1959-textured-salmon-pink-dial-mesh-steel-bracelet-2026-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/11/Mido-Commander-1959-pink-guilloche-style-dial-milanese-steel-bracelet-M8429.4.77.11-1-600x237.jpg",
-      "peek_preview": "Mido was founded in 1918 by Georges Schaeren in Bienne, Switzerland, and became known for producing robust, waterproof watches. Introduced in 1959, the Mido Commander combined a single-shell case with the brand’s innova...",
-      "categories": [
-        "Mido",
-        "2026",
-        "Novelty",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T14:00:49.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261130-f089498850e4",
       "cluster_main": true
     },
     {
@@ -2254,25 +2293,6 @@
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
       "cluster_main": false
-    },
-    {
-      "title": "Hands-On: Speake Marin Ripples Kármán Line Watch Quietly Sets New Bar For The Brand",
-      "url": "https://www.ablogtowatch.com/hands-on-speake-marin-ripples-karman-line-watch-quietly-sets-new-bar-for-the-brand/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Speake-Marin-Ripples-Karman-Line-watch-13-768x346.jpg",
-      "peek_preview": "It’s going to take a few years for timepiece collectors to learn about the Kármán Line collection of watches, which has arisen from the larger Speake Marin Ripples family of products. The Speake Marin company makes some...",
-      "categories": [
-        "Hands-On",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T08:01:27.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261126-b7f8e30b346a",
-      "cluster_main": true
     },
     {
       "title": "Omega X Swatch Introduce the MoonSwatch Mission to Earthphase – Silver Snowflake",
