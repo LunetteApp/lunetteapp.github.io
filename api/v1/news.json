@@ -1,6 +1,6 @@
 {
-  "content_hash": "2622780e237c2761f35d663a514fe8e5bcbad0a15b59a7929382966706b528d1",
-  "last_updated": "2026-12-02T18:48:46.354Z",
+  "content_hash": "8451d75f9482fc460ce0681eb2e62250cc4b624af1e638978da326a498436b44",
+  "last_updated": "2026-12-02T19:48:26.674Z",
   "premium": {
     "links": []
   },
@@ -23,13 +23,13 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T15:00:33.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T19:01:14.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
+      "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T15:00:51.000Z"
     },
@@ -43,8 +43,8 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.9,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T16:19:00.000Z"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T18:00:00.000Z"
     },
     {
@@ -176,18 +176,26 @@
   ],
   "items": [
     {
-      "title": "Auctions: Highlights From The TimeForArt 2026 Auction",
-      "url": "https://www.hodinkee.com/articles/timeforart",
-      "image": "https://hodinkee.imgix.net/uploads/articles/f0de212d-bc27-4af7-b508-f3f76f23f99b/timeforart-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Some of the fun and creative pièce unique watches going up for auction this weekend to support the Swiss Institute.",
-      "categories": [],
-      "source_name": "HODINKEE",
+      "title": "Introducing – A Vintage Heart Reborn: Inside the One-Off Parmigiani Fleurier L’Ondine Pocket Watch",
+      "url": "https://monochrome-watches.com/a-vintage-heart-reborn-inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-introducing/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-9-600x237.jpg",
+      "peek_preview": "Long before Parmigiani Fleurier was founded in 1996, Michel Parmigiani had devoted his life to restoring historical timepieces. Along the way, he consolidated a personal collection of antique movements. Today, on Decemb...",
+      "categories": [
+        "Parmigiani Fleurier",
+        "2026",
+        "Chronographs",
+        "High-end Watches",
+        "Metiers d'Arts",
+        "Novelty",
+        "Repeater"
+      ],
+      "source_name": "Monochrome Watches",
       "lang": "en",
       "featured": false,
-      "published_at": "2026-12-02T18:00:00.000Z",
-      "score_quality": 54,
-      "score_notif": 43,
-      "cluster": "20261202-a021df0baba5",
+      "published_at": "2026-12-02T19:01:14.000Z",
+      "score_quality": 82,
+      "score_notif": 63,
+      "cluster": "20261202-35196dc569e9",
       "cluster_main": true
     },
     {
@@ -734,7 +742,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -774,7 +782,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -842,7 +850,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -897,7 +905,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -1307,28 +1315,6 @@
       "cluster_main": true
     },
     {
-      "title": "First Look – The Arnold & Son Time Pyramid 42.5 Agate Editions; Transparency Is Key",
-      "url": "https://monochrome-watches.com/arnold-and-son-time-pyramid-42-5-agate-editions-stone-dials-review-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/11/Arnold-Son-Time-Pyramid-42.5-Agate-Editions-review-1-600x237.jpg",
-      "peek_preview": "The Time Pyramid has been one of Arnold & Son’s most distinctive creations since its introduction in 2013. Inspired by the 19th-century British precision regulators and skeleton clocks, it turns the traditional arrangem...",
-      "categories": [
-        "Arnold & Son",
-        "2026",
-        "High-end Watches",
-        "Independent Watchmaking",
-        "Novelty",
-        "Skeleton Watches"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T17:00:05.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261130-b2a5632338ed",
-      "cluster_main": true
-    },
-    {
       "title": "Insider: Artisans de Genève Gunther Werks Rolex Daytona PN 46—Light as a Feather and 50 Black Spinels Cut to Set 36",
       "url": "https://www.watchcollectinglifestyle.com/home/artisans-de-geneve-gunther-werks-rolex-daytona-pn-46",
       "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796054109943-W85WBYPUJVNR7GKMNANH/Artisans+de+Gene%CC%80ve+Daytona+Gunther+Werks-1.jpg?format=1500w",
@@ -1527,7 +1513,7 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -1806,7 +1792,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Michele Deco Madison Mini Ladies Watch And A Wolf 1834 Ballet Musical Jewellery Box",
@@ -2237,7 +2223,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -2275,7 +2261,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Omega X Swatch Introduce the MoonSwatch Mission to Earthphase – Silver Snowflake",
@@ -2472,6 +2458,28 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261124-53dcace24153",
+      "cluster_main": true
+    },
+    {
+      "title": "Trilobe Une Folle Journée Gen Two: Zeigen, wo der Zeiger hängt",
+      "url": "https://www.uhrenkosmos.com/trilobe-une-folle-journee-gen-two/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Trilobe-Une-Folle-Journee-01-Aufmacher-Blue-Levitation-1024x683.jpg",
+      "peek_preview": "Wer zeigen will, wo der Zeiger hängt, nimmt am besten eine Uhr, bei der er sich gar nicht erst bewegt. Trilobe bringt die zweite Generation der Une Folle Journée: gut 18 Millimeter hoch, mit eigenem Manufakturkaliber un...",
+      "categories": [
+        "Aktuell",
+        "Aktuelle Uhren",
+        "Marken & Macher",
+        "Trilobe Une Folle Journée",
+        "Trilobe Une Folle Journée Gen Two",
+        "Trilobe X-Nihilo"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-11-24T19:46:15.000Z",
+      "score_quality": 69,
+      "score_notif": 34,
+      "cluster": "20261124-31fbeb732425",
       "cluster_main": true
     }
   ]
