@@ -1,6 +1,6 @@
 {
-  "content_hash": "b9ebcabff1c0fbdf2d6d944f12e2dd21778ae004582ff870c77f167b844181ea",
-  "last_updated": "2026-12-02T06:47:32.333Z",
+  "content_hash": "598c6b9bcf52b699dbe85f20e24421c2dceebf43a19693d1036683c387d63f6a",
+  "last_updated": "2026-12-02T07:47:50.577Z",
   "premium": {
     "links": []
   },
@@ -8,8 +8,8 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.6,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T06:00:54.000Z"
     },
     {
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T15:00:28.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T07:00:30.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -176,6 +176,25 @@
   ],
   "items": [
     {
+      "title": "Dan Henry’s 1943 Calculator Chronograph revisits the age of analogue ingenuity",
+      "url": "https://timeandtidewatches.com/dan-henry-1943-calculator-chronograph-hands-on/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-dan-henry-1943-calculator-chronograph.jpg",
+      "peek_preview": "The Dan Henry 1943 Calculator Chronograph revives the intricate designs of 1940s slide rule watches, with automatic and meca-quartz options The post Dan Henry’s 1943 Calculator Chronograph revisits the age of analogue i...",
+      "categories": [
+        "Hands On",
+        "chronograph",
+        "vintage"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T07:00:30.000Z",
+      "score_quality": 66,
+      "score_notif": 61,
+      "cluster": "20261202-1c103ce954eb",
+      "cluster_main": true
+    },
+    {
       "title": "Who Was Constant Girard, The Founding Male Half Of Girard-Perregaux?",
       "url": "https://www.fratellowatches.com/who-was-constant-girard-of-girard-perregaux/",
       "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/GP-Collage.jpg",
@@ -256,7 +275,7 @@
       "score_quality": 81,
       "score_notif": 69,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Auction Watch: A Unique Urban Jürgensen Reworked by Voutilainen",
@@ -416,7 +435,7 @@
       "score_quality": 84,
       "score_notif": 67,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -456,7 +475,7 @@
       "score_quality": 85,
       "score_notif": 67,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -524,7 +543,7 @@
       "score_quality": 83,
       "score_notif": 67,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -579,7 +598,7 @@
       "score_quality": 80,
       "score_notif": 67,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -622,7 +641,7 @@
       "score_quality": 84,
       "score_notif": 69,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1250,7 +1269,7 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2131,7 +2150,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -2295,7 +2314,7 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "MoonSwatch Silver Snowflake : un flocon différent sur chaque montre",
@@ -2467,23 +2486,6 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261124-a5d5aab85440",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Blancpain Carrousel Incliné—A World First 30-Degree Tilt That Puts Chronometry Back on Stage",
-      "url": "https://www.watchcollectinglifestyle.com/home/blancpain-carrousel-incline-world-first-flying-tourbillon",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1795524664539-OARA7OEEVDPEOCRV5I8W/Blancpain+Carrousel+Incline%CC%81+Full.jpg?format=1500w",
-      "peek_preview": "Blancpain is the only house to have built an entire family of one-minute flying carrousel wristwatches, and with the Carrousel Incliné Ref. 66222S it tilts the cage itself. The reason is measurable, not theatrical. Ever...",
-      "categories": [
-        "Blancpain"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-24T13:12:35.000Z",
-      "score_quality": 79,
-      "score_notif": 34,
-      "cluster": "20261124-d067ba094d24",
       "cluster_main": true
     }
   ]
