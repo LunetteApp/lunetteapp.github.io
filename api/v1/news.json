@@ -1,6 +1,6 @@
 {
-  "content_hash": "612f18b8a5c94ecf2cce31ce9ca55a7859bc8942762e0f8fcd24eb6863c30577",
-  "last_updated": "2026-12-02T03:47:42.794Z",
+  "content_hash": "b9ebcabff1c0fbdf2d6d944f12e2dd21778ae004582ff870c77f167b844181ea",
+  "last_updated": "2026-12-02T06:47:32.333Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T15:00:37.000Z"
+      "estimated_articles_per_day": 3.7,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T06:00:54.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -162,8 +162,8 @@
     {
       "source_name": "webChronos",
       "lang": "ja",
-      "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T03:00:16.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Who Was Constant Girard, The Founding Male Half Of Girard-Perregaux?",
+      "url": "https://www.fratellowatches.com/who-was-constant-girard-of-girard-perregaux/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/GP-Collage.jpg",
+      "peek_preview": "The history of watchmaking brands can be as complicated as the watches they produce. Take Girard-Perregaux, for instance. Its official founding date is 1856, but the story goes back further. The brand’s roots reach back...",
+      "categories": [
+        "In-Depth",
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T06:00:54.000Z",
+      "score_quality": 78,
+      "score_notif": 23,
+      "cluster": "20261202-4b7a14cfef2b",
+      "cluster_main": true
+    },
     {
       "title": "ブランパンが30度傾斜したカルーセルを搭載する「カルーセル インクライン」を発表",
       "url": "https://www.webchronos.net/news/180644/",
@@ -238,7 +256,7 @@
       "score_quality": 81,
       "score_notif": 69,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Auction Watch: A Unique Urban Jürgensen Reworked by Voutilainen",
@@ -377,7 +395,7 @@
       "score_quality": 84,
       "score_notif": 72,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing – The New Furlan Marri Community Design Lab, A Watch Shaped by Democratic Process",
@@ -604,7 +622,7 @@
       "score_quality": 84,
       "score_notif": 69,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -702,7 +720,7 @@
       "score_quality": 80,
       "score_notif": 72,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
@@ -2466,36 +2484,6 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": true
-    },
-    {
-      "title": "Da 650 a 8.700 euro: Rolex svela quanto costa davvero una revisione",
-      "url": "https://italianwatchspotter.com/revisione-rolex-prezzi-2026/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/11/rolex-servicing-first-class-service-sav-barcelona-tousrolexboutique-2019gv-1124.avif",
-      "peek_preview": "650 euro per un Datejust, 760 euro per un Submariner, 920 euro per un Daytona. Ma se al polso avete un Paul Newman, preparatevi a spendere 5.440 euro. E per alcune delle referenze più rare mai prodotte dalla Maison gine...",
-      "categories": [
-        "Guide ed Approfondimenti",
-        "Manutenzione Rolex",
-        "Orologeria",
-        "Revisione Rolex",
-        "rolex",
-        "Rolex Datejust",
-        "Rolex Day-Date",
-        "rolex daytona",
-        "Rolex GMT-Master",
-        "Rolex Paul Newman",
-        "Rolex Prezzi",
-        "Rolex Service",
-        "rolex submariner",
-        "Rolex vintage"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-24T11:26:01.000Z",
-      "score_quality": 63,
-      "score_notif": 21,
-      "cluster": "20261124-5d2e60ad3c71",
       "cluster_main": true
     }
   ]
