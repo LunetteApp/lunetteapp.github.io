@@ -1,6 +1,6 @@
 {
-  "content_hash": "121bcbde38b244fcda692118986ef7ab48bb56b46c360c2d88bb93fd85bacfaf",
-  "last_updated": "2026-12-02T17:48:58.085Z",
+  "content_hash": "2622780e237c2761f35d663a514fe8e5bcbad0a15b59a7929382966706b528d1",
+  "last_updated": "2026-12-02T18:48:46.354Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T17:00:50.000Z"
     },
     {
@@ -43,9 +43,9 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T11:00:01.000Z"
+      "estimated_articles_per_day": 0.9,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T16:19:00.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -64,14 +64,14 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T22:00:00.000Z"
+      "estimated_articles_per_day": 2.4,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 1.7,
+      "estimated_articles_per_day": 1.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T01:00:10.000Z"
     },
@@ -176,6 +176,21 @@
   ],
   "items": [
     {
+      "title": "Auctions: Highlights From The TimeForArt 2026 Auction",
+      "url": "https://www.hodinkee.com/articles/timeforart",
+      "image": "https://hodinkee.imgix.net/uploads/articles/f0de212d-bc27-4af7-b508-f3f76f23f99b/timeforart-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Some of the fun and creative pièce unique watches going up for auction this weekend to support the Swiss Institute.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T18:00:00.000Z",
+      "score_quality": 54,
+      "score_notif": 43,
+      "cluster": "20261202-a021df0baba5",
+      "cluster_main": true
+    },
+    {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
       "url": "https://www.welovewatches.fr/anoma-a2-un-ruban-de-mobius-au-poignet.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/anoma-a2-une-1940x1280-1.jpg",
@@ -189,8 +204,8 @@
       "published_at": "2026-12-02T15:25:26.000Z",
       "score_quality": 68,
       "score_notif": 34,
-      "cluster": "20261126-3caa203ed08e",
-      "cluster_main": false
+      "cluster": "20261202-b2c9cf9000a9",
+      "cluster_main": true
     },
     {
       "title": "New Release: Chronoswiss ReSec Final Edition Manufacture Watch",
@@ -410,7 +425,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Video: Talking Roger Dubuis Retrograde Calendar Watches With Antoine Hastoy",
@@ -559,7 +574,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Auction Watch: A Unique Urban Jürgensen Reworked by Voutilainen",
@@ -660,7 +675,7 @@
       "featured": false,
       "published_at": "2026-12-01T18:00:58.000Z",
       "score_quality": 66,
-      "score_notif": 60,
+      "score_notif": 34,
       "cluster": "20261201-742c682ad1c1",
       "cluster_main": true
     },
@@ -719,7 +734,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -759,7 +774,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -827,7 +842,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -882,7 +897,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -925,7 +940,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1002,7 +1017,7 @@
       "score_quality": 54,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing – Alain Silberstein’s Brand Is Back with a Set of Three Anniversary Pieces",
@@ -1791,7 +1806,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Michele Deco Madison Mini Ladies Watch And A Wolf 1834 Ballet Musical Jewellery Box",
@@ -2206,21 +2221,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: Anoma A2, Twisting Cases To Turn Heads",
-      "url": "https://www.hodinkee.com/articles/introducing-anoma-a2",
-      "image": "https://hodinkee.imgix.net/uploads/images/f7a6e626-df41-41e6-93de-cefac47eabcf/Anoma_A2_Mobius_1_2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The second distinct design from Anoma rounds out the brand's offerings. Literally.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T14:00:00.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261126-3caa203ed08e",
-      "cluster_main": true
-    },
-    {
       "title": "Alain Silberstein (1950 -2026): A Eulogy",
       "url": "https://deployant.com/alain-silberstein-1950-2026-a-eulogy/?utm_source=rss&utm_medium=rss&utm_campaign=alain-silberstein-1950-2026-a-eulogy",
       "image": "https://deployant.com/wp-content/uploads/2019/10/alain-silberstein-close.jpg",
@@ -2275,7 +2275,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Omega X Swatch Introduce the MoonSwatch Mission to Earthphase – Silver Snowflake",
