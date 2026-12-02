@@ -1,6 +1,6 @@
 {
-  "content_hash": "6766733f1ee388c5b5d7ca2daf03902a75addaeef04995af25c94e2fa8db97a5",
-  "last_updated": "2026-12-01T22:47:26.317Z",
+  "content_hash": "c919b1e9864eead3930f0265af8c4ecf5ebe4c346f14367a6ba6b9964bcc2a0b",
+  "last_updated": "2026-12-02T00:48:53.249Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T15:00:37.000Z"
     },
@@ -65,14 +65,14 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T22:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T21:57:35.000Z"
     },
     {
@@ -163,8 +163,8 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T03:00:02.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T00:00:29.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "エベラール「スカフォグラフ 200 MCMLIX」にブロンズを用いた新作が登場",
+      "url": "https://www.webchronos.net/news/180496/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/Re_1.webp",
+      "peek_preview": "エベラールは、ブロンズ製のベゼルとリュウズを備える「スカフォグラフ 200 MCMLIX ブロンズ エディション」を発表した。ヴィンテージテイストのあるデザインと、ブロンズによる経年変化を楽しめるモデルだ。ステンレスステ […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-02T00:00:29.000Z",
+      "score_quality": 58,
+      "score_notif": 62,
+      "cluster": "20261202-cfd5b2905d68",
+      "cluster_main": true
+    },
     {
       "title": "Introducing: The Longines Conquest Chrono Ski Edition 2027",
       "url": "https://www.hodinkee.com/articles/the-longines-conquest-chrono-ski-edition-2027",
@@ -271,7 +286,7 @@
       "score_quality": 83,
       "score_notif": 72,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Atelier Wen Ancestra Bǎishí Watch For TimeForArt 2026",
@@ -652,7 +667,7 @@
       "score_quality": 80,
       "score_notif": 72,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
@@ -803,7 +818,7 @@
       "featured": false,
       "published_at": "2026-12-01T00:19:39.000Z",
       "score_quality": 63,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261201-7180109d0e0f",
       "cluster_main": true
     },
@@ -818,7 +833,7 @@
       "featured": false,
       "published_at": "2026-12-01T00:00:44.000Z",
       "score_quality": 58,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261201-fd32710a7099",
       "cluster_main": true
     },
@@ -837,7 +852,7 @@
       "featured": false,
       "published_at": "2026-12-01T00:00:38.000Z",
       "score_quality": 82,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261201-d44e0d3a489c",
       "cluster_main": true
     },
@@ -1893,21 +1908,6 @@
       "cluster_main": true
     },
     {
-      "title": "ジラール・ペルゴが藍色をまとった日本限定モデル「ヴィンテージ 1945 スモールセコンド ジャパンエディション」を発表",
-      "url": "https://www.webchronos.net/news/179995/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/GP_1_v2.webp",
-      "peek_preview": "ジラール・ペルゴが、レクタンギュラーウォッチ「ヴィンテージ 1945」の日本限定100本の新作モデルを発表した。本作では、日本の伝統色として知られる「藍色」をイメージしたグラデーションダイアルを採用することで、1860年 […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-11-27T00:00:10.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261127-435de0722572",
-      "cluster_main": true
-    },
-    {
       "title": "JLC Reverso Classic Monoface Small Seconds: Rotgold im Maß von 1931",
       "url": "https://www.uhrenkosmos.com/jlc-classic-monoface-small-seconds-rotgold/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Jaeger-LeCoultre-Reverso-in-Rosegold-Opener.jpg",
@@ -2078,7 +2078,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Anoma A2, Twisting Cases To Turn Heads",
@@ -2093,7 +2093,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261126-3caa203ed08e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein (1950 -2026): A Eulogy",
