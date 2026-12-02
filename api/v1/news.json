@@ -1,6 +1,6 @@
 {
-  "content_hash": "8451d75f9482fc460ce0681eb2e62250cc4b624af1e638978da326a498436b44",
-  "last_updated": "2026-12-02T19:48:26.674Z",
+  "content_hash": "be38edddbefc8f43fa1cbeab6491dc6739624f48708599197458b04da39ec6f2",
+  "last_updated": "2026-12-02T20:48:12.910Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-02T19:01:14.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-01T17:51:34.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-02T20:38:31.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -176,6 +176,38 @@
   ],
   "items": [
     {
+      "title": "Introducing: Parmigiani Fleurier L'Ondine Pocket Watch—A Minute Repeater Chronograph Reborn From a Restored Bare Movement",
+      "url": "https://www.watchcollectinglifestyle.com/home/parmigiani-fleurier-l-ondine-pocket-watch-minute-repeater-chronograph",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796243306243-A3OXP6FCAQWK5A72KQXE/Parmigiani+Fleurier+L%27Ondine+Pocket+Watch.jpg?format=1500w",
+      "peek_preview": "Parmigiani Fleurier closes its 30th anniversary year with a pocket watch that speaks as eloquently as it tells time. Unveiled for Michel Parmigiani’s 76th birthday, L’Ondine is a unique minute repeater chronograph and t...",
+      "categories": [
+        "Parmigiani Fleurier"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T20:38:31.000Z",
+      "score_quality": 78,
+      "score_notif": 66,
+      "cluster": "20261202-35196dc569e9",
+      "cluster_main": true
+    },
+    {
+      "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
+      "url": "https://www.hodinkee.com/articles/what-independent-watchmakers-are-philippe-dufour-and-roger-smith-into-these-days-these",
+      "image": "https://hodinkee.imgix.net/uploads/articles/cc460ff9-3348-4965-ad19-583a914bd354/watchmakers_diagonal_2880x1660_v3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "We heard from the two legendary watchmakers themselves.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "score_quality": 84,
+      "score_notif": 44,
+      "cluster": "20261202-33b374cc7850",
+      "cluster_main": true
+    },
+    {
       "title": "Introducing – A Vintage Heart Reborn: Inside the One-Off Parmigiani Fleurier L’Ondine Pocket Watch",
       "url": "https://monochrome-watches.com/a-vintage-heart-reborn-inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-introducing/",
       "image": "https://monochrome-watches.com/app/uploads/2026/12/inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-9-600x237.jpg",
@@ -194,9 +226,9 @@
       "featured": false,
       "published_at": "2026-12-02T19:01:14.000Z",
       "score_quality": 82,
-      "score_notif": 63,
+      "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -782,7 +814,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -850,7 +882,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -1513,7 +1545,7 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -1792,7 +1824,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Michele Deco Madison Mini Ladies Watch And A Wolf 1834 Ballet Musical Jewellery Box",
@@ -2223,7 +2255,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -2261,7 +2293,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261126-602aa5835357",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Omega X Swatch Introduce the MoonSwatch Mission to Earthphase – Silver Snowflake",
@@ -2458,28 +2490,6 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261124-53dcace24153",
-      "cluster_main": true
-    },
-    {
-      "title": "Trilobe Une Folle Journée Gen Two: Zeigen, wo der Zeiger hängt",
-      "url": "https://www.uhrenkosmos.com/trilobe-une-folle-journee-gen-two/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Trilobe-Une-Folle-Journee-01-Aufmacher-Blue-Levitation-1024x683.jpg",
-      "peek_preview": "Wer zeigen will, wo der Zeiger hängt, nimmt am besten eine Uhr, bei der er sich gar nicht erst bewegt. Trilobe bringt die zweite Generation der Une Folle Journée: gut 18 Millimeter hoch, mit eigenem Manufakturkaliber un...",
-      "categories": [
-        "Aktuell",
-        "Aktuelle Uhren",
-        "Marken & Macher",
-        "Trilobe Une Folle Journée",
-        "Trilobe Une Folle Journée Gen Two",
-        "Trilobe X-Nihilo"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-24T19:46:15.000Z",
-      "score_quality": 69,
-      "score_notif": 34,
-      "cluster": "20261124-31fbeb732425",
       "cluster_main": true
     }
   ]
