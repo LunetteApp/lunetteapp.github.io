@@ -1,6 +1,6 @@
 {
-  "content_hash": "11def18df4ef9305da3da8b9cae4d613e798a332b738d2c11a3741e56ea8a952",
-  "last_updated": "2026-12-03T14:47:56.000Z",
+  "content_hash": "45f1ac41b55542b9b2c6d319e9244f9f0e5ee726bde6e01a36f765d706870f4f",
+  "last_updated": "2026-12-03T15:47:39.975Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T10:00:01.000Z"
     },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T21:00:23.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T15:00:47.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T14:00:36.000Z"
     },
     {
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T02:30:45.000Z"
+      "new_articles_since_last_update": 2,
+      "latest_article_at": "2026-12-03T15:00:18.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T14:25:38.000Z"
     },
     {
@@ -175,6 +175,59 @@
     }
   ],
   "items": [
+    {
+      "title": "Review: the Mount West Watch Co Summit",
+      "url": "https://wornandwound.com/review/review-the-mount-west-watch-co-summit/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/2026_10_MWWC_Summit_019_WR.jpg",
+      "peek_preview": "This might be the hardest review I’ve ever written: on paper, the Summit from Mount West Watch Co (MWWC from here on) is the ideal watch for me. It’s a dive-style watch with a full-lume dial, housed in a 39mm steel case...",
+      "categories": [
+        "Featured"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T15:00:47.000Z",
+      "score_quality": 79,
+      "score_notif": 44,
+      "cluster": "20261203-a0462ac4434f",
+      "cluster_main": true
+    },
+    {
+      "title": "Mr Bean finally gets his timing right with three surprisingly wearable Filippo Loreti watches",
+      "url": "https://timeandtidewatches.com/filippo-loreti-mr-bean-introducing/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-filippo-loreti-mr-bean.jpg",
+      "peek_preview": "Filippo Loreti’s Mr Bean collection turns Mr Bean’s iconic Teddy, tweed jacket and hilarious lime-green Mini into three watches The post Mr Bean finally gets his timing right with three surprisingly wearable Filippo Lor...",
+      "categories": [
+        "Introducing"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T15:00:18.000Z",
+      "score_quality": 46,
+      "score_notif": 60,
+      "cluster": "20261203-7db05dada17c",
+      "cluster_main": false
+    },
+    {
+      "title": "A Stony Centennial: Nivada Grenchen Adds More Dials To The Celebration",
+      "url": "https://timeandtidewatches.com/nivada-grenchen-100-years-stone-dials-introducing/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-nivada-grenchen-super-antarctic-chronomaster-100-years.webp",
+      "peek_preview": "Nivada Grenchen marks its 100th anniversary with seven stone-dial editions of the Chronomaster and Super Antarctic, each limited to 100 pieces The post A Stony Centennial: Nivada Grenchen Adds More Dials To The Celebrat...",
+      "categories": [
+        "Introducing",
+        "Nivada Grenchen",
+        "stone dials"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T15:00:08.000Z",
+      "score_quality": 54,
+      "score_notif": 64,
+      "cluster": "20261203-25dbe7d04887",
+      "cluster_main": false
+    },
     {
       "title": "Parmigiani Fleurier L’Ondine: il capolavoro dei due anniversari",
       "url": "https://italianwatchspotter.com/parmigiani-fleurier-ondine/",
@@ -440,7 +493,7 @@
       "score_quality": 78,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -478,7 +531,7 @@
       "score_quality": 82,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -512,7 +565,7 @@
       "featured": false,
       "published_at": "2026-12-02T15:00:51.000Z",
       "score_quality": 62,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261202-71152058ef3c",
       "cluster_main": true
     },
@@ -535,7 +588,7 @@
       "featured": false,
       "published_at": "2026-12-02T15:00:33.000Z",
       "score_quality": 80,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261202-174c641d0b16",
       "cluster_main": true
     },
@@ -1678,7 +1731,7 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2057,23 +2110,6 @@
       "cluster_main": true
     },
     {
-      "title": "Watch Spotting in 10 of This Year’s Top Films",
-      "url": "https://wornandwound.com/watch-spotting-in-10-of-this-years-top-films/",
-      "image": "https://wornandwound.com/library/uploads/2026/11/watches-in-film-banner.jpg",
-      "peek_preview": "The history of watches in movies runs deep – literally tracing back to the silent film era when Italian actor Rudolph Valentino wore his own Cartier on screen. Hamilton is another brand with early ties to cinema, first...",
-      "categories": [
-        "Featured"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-27T15:00:13.000Z",
-      "score_quality": 72,
-      "score_notif": 26,
-      "cluster": "20261127-edfe2a6a9614",
-      "cluster_main": true
-    },
-    {
       "title": "New Release: MAEN Grand Tonneau Jump Hour Watch",
       "url": "https://www.ablogtowatch.com/new-release-maen-grand-tonneau-jump-hour-watch/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/MAEN-Grand-Tonneau-Jump-Hour-1-of-1-768x329.jpeg",
@@ -2187,24 +2223,6 @@
       "cluster_main": true
     },
     {
-      "title": "Remembering Alain Silberstein, the architect who made watchmaking more colourful",
-      "url": "https://timeandtidewatches.com/remembering-alain-silberstein-the-architect-who-made-watchmaking-more-colourful/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-fwd-26nov2026-alain-silberstein.jpg",
-      "peek_preview": "The watch industry lost one of its most original creative minds this week, as news broke that French designer Alain Silberstein passed away on November 25, aged 76. For anyone with even a passing interest in independent...",
-      "categories": [
-        "Friday Wind Down",
-        "friday wind down"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-27T06:00:55.000Z",
-      "score_quality": 74,
-      "score_notif": 32,
-      "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
-    },
-    {
       "title": "Artur Akmaev Charts New Course with the Time Adrift",
       "url": "https://watchesbysjx.com/2026/11/artur-akmaev-time-adrift.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/11/Artur-Akmaev-Time-Adrift-3x2-centred-header-300x200.jpg",
@@ -2301,7 +2319,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Bell & Ross BR-05 Moonphase—The Moon Takes Center Stage",
@@ -2443,6 +2461,26 @@
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
       "cluster_main": false
+    },
+    {
+      "title": "Ferragamo F-80 Manufacture: i minuti al centro",
+      "url": "https://giornaleorologi.it/2026/11/25/ferragamo-f-80-manufacture/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/11/Apertura_F-80-MANUFACTURE-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - Ferragamo F-80 Manufacture: i minuti al centro Un tempo i cosiddetti “regolatori” erano orologi di riferimento. Si trattava, in genere, di pendole da terra o da parete che si trovavano per esem...",
+      "categories": [
+        "Attualità",
+        "Ferragamo",
+        "Ferragamo F-80",
+        "regolatore"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-11-25T09:41:44.000Z",
+      "score_quality": 34,
+      "score_notif": 24,
+      "cluster": "20261125-07aadfd3db1c",
+      "cluster_main": true
     }
   ]
 }
