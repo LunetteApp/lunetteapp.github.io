@@ -1,6 +1,6 @@
 {
-  "content_hash": "d103b8b5ad666729c29ab366491ae0e984092607fbd7060ac4a36a8695167a06",
-  "last_updated": "2026-12-03T08:47:46.502Z",
+  "content_hash": "4a463aa3a8b23f8c5cb5a985093797165bb7f2c15a3c586cde0e2608aa39bceb",
+  "last_updated": "2026-12-03T10:47:47.009Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T06:00:16.000Z"
+      "estimated_articles_per_day": 3.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T10:00:01.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T08:00:45.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T08:01:37.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "It’s Now Or Never: The David Candaux DC7 Genesis Saturno Pièce Unique Comes Up For Auction",
+      "url": "https://www.fratellowatches.com/david-candaux-dc7-genesis-saturno-auction/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/David-Candaux-GWD-2026.jpg",
+      "peek_preview": "The David Candaux DC7 Genesis Saturno is a one-of-a-kind flying-tourbillon wristwatch with a hand-painted mother-of-pearl dial executed by Spanish artist Saturno. What’s more, Karl-Anthony Towns of the New York Knicks w...",
+      "categories": [
+        "Events & Auctions",
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T10:00:01.000Z",
+      "score_quality": 62,
+      "score_notif": 41,
+      "cluster": "20261203-8d639207a09f",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
       "url": "https://www.ablogtowatch.com/hands-on-with-perrelets-weekend-watches-with-eye-catching-stone-dials/",
@@ -560,7 +578,7 @@
       "featured": false,
       "published_at": "2026-12-02T10:00:20.000Z",
       "score_quality": 78,
-      "score_notif": 52,
+      "score_notif": 34,
       "cluster": "20261202-89a3a68839b6",
       "cluster_main": true
     },
@@ -712,7 +730,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261130-7708897786a8",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "エベラール「スカフォグラフ 200 MCMLIX」にブロンズを用いた新作が登場",
@@ -1174,24 +1192,6 @@
       "cluster_main": false
     },
     {
-      "title": "Longines Gives The Conquest Chrono A Titanium Makeover For The Ski Edition 2027",
-      "url": "https://www.fratellowatches.com/longines-gives-the-conquest-chrono-a-titanium-makeover-for-the-ski-edition-2027/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Longines-Conquest-Chrono-Ski-Edition-2027-1.jpg",
-      "peek_preview": "Longines and alpine skiing have been connected for well over a century. The brand first supplied timing equipment for a ski race near its Saint-Imier headquarters in 1913. Since 2006, it has also served as an Official P...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T11:00:00.000Z",
-      "score_quality": 73,
-      "score_notif": 34,
-      "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
-    },
-    {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
       "url": "https://www.uhrenkosmos.com/meistersinger-pangaea-bordeaux-edition/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/MeisterSinger-Pangaea-Red-Edition.jpg",
@@ -1529,7 +1529,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261130-7708897786a8",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Nuovo King Seiko VANAC Cosmic Tokyo: galassie urbane",
