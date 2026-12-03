@@ -1,6 +1,6 @@
 {
-  "content_hash": "dc10fc42d18075ac1eaa32847487a9eb841bbb5dc97e2bf7f7374a2a23dee58d",
-  "last_updated": "2026-12-03T07:45:44.331Z",
+  "content_hash": "d103b8b5ad666729c29ab366491ae0e984092607fbd7060ac4a36a8695167a06",
+  "last_updated": "2026-12-03T08:47:46.502Z",
   "premium": {
     "links": []
   },
@@ -23,15 +23,15 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T19:01:14.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T08:00:45.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T15:00:51.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T08:01:37.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -127,7 +127,7 @@
     {
       "source_name": "Mr Montre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.8,
+      "estimated_articles_per_day": 0.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T06:30:00.000Z"
     },
@@ -175,6 +175,47 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
+      "url": "https://www.ablogtowatch.com/hands-on-with-perrelets-weekend-watches-with-eye-catching-stone-dials/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/10/Perrelet-Weekend-Stone-Dial-watches-4-768x346.jpg",
+      "peek_preview": "Sometimes the most satisfying watches are those that blend a classic, conservative look with one particularly eye-catching element. Over the last few years, that eye-catching element has proved to be either bright color...",
+      "categories": [
+        "Hands-On",
+        "Stone Dials",
+        "Watch Releases 2026",
+        "Watch Reviews Over $500"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T08:01:37.000Z",
+      "score_quality": 76,
+      "score_notif": 62,
+      "cluster": "20261203-a606c16ba12a",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing – Stone Dials for the Nivada Chronomaster & Super Antarctic 100 Years",
+      "url": "https://monochrome-watches.com/stone-dials-for-the-nivada-chronomaster-super-antarctic-100-years-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Nivada-Super-Antarctic-and-Chronomaster-100-Years-Stone-Dial-Editions-3-600x237.jpg",
+      "peek_preview": "Like many brands, Nivada Grenchen had to face the quartz crisis in the 1970s and failed to adapt to the demand for electronic and battery-powered watches. A shame for such a historic name, until the late 2010s, when ent...",
+      "categories": [
+        "Nivada Grenchen",
+        "2026",
+        "Chronographs",
+        "Novelty",
+        "Sports watch"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T08:00:45.000Z",
+      "score_quality": 79,
+      "score_notif": 64,
+      "cluster": "20261203-25dbe7d04887",
+      "cluster_main": true
+    },
     {
       "title": "Yema x Silberstein Marine 3 : l’ultime éclat de couleur d’Alain Silberstein",
       "url": "https://www.welovewatches.fr/yema-x-silberstein-marine-3-lultime-eclat-de-couleur-dalain-silberstein.html",
@@ -558,7 +599,7 @@
       "featured": false,
       "published_at": "2026-12-02T08:01:42.000Z",
       "score_quality": 78,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261202-701a5753eed6",
       "cluster_main": true
     },
@@ -597,7 +638,7 @@
       "featured": false,
       "published_at": "2026-12-02T08:00:31.000Z",
       "score_quality": 73,
-      "score_notif": 43,
+      "score_notif": 34,
       "cluster": "20261202-8031b8b5c631",
       "cluster_main": true
     },
@@ -929,7 +970,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -997,7 +1038,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -1095,7 +1136,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1148,7 +1189,7 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
@@ -1214,26 +1255,6 @@
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
       "cluster_main": false
-    },
-    {
-      "title": "Introducing – The Beaubleu Ecce & Figura Vol. 2, a New Palette for the Brand’s Signature Designs",
-      "url": "https://monochrome-watches.com/beaubleu-ecce-figura-volume-2-new-dials-for-permanent-collection-moka-mezzo-cherry-emerald-empire-consort-pearl-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Beaubleu-Ecce-and-Figura-Volume-2-new-colours-for-permanent-collection-1-600x237.jpg",
-      "peek_preview": "Founded in Paris in 2017 by Nicolas Ducoudert-Pham, Beaubleu began with a series of limited editions before offering permanent collection models, built on a distinctive identity with its signature circular hands. The ro...",
-      "categories": [
-        "Beaubleu",
-        "2026",
-        "Novelty",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T08:00:17.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261201-ac95d8e90f01",
-      "cluster_main": true
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
@@ -2267,27 +2288,6 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
-      "url": "https://www.ablogtowatch.com/hands-on-the-bedaa-angles-aventurine-watch-is-a-quietly-excellent-art-deco-dress-piece/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bedaa-Angles-Aventurine-LOR-Crop-768x346.jpg",
-      "peek_preview": "Judging by current trends, Qatari watchmaker Beda’a should be an independent darling of the enthusiast scene. Most of its pieces are slim, dressy, design-driven, well under 40mm wide, and the brand makes liberal use of...",
-      "categories": [
-        "Hands-On",
-        "Dress Watches",
-        "Stone Dials",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T13:00:27.000Z",
-      "score_quality": 83,
-      "score_notif": 34,
-      "cluster": "20261126-8747dd11a59f",
       "cluster_main": true
     },
     {
