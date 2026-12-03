@@ -1,6 +1,6 @@
 {
-  "content_hash": "5e1a2482ff6a59d19533c0ea85713f1294d8295fbbbb0c2884c60a2df0051f02",
-  "last_updated": "2026-12-03T00:47:18.645Z",
+  "content_hash": "5894654dcc8ac204a551eb0a3cc3c80269f11476609be74cbe3389ea44b89ed9",
+  "last_updated": "2026-12-03T02:47:25.819Z",
   "premium": {
     "links": []
   },
@@ -79,15 +79,15 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T14:30:57.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T02:30:45.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
-      "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T20:38:31.000Z"
+      "estimated_articles_per_day": 1.2,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T02:00:00.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -162,8 +162,8 @@
     {
       "source_name": "webChronos",
       "lang": "ja",
-      "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T00:00:18.000Z"
     },
     {
@@ -175,6 +175,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Alain Silberstein celebrates 40 years with its entry into haute horology",
+      "url": "https://timeandtidewatches.com/alain-silberstein-relaunch-collection-introducing/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Alain-Silberstein-Subscription-Trio-feature.jpg",
+      "peek_preview": "The late Alain Silberstein’s watch brand relaunches with a 40th anniversary trio that opens its Red Period, limited to 40 subscription sets The post Alain Silberstein celebrates 40 years with its entry into haute horolo...",
+      "categories": [
+        "Introducing"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T02:30:45.000Z",
+      "score_quality": 63,
+      "score_notif": 34,
+      "cluster": "20261201-21ee8b071d09",
+      "cluster_main": false
+    },
+    {
+      "title": "Introducing: Vacheron Constantin Les Cabinotiers Grand Complication Acanthus Leaves—A One-Off Double-Sided Astronomical Watch Carved Entirely by Hand",
+      "url": "https://www.watchcollectinglifestyle.com/home/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796224720515-3PNBO690CVDQALGCT5IA/Vacheron+Constantin+Les+Cabinotiers+Grand+Complication+Acanthus+Leaves.jpg?format=1500w",
+      "peek_preview": "Vacheron Constantin has long treated the Les Cabinotiers atelier as the place where its most ambitious ideas can exist without compromise. The latest result is the Les Cabinotiers Grand Complication Acanthus Leaves, a s...",
+      "categories": [
+        "Vacheron Constantin"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T02:00:00.000Z",
+      "score_quality": 80,
+      "score_notif": 65,
+      "cluster": "20261203-72d05ab6833b",
+      "cluster_main": true
+    },
     {
       "title": "ウブロがデニムの織り目を想起させる表面加工を施した「ビッグ・バン デニム」を発表",
       "url": "https://www.webchronos.net/news/180625/",
@@ -205,7 +239,7 @@
       "score_quality": 78,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -243,7 +277,7 @@
       "score_quality": 82,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -480,7 +514,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Video: Talking Roger Dubuis Retrograde Calendar Watches With Antoine Hastoy",
@@ -571,7 +605,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261130-7708897786a8",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "エベラール「スカフォグラフ 200 MCMLIX」にブロンズを用いた新作が登場",
@@ -789,7 +823,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -952,7 +986,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -973,7 +1007,7 @@
       "score_quality": 80,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – The New, Lightweight Longines Conquest Chrono Ski Edition 2027",
@@ -1072,7 +1106,7 @@
       "score_quality": 54,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing – Alain Silberstein’s Brand Is Back with a Set of Three Anniversary Pieces",
@@ -1426,7 +1460,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261130-7708897786a8",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Nuovo King Seiko VANAC Cosmic Tokyo: galassie urbane",
@@ -2146,25 +2180,6 @@
       "cluster_main": false
     },
     {
-      "title": "The March LA.B Belza Twin slims down and bronzes up",
-      "url": "https://timeandtidewatches.com/the-march-lab-belza-twin-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/March-Lab-Belza-Twin-Featured-Image.jpg",
-      "peek_preview": "March LA.B gives its bronze Belza Twin 300 metres of water resistance, wave-textured dials, ceramic bezels and the La Joux-Perret G100 The post The March LA.B Belza Twin slims down and bronzes up appeared first on Time+...",
-      "categories": [
-        "Hands On",
-        "bronze",
-        "dive watch"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-26T18:00:49.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261126-7e56f26805cb",
-      "cluster_main": true
-    },
-    {
       "title": "New Release: Roger Dubuis Excalibur Lady Of The Lake Hawthorn Edition Watch",
       "url": "https://www.ablogtowatch.com/new-release-roger-dubuis-excalibur-lady-of-the-lake-hawthorn-edition-watch/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Roger-Dubuis-Excalibur-Lady-of-the-Lake-Hawthorn-LOR-Crop-1-768x346.jpg",
@@ -2237,7 +2252,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
@@ -2472,28 +2487,6 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261124-53dcace24153",
-      "cluster_main": true
-    },
-    {
-      "title": "Trilobe Une Folle Journée Gen Two: Zeigen, wo der Zeiger hängt",
-      "url": "https://www.uhrenkosmos.com/trilobe-une-folle-journee-gen-two/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Trilobe-Une-Folle-Journee-01-Aufmacher-Blue-Levitation-1024x683.jpg",
-      "peek_preview": "Wer zeigen will, wo der Zeiger hängt, nimmt am besten eine Uhr, bei der er sich gar nicht erst bewegt. Trilobe bringt die zweite Generation der Une Folle Journée: gut 18 Millimeter hoch, mit eigenem Manufakturkaliber un...",
-      "categories": [
-        "Aktuell",
-        "Aktuelle Uhren",
-        "Marken & Macher",
-        "Trilobe Une Folle Journée",
-        "Trilobe Une Folle Journée Gen Two",
-        "Trilobe X-Nihilo"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-24T19:46:15.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261124-31fbeb732425",
       "cluster_main": true
     }
   ]
