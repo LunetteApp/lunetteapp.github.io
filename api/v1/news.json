@@ -1,6 +1,6 @@
 {
-  "content_hash": "d45f681a7f917f556b3aa3b0c4abcd6ee3443e933cc8ba2e0559b31c8513db8d",
-  "last_updated": "2026-12-03T17:47:54.316Z",
+  "content_hash": "6ce9a98e6e37172b4b136fe5163f978c1cc243c7034d07bd8c410ce3ce81369e",
+  "last_updated": "2026-12-03T18:49:09.098Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T16:01:20.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T18:05:44.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -52,7 +52,7 @@
       "lang": "en",
       "estimated_articles_per_day": 0.4,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-03T17:20:15.000Z"
+      "latest_article_at": "2026-12-03T17:46:51.000Z"
     },
     {
       "source_name": "Deployant",
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T16:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -176,6 +176,64 @@
   ],
   "items": [
     {
+      "title": "Introducing – The Ultra-Sleek Neode N01 now available in Slate Grey",
+      "url": "https://monochrome-watches.com/neode-n01-slate-grey-edition-permanent-collection-independent-watchmaking-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Neode-N01-Slate-Grey-independent-watchmaking-1-600x237.jpg",
+      "peek_preview": "Launched in September this year, Neode is a new independent watchmaking brand built by an architect, Marius-Daniel Dumitrascu, a background that shows in both the design and the manufacturing process. Dumitrascu is inde...",
+      "categories": [
+        "Neode",
+        "2026",
+        "Independent Watchmaking",
+        "Luxury watch",
+        "Novelty"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T18:05:44.000Z",
+      "score_quality": 72,
+      "score_notif": 61,
+      "cluster": "20261203-ad93970d02ba",
+      "cluster_main": true
+    },
+    {
+      "title": "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
+      "url": "https://www.hodinkee.com/articles/watch-spotting-at-the-hodinkee-happy-hour-november-2026",
+      "image": "https://hodinkee.imgix.net/uploads/articles/9ffa9c2c-b232-41ef-bcc0-813062554ca1/_43A7587.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The crowd (and watches) in the room didn't disappoint.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T18:00:00.000Z",
+      "score_quality": 38,
+      "score_notif": 22,
+      "cluster": "20261203-cba247bdeecd",
+      "cluster_main": true
+    },
+    {
+      "title": "Oris Saddles Up With Yellowstone Creator Taylor Sheridan’s Bosque Ranch",
+      "url": "https://www.atimelyperspective.com/oris-saddles-up-with-yellowstone-creator-taylor-sheridans-bosque-ranch/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/Taylor-Sheridan-1024x683.jpg",
+      "peek_preview": "Today, independent Swiss watch brand Oris announced that it is expanding its partnership with Bosque Ranch in Weatherford, Texas, becoming an official partner of the ranch owned by acclaimed writer, producer, director a...",
+      "categories": [
+        "News",
+        "News about Wristwatches/Brands",
+        "Oris",
+        "Timepieces News, Reviews and Articles",
+        "Oris and Bosque Ranch",
+        "Oris and Taylor Sheridan"
+      ],
+      "source_name": "A Timely Perspective",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T17:46:51.000Z",
+      "score_quality": 46,
+      "score_notif": 41,
+      "cluster": "20261203-5678fc00ad3f",
+      "cluster_main": true
+    },
+    {
       "title": "Remembering Alain Silberstein As 40th Anniversary Set Is Unveiled",
       "url": "https://www.atimelyperspective.com/remembering-alain-silberstein-as-40th-anniversary-set-is-unveiled/",
       "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_1929-1024x1024.jpg",
@@ -217,7 +275,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -238,7 +296,7 @@
       "score_quality": 82,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -255,9 +313,9 @@
       "featured": false,
       "published_at": "2026-12-03T16:00:59.000Z",
       "score_quality": 70,
-      "score_notif": 60,
+      "score_notif": 61,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -617,7 +675,7 @@
       "score_quality": 78,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -655,7 +713,7 @@
       "score_quality": 82,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -1179,7 +1237,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -1200,26 +1258,6 @@
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
       "cluster_main": false
-    },
-    {
-      "title": "First Look – Baltic Launches the Stepgraph Pebble Collection, Compact Chronographs with Stone Dials",
-      "url": "https://monochrome-watches.com/baltic-stepgraph-pebble-collection-37mm-hand-wound-chronograph-stone-sector-dials-review-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Baltic-Stepgraph-Pebble-Collection-Stone-dial-37mm-Chronographs-hand-wound-Sellita-review-6-600x237.jpg",
-      "peek_preview": "Over the years, Baltic has developed quite an extended range of vintage-inspired models, ranging from dive watches to exploration tools, traveller’s pieces, up to elegant watches with stone dials or an appealing Calatra...",
-      "categories": [
-        "Baltic",
-        "2026",
-        "Chronographs",
-        "Novelty"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T15:01:42.000Z",
-      "score_quality": 85,
-      "score_notif": 34,
-      "cluster": "20261201-aae9143989d4",
-      "cluster_main": true
     },
     {
       "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
@@ -1287,7 +1325,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
@@ -1342,7 +1380,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -2428,57 +2466,6 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261125-01530a610fc0",
-      "cluster_main": true
-    },
-    {
-      "title": "BA111OD Chapter 7 Chronometer Ceramic: Keramik und erstmals 35 Millimeter",
-      "url": "https://www.uhrenkosmos.com/ba111od-chapter-7-chronometer-ceramic/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/BA111OD-Chapter-7-Ceramics-35-mm-Weiss-und-Schwarz.jpg",
-      "peek_preview": "Thomas Baillod bleibt seiner Idee treu: Die BA111OD Chapter 7 Chronometer Ceramic bringt Keramik, erstmals 35 Millimeter und ein zertifiziertes Chronometerwerk – für einen Bruchteil dessen, was Keramikuhren sonst kosten...",
-      "categories": [
-        "Aktuelle Uhren",
-        "BA111OD",
-        "Marken & Macher",
-        "BA111OD Chapter 7",
-        "Ba111od Chapter 7 Chronometer",
-        "Baillod Chapter 7",
-        "Chronometer",
-        "Keramikarmband",
-        "Keramikgehäuse",
-        "Keramikuhr",
-        "Keramikuhren",
-        "schwarze Keramikuhr",
-        "Soprod P024",
-        "Thomas Baillod",
-        "weiße Keramikuhr"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-25T15:19:14.000Z",
-      "score_quality": 65,
-      "score_notif": 34,
-      "cluster": "20261125-208b3bf8661d",
-      "cluster_main": true
-    },
-    {
-      "title": "Il Breguet Classique Souscription Sposa il platino",
-      "url": "https://www.watchinsanity.it/breguet-classique-souscription-platinum/",
-      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/11/Breguet_Classique_Souscription_Watch_Insanity_05-1024x682.jpg",
-      "peek_preview": "Dopo il debutto in oro Breguet, il Classique Souscription si veste di platino, reinterpretando una delle più celebri creazioni di Abraham-Louis Breguet. The post Il Breguet Classique Souscription Sposa il platino appear...",
-      "categories": [
-        "News",
-        "Timepieces",
-        "Breguet",
-        "Platinum"
-      ],
-      "source_name": "Watch Insanity",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-25T13:55:16.000Z",
-      "score_quality": 57,
-      "score_notif": 34,
-      "cluster": "20261125-e15ea4adc544",
       "cluster_main": true
     }
   ]
