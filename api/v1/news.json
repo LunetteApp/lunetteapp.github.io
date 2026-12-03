@@ -1,6 +1,6 @@
 {
-  "content_hash": "66d5948426eb13c0d3514e95b3f997b7a36216c5f199792342d19c0824361d1b",
-  "last_updated": "2026-12-03T03:47:19.198Z",
+  "content_hash": "8ec30c20693c94e0035c95a1e06b58a6e03bb7e645ab7547172c965a981928fe",
+  "last_updated": "2026-12-03T05:47:35.300Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-02T14:23:26.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-03T05:00:04.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T03:00:20.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Fratello Talks: Our Favorite Watch Sightings In Movies And TV",
+      "url": "https://www.fratellowatches.com/fratello-talks-our-favorite-watch-sightings-in-movies-and-tv/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/01/Rolex-Day-Date-18238-5.jpg",
+      "peek_preview": "Watches have always had a place on the big and small screens. Sometimes they are little more than props, but now and then, a watch becomes part of a character’s identity or even a memorable part of a film or TV show. Fo...",
+      "categories": [
+        "Podcast"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-03T05:00:04.000Z",
+      "score_quality": 60,
+      "score_notif": 24,
+      "cluster": "20261203-c01b0077c85a",
+      "cluster_main": true
+    },
     {
       "title": "ノルケインが「インディペンデンス」に新ブレスレット採用の新作3モデルを追加",
       "url": "https://www.webchronos.net/news/180600/",
@@ -254,7 +271,7 @@
       "score_quality": 78,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -292,7 +309,7 @@
       "score_quality": 82,
       "score_notif": 66,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -817,7 +834,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing – The New Furlan Marri Community Design Lab, A Watch Shaped by Democratic Process",
@@ -1142,7 +1159,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
@@ -1574,24 +1591,6 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261130-18652580c6ce",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing The Louis Vuitton Tambour Convergence Mirror Steel: U Can’t Touch This",
-      "url": "https://www.fratellowatches.com/introducing-the-louis-vuitton-tambour-convergence-mirror-steel/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/WHW_LAUNCH26_TAMBOUR_CONVERGENCE_STEEL_STILL_LIFE_Convergence_050_NO_LOGO_300_DIGITAL_PRESS_KIT_2000x1600.jpg",
-      "peek_preview": "When someone asks me to take a key and scratch their watch, I usually thank them politely for the offer and walk away. Not this time. At La Fabrique du Temps Louis Vuitton in Geneva, I was invited to try scratching the...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T10:00:54.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261130-8fea60aaff08",
       "cluster_main": true
     },
     {
@@ -2133,7 +2132,7 @@
       "score_quality": 74,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Artur Akmaev Charts New Course with the Time Adrift",
@@ -2252,7 +2251,7 @@
       "score_quality": 75,
       "score_notif": 32,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Beda’a Angles Aventurine Watch Is A Quietly Excellent Art Deco Dress Piece",
