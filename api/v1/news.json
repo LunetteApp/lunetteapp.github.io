@@ -1,6 +1,6 @@
 {
-  "content_hash": "ea9d51d7176827595679c5ec2275e483b080cc4d31b035790a98193213c49405",
-  "last_updated": "2026-12-04T13:49:13.568Z",
+  "content_hash": "2b17807e3869b0a9c9089d36cea1d2554bdec0c893fbbc9ee96e4426d3ced861",
+  "last_updated": "2026-12-04T14:48:27.280Z",
   "premium": {
     "links": []
   },
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -595,7 +595,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -616,7 +616,7 @@
       "score_quality": 82,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -682,7 +682,7 @@
       "featured": false,
       "published_at": "2026-12-03T15:00:18.000Z",
       "score_quality": 46,
-      "score_notif": 60,
+      "score_notif": 34,
       "cluster": "20261203-7db05dada17c",
       "cluster_main": false
     },
@@ -749,7 +749,7 @@
       "featured": false,
       "published_at": "2026-12-03T14:00:36.000Z",
       "score_quality": 50,
-      "score_notif": 60,
+      "score_notif": 34,
       "cluster": "20261203-7db05dada17c",
       "cluster_main": true
     },
@@ -995,7 +995,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -1033,7 +1033,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -1362,7 +1362,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1461,7 +1461,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1591,21 +1591,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: The Results Are In: This Is The Furlan Marri Community Design Lab Watch",
-      "url": "https://www.hodinkee.com/articles/the-results-are-in-this-is-the-furlan-marri-community-design-lab-watch",
-      "image": "https://hodinkee.imgix.net/uploads/images/382ac634-59e0-48a8-bd6f-28d205ad529d/FM_CDL_CBR_2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Over 15,000 voters from almost every continent led to this slightly surprising release.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T14:00:00.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
-    },
-    {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
       "url": "https://www.uhrenkosmos.com/alain-silberstein-er-praegte-das-uhrendesign/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Alain-Silberstein-Designer-und-Innovator.jpg",
@@ -1623,7 +1608,7 @@
       "published_at": "2026-12-01T13:33:29.000Z",
       "score_quality": 80,
       "score_notif": 23,
-      "cluster": "20261126-ba4ac11adc29",
+      "cluster": "20261201-89875d52354d",
       "cluster_main": true
     },
     {
@@ -1703,7 +1688,7 @@
       "score_quality": 55,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
@@ -2068,8 +2053,8 @@
       "published_at": "2026-11-30T09:55:22.000Z",
       "score_quality": 70,
       "score_notif": 23,
-      "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": false
+      "cluster": "20261130-cc06d460b27e",
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
