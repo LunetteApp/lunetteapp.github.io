@@ -1,6 +1,6 @@
 {
-  "content_hash": "5543c980a91161f7c88ac7f9ba800323d3c0da4e1ab8094c9e43d8d8e2d971b7",
-  "last_updated": "2026-12-04T20:48:26.378Z",
+  "content_hash": "768e276d2069399feba93c280a6974e2f2605998a604c5ed702c9b18ff69bae4",
+  "last_updated": "2026-12-04T21:48:36.874Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T20:00:30.000Z"
     },
     {
@@ -43,9 +43,9 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T20:00:00.000Z"
+      "estimated_articles_per_day": 0.9,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T18:55:00.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -194,6 +194,21 @@
       "cluster_main": true
     },
     {
+      "title": "The 28 Most Iconic Watches of All Time and the Case for Each",
+      "url": "https://teddybaldassarre.com/blogs/watches/iconic-watches",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/A._Lange_Sohne_Lange_1_Ref_101.025_FL2.jpg?v=1796417283",
+      "peek_preview": "The definition of an iconic watch is, of course, highly subjective, and a consensus on what makes a watch iconic is just about impossible to achieve. However, most of us likely agree on several key points. An iconic wat...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-04T18:55:00.000Z",
+      "score_quality": 54,
+      "score_notif": 25,
+      "cluster": "20261204-4417a62e0474",
+      "cluster_main": true
+    },
+    {
       "title": "Hands-on – A. Lange & Söhne Saxonia Annual Calendar with Its New Reduced Diameter",
       "url": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/",
       "image": "https://monochrome-watches.com/app/uploads/2026/12/A-Lange-Sohne-Saxonia-Annual-Calendar-36mm-2026-review-15-600x237.jpg",
@@ -227,8 +242,8 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
-      "cluster_main": true
+      "cluster": "20261130-cc06d460b27e",
+      "cluster_main": false
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -578,7 +593,7 @@
       "published_at": "2026-12-04T00:00:32.000Z",
       "score_quality": 61,
       "score_notif": 34,
-      "cluster": "20261204-a2c46d6420a8",
+      "cluster": "20261130-71d076d3000d",
       "cluster_main": true
     },
     {
@@ -1138,7 +1153,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -1176,7 +1191,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -2147,7 +2162,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
@@ -2497,25 +2512,6 @@
       "score_notif": 32,
       "cluster": "20261126-8118f2b2138d",
       "cluster_main": false
-    },
-    {
-      "title": "Unimatic x Massena LAB Ghost Project, il toolwatch invisibile",
-      "url": "https://www.orologidiclasse.com/unimatic-x-massena-lab-ghost-project/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/11/unimatic-x-massena-lab-ghost-project.jpg",
-      "peek_preview": "Il mimetismo non è una questione di nascondersi, ma di fondersi. Unimatic e Massena Lab lo reinterpretano insieme con Ghost, la prima vera collezione congiunta dei due microbrand. Si tratta di due Modello Cinque al quar...",
-      "categories": [
-        "Brevi",
-        "Edizione Limitata",
-        "Microbrands"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-26T16:36:42.000Z",
-      "score_quality": 56,
-      "score_notif": 27,
-      "cluster": "20261126-d75ee58db575",
-      "cluster_main": true
     }
   ]
 }
