@@ -1,6 +1,6 @@
 {
-  "content_hash": "0b9f7972002e9c14bd4977579ff87f09fde173e14d6687f9d0e7b0e00d30252b",
-  "last_updated": "2026-12-04T15:48:40.988Z",
+  "content_hash": "4bc31ac9ec4535b58906d4e08f831acf01075bc88a2cd10e560280d631c523b3",
+  "last_updated": "2026-12-04T16:49:10.407Z",
   "premium": {
     "links": []
   },
@@ -9,28 +9,28 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T15:00:42.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T15:00:47.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T15:01:30.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T15:00:46.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-04T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -176,6 +176,21 @@
   ],
   "items": [
     {
+      "title": "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+      "url": "https://www.hodinkee.com/articles/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype",
+      "image": "https://hodinkee.imgix.net/uploads/articles/291d6d49-8a40-46e6-94e0-89b65a81d6fc/BAL-DEC-5-HERO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-04T16:00:00.000Z",
+      "score_quality": 35,
+      "score_notif": 14,
+      "cluster": "20261204-4e54f27303e7",
+      "cluster_main": true
+    },
+    {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
       "url": "https://monochrome-watches.com/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price/",
       "image": "https://monochrome-watches.com/app/uploads/2026/12/Holthinrichs-x-Sartory-Billard-New-Deco-Grand-Cru-and-Paauw-1-600x237.jpg",
@@ -279,7 +294,7 @@
       "score_quality": 74,
       "score_notif": 32,
       "cluster": "20261201-d44e0d3a489c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Interview – WatchAnish on The Escapement: Bringing the World of Independent Watchmaking to Las Vegas",
@@ -640,7 +655,7 @@
       "featured": false,
       "published_at": "2026-12-03T16:01:35.000Z",
       "score_quality": 77,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
       "cluster_main": false
     },
@@ -661,7 +676,7 @@
       "featured": false,
       "published_at": "2026-12-03T16:01:20.000Z",
       "score_quality": 82,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
       "cluster_main": true
     },
@@ -680,7 +695,7 @@
       "featured": false,
       "published_at": "2026-12-03T16:00:59.000Z",
       "score_quality": 70,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
       "cluster_main": true
     },
@@ -1176,7 +1191,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "News – Calling All Indie Watchmakers: Applications for the 2027-2028 LV Watch Prize are now Open",
@@ -1407,8 +1422,8 @@
       "published_at": "2026-12-01T21:00:42.000Z",
       "score_quality": 52,
       "score_notif": 34,
-      "cluster": "20261201-aae9143989d4",
-      "cluster_main": false
+      "cluster": "20261201-b7800b257bf0",
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein’s Anniversary Set Looks to the Future",
@@ -1428,7 +1443,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Atelier Wen Ancestra Bǎishí Watch For TimeForArt 2026",
@@ -1538,21 +1553,6 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-f29c766dbd79",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Baltic Stepgraph Pebble Collection",
-      "url": "https://www.hodinkee.com/articles/baltic-stepgraph-pebble-collection",
-      "image": "https://hodinkee.imgix.net/uploads/articles/0d35cb4e-63d0-4a33-a6e4-615c72f52196/bho.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The Paris-based microbrand brings back the two-register chronograph, this time with four natural stone dials.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T15:00:00.000Z",
-      "score_quality": 83,
-      "score_notif": 34,
-      "cluster": "20261201-aae9143989d4",
       "cluster_main": true
     },
     {
@@ -1797,7 +1797,7 @@
       "score_quality": 82,
       "score_notif": 32,
       "cluster": "20261201-d44e0d3a489c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Jaeger-LeCoultre Reverso Classic Monoface Small Seconds in 18K Pink Gold—The 1931 Proportions Return in Warmer Metal",
@@ -2451,6 +2451,42 @@
       "score_notif": 32,
       "cluster": "20261126-8118f2b2138d",
       "cluster_main": false
+    },
+    {
+      "title": "Unimatic x Massena LAB Ghost Project, il toolwatch invisibile",
+      "url": "https://www.orologidiclasse.com/unimatic-x-massena-lab-ghost-project/",
+      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/11/unimatic-x-massena-lab-ghost-project.jpg",
+      "peek_preview": "Il mimetismo non è una questione di nascondersi, ma di fondersi. Unimatic e Massena Lab lo reinterpretano insieme con Ghost, la prima vera collezione congiunta dei due microbrand. Si tratta di due Modello Cinque al quar...",
+      "categories": [
+        "Brevi",
+        "Edizione Limitata",
+        "Microbrands"
+      ],
+      "source_name": "Orologi di Classe",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-11-26T16:36:42.000Z",
+      "score_quality": 56,
+      "score_notif": 27,
+      "cluster": "20261126-d75ee58db575",
+      "cluster_main": true
+    },
+    {
+      "title": "Awake Son Mai Silver Leaf : 4 cadrans fumés, 1 boîtier de 38 mm",
+      "url": "https://www.welovewatches.fr/awake-son-mai-silver-leaf-4-cadrans-fumes-1-boitier-de-38-mm.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/awake-son-mai-silver-leaf-38mm-une-1940x1280-1.jpg",
+      "peek_preview": "Awake fait passer sa Son Mai Silver Leaf de 39 à 38 mm. Dévoilée début novembre, la nouvelle série associe quatre cadrans fumés en laque vietnamienne à un boîtier plus compact et étanche à 100...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-11-26T14:32:26.000Z",
+      "score_quality": 63,
+      "score_notif": 23,
+      "cluster": "20261126-09d16a4dbaaa",
+      "cluster_main": true
     }
   ]
 }
