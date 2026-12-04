@@ -1,6 +1,6 @@
 {
-  "content_hash": "fa309da5fd7890298db5cfd511d4922fbb81d024421765475b815b7daa4f5488",
-  "last_updated": "2026-12-04T09:48:50.070Z",
+  "content_hash": "62068f5026f430d1cdb262cc370611de90c101b096e915567d58a9d1bd9f7d6d",
+  "last_updated": "2026-12-04T10:48:13.915Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-04T06:00:21.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T10:00:57.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Fratello’s Top 5 Dive Watches Of 2026",
+      "url": "https://www.fratellowatches.com/fratellos-top-5-dive-watches-of-2026/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Grand-Seiko-WW2026-Divers-2.jpg",
+      "peek_preview": "Another Friday, another list! This week, we return to our year-end series with our five favorite dive watches released in 2026. Traditionally, dive watches have been the most popular category among enthusiasts. Other st...",
+      "categories": [
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-04T10:00:57.000Z",
+      "score_quality": 46,
+      "score_notif": 24,
+      "cluster": "20261204-c6a69eef65f0",
+      "cluster_main": true
+    },
     {
       "title": "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado’s Icon",
       "url": "https://monochrome-watches.com/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price/",
@@ -676,7 +693,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
@@ -817,7 +834,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Franck Muller Imperium Bloc: Diese „Tonneau“-Form hat Ecken und Kanten",
@@ -1149,7 +1166,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Video: Talking Roger Dubuis Retrograde Calendar Watches With Antoine Hastoy",
@@ -1187,24 +1204,6 @@
       "score_quality": 66,
       "score_notif": 34,
       "cluster": "20261202-1c103ce954eb",
-      "cluster_main": true
-    },
-    {
-      "title": "Who Was Constant Girard, The Founding Male Half Of Girard-Perregaux?",
-      "url": "https://www.fratellowatches.com/who-was-constant-girard-of-girard-perregaux/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/GP-Collage.jpg",
-      "peek_preview": "The history of watchmaking brands can be as complicated as the watches they produce. Take Girard-Perregaux, for instance. Its official founding date is 1856, but the story goes back further. The brand’s roots reach back...",
-      "categories": [
-        "In-Depth",
-        "Watch Talk"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T06:00:54.000Z",
-      "score_quality": 78,
-      "score_notif": 23,
-      "cluster": "20261202-4b7a14cfef2b",
       "cluster_main": true
     },
     {
@@ -1298,7 +1297,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1619,7 +1618,7 @@
       "score_quality": 54,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
@@ -1639,7 +1638,7 @@
       "score_quality": 55,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
