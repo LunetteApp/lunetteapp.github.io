@@ -1,6 +1,6 @@
 {
-  "content_hash": "dafbe8ed0170c9af4a3fb121359d1610085ab4919106172c35a9cb813ba91a6a",
-  "last_updated": "2026-12-03T22:47:46.228Z",
+  "content_hash": "b11792fd5ece5c547bc97dc8f6d828cc61c763e4b17840baba87b5940faf1c14",
+  "last_updated": "2026-12-04T00:48:31.133Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T20:00:00.000Z"
     },
     {
@@ -162,9 +162,9 @@
     {
       "source_name": "webChronos",
       "lang": "ja",
-      "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T03:00:20.000Z"
+      "estimated_articles_per_day": 2.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T00:00:32.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "シチズン アテッサより「Full Sapphire Bezel 限定モデル」第2弾が登場。夜霧と朝霧をイメージした2モデル",
+      "url": "https://www.webchronos.net/news/180924/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/attesa_sapphire_1.webp",
+      "peek_preview": "シチズンは「シチズン アテッサ」の新作として、「ACT Line エコ・ドライブ電波時計 Full Sapphire Bezel 限定モデル」の2モデルを2026年12月3日（木）に発売した。それぞれ「夜霧」と「朝霧」を […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-04T00:00:32.000Z",
+      "score_quality": 61,
+      "score_notif": 34,
+      "cluster": "20261130-71d076d3000d",
+      "cluster_main": true
+    },
     {
       "title": "Meet the Maker: Xeric CEO Mitch Greenblatt and the New Triptych II",
       "url": "https://wornandwound.com/meet-the-maker-xeric-ceo-mitch-greenblatt-and-the-new-triptych-ii/",
@@ -265,7 +280,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 61,
-      "cluster": "20261203-ad93970d02ba",
+      "cluster": "20261203-c932671e5bee",
       "cluster_main": true
     },
     {
@@ -347,7 +362,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -368,7 +383,7 @@
       "score_quality": 82,
       "score_notif": 67,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -387,7 +402,7 @@
       "score_quality": 70,
       "score_notif": 61,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -728,7 +743,7 @@
       "featured": false,
       "published_at": "2026-12-03T00:00:18.000Z",
       "score_quality": 54,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261203-cd52640debfa",
       "cluster_main": true
     },
@@ -1270,7 +1285,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1452,7 +1467,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -1960,7 +1975,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
@@ -2125,21 +2140,6 @@
       "score_notif": 34,
       "cluster": "20261129-9154148ca5fc",
       "cluster_main": true
-    },
-    {
-      "title": "アウェイクが「ソン・マイ シルバーリーフ」に直径38mmの4モデルを追加",
-      "url": "https://www.webchronos.net/news/180338/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/awake_sonmai_1.webp",
-      "peek_preview": "アウェイクが、「ソン・マイ シルバーリーフ」コレクションに、38mmケースを採用した新サイズモデルを追加した。本作は、「ヴィネット」と呼ばれる1970年代のデザインコードを踏襲しており、伝統漆芸の「ソン・マイ（Sơn M […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-11-29T00:00:32.000Z",
-      "score_quality": 63,
-      "score_notif": 23,
-      "cluster": "20261126-09d16a4dbaaa",
-      "cluster_main": false
     },
     {
       "title": "Weekend Reads: Blancpain Tilts the Carrousel 30 Degrees, a Puerto Rican Surfer Catches the Watch Bug, and Diamond Cellar Brings Rolex to Houston's Galleria",
