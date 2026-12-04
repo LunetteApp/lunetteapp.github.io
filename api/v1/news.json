@@ -1,6 +1,6 @@
 {
-  "content_hash": "030b3f0ae26db3c9c1da41e5e9d4c92a08652c8d6a4658dc09353b577cafb693",
-  "last_updated": "2026-12-04T08:48:17.907Z",
+  "content_hash": "fa309da5fd7890298db5cfd511d4922fbb81d024421765475b815b7daa4f5488",
+  "last_updated": "2026-12-04T09:48:50.070Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T08:00:52.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 2.1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T08:01:28.000Z"
     },
     {
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T07:15:20.000Z"
     },
     {
@@ -392,7 +392,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 61,
-      "cluster": "20261203-ad93970d02ba",
+      "cluster": "20261203-c932671e5bee",
       "cluster_main": true
     },
     {
@@ -514,7 +514,7 @@
       "score_quality": 70,
       "score_notif": 61,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -676,7 +676,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
@@ -817,7 +817,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Franck Muller Imperium Bloc: Diese „Tonneau“-Form hat Ecken und Kanten",
@@ -1149,7 +1149,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Video: Talking Roger Dubuis Retrograde Calendar Watches With Antoine Hastoy",
@@ -1558,9 +1558,9 @@
       "featured": false,
       "published_at": "2026-12-01T13:33:29.000Z",
       "score_quality": 80,
-      "score_notif": 32,
+      "score_notif": 23,
       "cluster": "20261126-ba4ac11adc29",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1619,7 +1619,7 @@
       "score_quality": 54,
       "score_notif": 34,
       "cluster": "20261201-97aafe385001",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
@@ -1807,7 +1807,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Casio G-Shock x Pokémon Review: Celebrating 30 Years of Catching ’Em All",
@@ -2003,7 +2003,7 @@
       "featured": false,
       "published_at": "2026-11-30T09:55:22.000Z",
       "score_quality": 70,
-      "score_notif": 32,
+      "score_notif": 23,
       "cluster": "20261126-ba4ac11adc29",
       "cluster_main": false
     },
@@ -2352,7 +2352,7 @@
       "score_quality": 56,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Montecristo Cala Maestra: un approdo per i quarant’anni di Locman",
@@ -2450,6 +2450,25 @@
       "score_quality": 60,
       "score_notif": 23,
       "cluster": "20261126-09d16a4dbaaa",
+      "cluster_main": true
+    },
+    {
+      "title": "Alain Silberstein (1950 -2026): A Eulogy",
+      "url": "https://deployant.com/alain-silberstein-1950-2026-a-eulogy/?utm_source=rss&utm_medium=rss&utm_campaign=alain-silberstein-1950-2026-a-eulogy",
+      "image": "https://deployant.com/wp-content/uploads/2019/10/alain-silberstein-close.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Alain Silberstein died on the morning of Wednesday, 25 November, in Besançon. Manuel Emch and Max Büsser, two of the people closest to his later work, both ma...",
+      "categories": [
+        "People",
+        "Portraits",
+        "alain silberstein"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-11-26T13:30:00.000Z",
+      "score_quality": 76,
+      "score_notif": 23,
+      "cluster": "20261126-ba4ac11adc29",
       "cluster_main": true
     }
   ]
