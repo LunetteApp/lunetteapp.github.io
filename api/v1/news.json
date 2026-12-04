@@ -1,6 +1,6 @@
 {
-  "content_hash": "4bc31ac9ec4535b58906d4e08f831acf01075bc88a2cd10e560280d631c523b3",
-  "last_updated": "2026-12-04T16:49:10.407Z",
+  "content_hash": "7c29026d36bde9f6fb736af06f7688bad9adbb4c387b4e41a9e4e05fb175b180",
+  "last_updated": "2026-12-04T17:48:31.108Z",
   "premium": {
     "links": []
   },
@@ -51,8 +51,8 @@
       "source_name": "A Timely Perspective",
       "lang": "en",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T17:46:51.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T17:38:34.000Z"
     },
     {
       "source_name": "Deployant",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T16:00:00.000Z"
     },
     {
@@ -176,18 +176,44 @@
   ],
   "items": [
     {
-      "title": "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
-      "url": "https://www.hodinkee.com/articles/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype",
-      "image": "https://hodinkee.imgix.net/uploads/articles/291d6d49-8a40-46e6-94e0-89b65a81d6fc/BAL-DEC-5-HERO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
-      "categories": [],
-      "source_name": "HODINKEE",
+      "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
+      "url": "https://www.atimelyperspective.com/part-2-vacheron-constantin-behind-the-scenes-as-a-concours-juror/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_1712-768x1024.jpeg",
+      "peek_preview": "In more than four decades of covering the watch industry, I have had some extraordinary experiences. One of those came months ago when Vacheron Constantin contacted me to ask if I would serve as a juror for its inaugura...",
+      "categories": [
+        "2026 Watch Shows, Events",
+        "Artistic watches",
+        "Collectors' Corner",
+        "Complicated Watches",
+        "Timepieces News, Reviews and Articles",
+        "Vacheron Constantin",
+        "Watch Shows, Exhibitions, Events",
+        "Alexandre Ghotbi",
+        "Aurel Bass",
+        "Benjamin Clymer",
+        "Carlos Alonso",
+        "christian Salmon",
+        "Dr. Helmut Crott",
+        "Felix Baumgartner",
+        "Hodinkee",
+        "Matteo Bega",
+        "Morgan Maillard",
+        "Nick Foules",
+        "Phillips",
+        "Roberta Naas",
+        "SJX Watches",
+        "Vacheron Constantin Concours D'Elegance Horlogerie 2026",
+        "Vacheron Constantin Ref. 6187",
+        "Xian Su",
+        "Yasmine Alshathry"
+      ],
+      "source_name": "A Timely Perspective",
       "lang": "en",
       "featured": false,
-      "published_at": "2026-12-04T16:00:00.000Z",
-      "score_quality": 35,
-      "score_notif": 14,
-      "cluster": "20261204-4e54f27303e7",
+      "published_at": "2026-12-04T17:38:34.000Z",
+      "score_quality": 65,
+      "score_notif": 24,
+      "cluster": "20261130-ad3bc3de2b33",
       "cluster_main": true
     },
     {
@@ -657,7 +683,7 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -678,7 +704,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -1191,7 +1217,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "News – Calling All Indie Watchmakers: Applications for the 2027-2028 LV Watch Prize are now Open",
@@ -1499,7 +1525,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -1614,7 +1640,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1841,9 +1867,9 @@
       "featured": false,
       "published_at": "2026-11-30T20:36:59.000Z",
       "score_quality": 54,
-      "score_notif": 27,
+      "score_notif": 24,
       "cluster": "20261130-ad3bc3de2b33",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Swatch Introduces a Winter Themed MoonSwatch Mission to Earthphase",
@@ -2059,7 +2085,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2469,23 +2495,6 @@
       "score_quality": 56,
       "score_notif": 27,
       "cluster": "20261126-d75ee58db575",
-      "cluster_main": true
-    },
-    {
-      "title": "Awake Son Mai Silver Leaf : 4 cadrans fumés, 1 boîtier de 38 mm",
-      "url": "https://www.welovewatches.fr/awake-son-mai-silver-leaf-4-cadrans-fumes-1-boitier-de-38-mm.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/awake-son-mai-silver-leaf-38mm-une-1940x1280-1.jpg",
-      "peek_preview": "Awake fait passer sa Son Mai Silver Leaf de 39 à 38 mm. Dévoilée début novembre, la nouvelle série associe quatre cadrans fumés en laque vietnamienne à un boîtier plus compact et étanche à 100...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-11-26T14:32:26.000Z",
-      "score_quality": 63,
-      "score_notif": 23,
-      "cluster": "20261126-09d16a4dbaaa",
       "cluster_main": true
     }
   ]
