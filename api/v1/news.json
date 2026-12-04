@@ -1,6 +1,6 @@
 {
-  "content_hash": "daf7ae2880858bc331ea43c5108fe9598834d110d1e9b506bac1c27a7c76d014",
-  "last_updated": "2026-12-04T18:48:57.914Z",
+  "content_hash": "4c0c92936ac8e3993e45ce5fe516bb38cdcea1be6707f7be81911c24f6d049c8",
+  "last_updated": "2026-12-04T19:48:10.625Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T18:00:08.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T18:00:23.000Z"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T18:00:00.000Z"
     },
     {
@@ -560,7 +560,7 @@
       "published_at": "2026-12-04T00:00:32.000Z",
       "score_quality": 61,
       "score_notif": 34,
-      "cluster": "20261130-71d076d3000d",
+      "cluster": "20261204-a2c46d6420a8",
       "cluster_main": true
     },
     {
@@ -638,7 +638,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 34,
-      "cluster": "20261203-ad93970d02ba",
+      "cluster": "20261203-c932671e5bee",
       "cluster_main": true
     },
     {
@@ -760,7 +760,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -922,7 +922,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
@@ -1063,7 +1063,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Franck Muller Imperium Bloc: Diese „Tonneau“-Form hat Ecken und Kanten",
@@ -1347,7 +1347,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Franck Muller Puts the Pink Panther to Work",
@@ -2129,7 +2129,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
@@ -2278,7 +2278,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261124-d067ba094d24",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Weekend Reads: Blancpain Tilts the Carrousel 30 Degrees, a Puerto Rican Surfer Catches the Watch Bug, and Diamond Cellar Brings Rolex to Houston's Galleria",
@@ -2497,6 +2497,23 @@
       "score_quality": 56,
       "score_notif": 27,
       "cluster": "20261126-d75ee58db575",
+      "cluster_main": true
+    },
+    {
+      "title": "Awake Son Mai Silver Leaf : 4 cadrans fumés, 1 boîtier de 38 mm",
+      "url": "https://www.welovewatches.fr/awake-son-mai-silver-leaf-4-cadrans-fumes-1-boitier-de-38-mm.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/awake-son-mai-silver-leaf-38mm-une-1940x1280-1.jpg",
+      "peek_preview": "Awake fait passer sa Son Mai Silver Leaf de 39 à 38 mm. Dévoilée début novembre, la nouvelle série associe quatre cadrans fumés en laque vietnamienne à un boîtier plus compact et étanche à 100...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-11-26T14:32:26.000Z",
+      "score_quality": 60,
+      "score_notif": 18,
+      "cluster": "20261126-09d16a4dbaaa",
       "cluster_main": true
     }
   ]
