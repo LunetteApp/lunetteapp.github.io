@@ -1,6 +1,6 @@
 {
-  "content_hash": "971e095194f7d7504e0498783d1666d9cbdb8a267422216944a3a84fa1252174",
-  "last_updated": "2026-12-04T12:47:49.392Z",
+  "content_hash": "ea9d51d7176827595679c5ec2275e483b080cc4d31b035790a98193213c49405",
+  "last_updated": "2026-12-04T13:49:13.568Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T12:00:05.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T12:00:00.000Z"
     },
     {
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-03T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-04T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T12:00:00.000Z"
     },
     {
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T11:58:08.000Z"
     },
     {
@@ -176,6 +176,32 @@
   ],
   "items": [
     {
+      "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
+      "url": "https://deployant.com/f-p-journe-opens-first-singapore-boutique-at-raffles/?utm_source=rss&utm_medium=rss&utm_campaign=f-p-journe-opens-first-singapore-boutique-at-raffles",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/mike-tay.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors F.P.Journe has officially opened its first boutique in Singapore, located within the Raffles Arcade at Raffles Singapore. The opening ceremony on 25 November...",
+      "categories": [
+        "Champagnes",
+        "Deployant Event",
+        "Food and Drinks",
+        "Horological Lifestyle",
+        "Watches",
+        "Boutique",
+        "champagne",
+        "F.P.Journe",
+        "the hour glass",
+        "wine"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-04T13:30:00.000Z",
+      "score_quality": 64,
+      "score_notif": 53,
+      "cluster": "20261204-89e8bc39b441",
+      "cluster_main": true
+    },
+    {
       "title": "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
       "url": "https://www.fratellowatches.com/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding/",
       "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Orient-Star-M45-F8-Mechanical-Moon-Phase-Hand-Winding-RE-BW0008B_a.jpg",
@@ -191,7 +217,7 @@
       "score_quality": 74,
       "score_notif": 32,
       "cluster": "20261201-d44e0d3a489c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Interview – WatchAnish on The Escapement: Bringing the World of Independent Watchmaking to Las Vegas",
@@ -743,7 +769,7 @@
       "featured": false,
       "published_at": "2026-12-03T13:30:00.000Z",
       "score_quality": 50,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261203-94cf6c798bc3",
       "cluster_main": true
     },
@@ -969,7 +995,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -1007,7 +1033,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -1435,7 +1461,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1577,7 +1603,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -1781,7 +1807,7 @@
       "score_quality": 82,
       "score_notif": 32,
       "cluster": "20261201-d44e0d3a489c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Jaeger-LeCoultre Reverso Classic Monoface Small Seconds in 18K Pink Gold—The 1931 Proportions Return in Warmer Metal",
@@ -1845,7 +1871,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Casio G-Shock x Pokémon Review: Celebrating 30 Years of Catching ’Em All",
@@ -2390,7 +2416,7 @@
       "score_quality": 56,
       "score_notif": 34,
       "cluster": "20261125-d73255aa98ca",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Montecristo Cala Maestra: un approdo per i quarant’anni di Locman",
@@ -2453,25 +2479,6 @@
       "score_notif": 32,
       "cluster": "20261126-8118f2b2138d",
       "cluster_main": false
-    },
-    {
-      "title": "Unimatic x Massena LAB Ghost Project, il toolwatch invisibile",
-      "url": "https://www.orologidiclasse.com/unimatic-x-massena-lab-ghost-project/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/11/unimatic-x-massena-lab-ghost-project.jpg",
-      "peek_preview": "Il mimetismo non è una questione di nascondersi, ma di fondersi. Unimatic e Massena Lab lo reinterpretano insieme con Ghost, la prima vera collezione congiunta dei due microbrand. Si tratta di due Modello Cinque al quar...",
-      "categories": [
-        "Brevi",
-        "Edizione Limitata",
-        "Microbrands"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-26T16:36:42.000Z",
-      "score_quality": 70,
-      "score_notif": 34,
-      "cluster": "20261126-d75ee58db575",
-      "cluster_main": true
     }
   ]
 }
