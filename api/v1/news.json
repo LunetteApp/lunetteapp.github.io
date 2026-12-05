@@ -1,6 +1,6 @@
 {
-  "content_hash": "f011710932ab8554537a62b9fad86a63c5dbdc3aa4751a754a2c3452e87056ac",
-  "last_updated": "2026-12-05T13:47:29.658Z",
+  "content_hash": "22aae6dc08a1a76aded35164627a5503984c6561c19a9fdd255949fe33521b10",
+  "last_updated": "2026-12-05T14:48:17.219Z",
   "premium": {
     "links": []
   },
@@ -58,7 +58,7 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-05T13:30:00.000Z"
     },
     {
@@ -78,9 +78,9 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T12:01:28.000Z"
+      "estimated_articles_per_day": 2.6,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-05T14:30:36.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "New releases from Parmigiani Fleurier, Formex, Armin Strom, and more",
+      "url": "https://timeandtidewatches.com/parmigiani-fluerier-formex-armin-strom-last-week-in-watches/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/IMG_0061.jpeg",
+      "peek_preview": "It’s another week of heavy hitters, with Parmigiani Fleurier unveiling a one-of-a-kind pocket watch and Armin Strom debuting the third limited-edition chapter of its Tribute² series. But there’s plenty of interest at ot...",
+      "categories": [
+        "Last Week in Watches",
+        "last week in watches"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-05T14:30:36.000Z",
+      "score_quality": 37,
+      "score_notif": 24,
+      "cluster": "20261205-7959db4367ef",
+      "cluster_main": true
+    },
     {
       "title": "TAG Heuer Carrera Chronograph Year of the Goat: 39 mm Glassbox in Warm Beige & Rose Gold",
       "url": "https://deployant.com/new-tag-heuer-carrera-chronograph-year-of-the-goat/?utm_source=rss&utm_medium=rss&utm_campaign=new-tag-heuer-carrera-chronograph-year-of-the-goat",
@@ -415,7 +433,7 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
+      "cluster": "20261130-cc06d460b27e",
       "cluster_main": true
     },
     {
@@ -456,8 +474,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261204-9fa3ce3362b0",
-      "cluster_main": true
+      "cluster": "20261130-ad3bc3de2b33",
+      "cluster_main": false
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -766,7 +784,7 @@
       "published_at": "2026-12-04T00:00:32.000Z",
       "score_quality": 61,
       "score_notif": 34,
-      "cluster": "20261204-a2c46d6420a8",
+      "cluster": "20261130-71d076d3000d",
       "cluster_main": true
     },
     {
@@ -1128,7 +1146,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
@@ -1269,7 +1287,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Franck Muller Imperium Bloc: Diese „Tonneau“-Form hat Ecken und Kanten",
@@ -1326,7 +1344,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
@@ -1364,7 +1382,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
@@ -1689,7 +1707,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1765,7 +1783,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hublot and Jeff Koons take the MP-14 Origin into wild high jewellery territory",
@@ -1807,7 +1825,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -2275,7 +2293,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
@@ -2311,25 +2329,6 @@
       "score_quality": 84,
       "score_notif": 24,
       "cluster": "20261130-bf25e2dcb5b2",
-      "cluster_main": true
-    },
-    {
-      "title": "KNIS Kyoto introduces new KOKU model that takes marking the time literally",
-      "url": "https://timeandtidewatches.com/knis-kyoto-introduces-new-koku-model-that-takes-marking-the-time-literally/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/KNIS-Koku-feature-2.jpg",
-      "peek_preview": "When it comes to celebrating a connection to pretty much anything in wristwatch form, it can be difficult to find the right balance in how obvious that connection is. If it is too overt, it could potentially turn away c...",
-      "categories": [
-        "Micro Mondays",
-        "dress watch",
-        "japanese"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-29T14:30:40.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261129-28c8c5348de4",
       "cluster_main": true
     },
     {
