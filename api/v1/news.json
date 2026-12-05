@@ -1,6 +1,6 @@
 {
-  "content_hash": "8b88a2c9183e8028878e88c5480429bd926cfba35d26ac66a229e911e7dfe47c",
-  "last_updated": "2026-12-05T10:47:50.006Z",
+  "content_hash": "9ea911f995b332466da0d21e23ba2cf3ba919ee56fbac26240d8a15993586fdd",
+  "last_updated": "2026-12-05T11:47:59.127Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-05T10:00:20.000Z"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T18:00:08.000Z"
     },
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-04T07:15:20.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-05T11:14:44.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,31 @@
     }
   ],
   "items": [
+    {
+      "title": "Parmigiani Fleurier L’Ondine: Unikat zum 76. Geburtstag von Michel Parmigiani",
+      "url": "https://www.uhrenkosmos.com/parmigiani-fleurier-londine-minutenrepetition/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Michel-Parmigiani-und-die-Taschenuhr-LOndine.jpg",
+      "peek_preview": "Eine historische Minutenrepetition mit Chronograph, neu eingekleidet als Objet d’Art: Mit der Taschenuhr L’Ondine beschließt Parmigiani Fleurier sein Jubiläumsjahr. Die Premiere fand am 2. Dezember 2026 im Wiener Loosha...",
+      "categories": [
+        "Aktuelle Uhren",
+        "Marken & Macher",
+        "Parmigiani Fleurier",
+        "Michel Parmigiani",
+        "Minutenrepetition",
+        "Parmigiani Fleurier L'Ondine",
+        "Repetitionsschlagwerk",
+        "Restaurierung",
+        "Taschenuhr"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-05T11:14:44.000Z",
+      "score_quality": 76,
+      "score_notif": 34,
+      "cluster": "20261202-35196dc569e9",
+      "cluster_main": false
+    },
     {
       "title": "The Furlan Marri Community Design Lab Watch: How Can 15,000 People Be Wrong?",
       "url": "https://www.fratellowatches.com/furlan-marri-community-design-lab/",
@@ -208,7 +233,7 @@
       "published_at": "2026-12-05T08:01:19.000Z",
       "score_quality": 74,
       "score_notif": 34,
-      "cluster": "20261126-d75ee58db575",
+      "cluster": "20261205-5e630e0272fc",
       "cluster_main": true
     },
     {
@@ -347,8 +372,8 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
-      "cluster_main": true
+      "cluster": "20261130-cc06d460b27e",
+      "cluster_main": false
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -388,8 +413,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261204-9fa3ce3362b0",
-      "cluster_main": true
+      "cluster": "20261130-ad3bc3de2b33",
+      "cluster_main": false
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -858,7 +883,7 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -879,7 +904,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -1522,7 +1547,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1739,7 +1764,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1818,7 +1843,7 @@
       "score_quality": 55,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
@@ -2165,7 +2190,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2489,25 +2514,6 @@
       "score_quality": 70,
       "score_notif": 32,
       "cluster": "20261126-8118f2b2138d",
-      "cluster_main": false
-    },
-    {
-      "title": "Unimatic x Massena LAB Ghost Project, il toolwatch invisibile",
-      "url": "https://www.orologidiclasse.com/unimatic-x-massena-lab-ghost-project/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/11/unimatic-x-massena-lab-ghost-project.jpg",
-      "peek_preview": "Il mimetismo non è una questione di nascondersi, ma di fondersi. Unimatic e Massena Lab lo reinterpretano insieme con Ghost, la prima vera collezione congiunta dei due microbrand. Si tratta di due Modello Cinque al quar...",
-      "categories": [
-        "Brevi",
-        "Edizione Limitata",
-        "Microbrands"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-26T16:36:42.000Z",
-      "score_quality": 46,
-      "score_notif": 34,
-      "cluster": "20261126-d75ee58db575",
       "cluster_main": false
     }
   ]
