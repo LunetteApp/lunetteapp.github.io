@@ -1,6 +1,6 @@
 {
-  "content_hash": "43ad19bacc8ac9db117932e8fe8501ab1c90fc97b08fccc5e20384c9bb60aba5",
-  "last_updated": "2026-12-06T01:47:50.413Z",
+  "content_hash": "350d158f9afd0249fc69d045b83d4ae95fe372c567afd65dde79f5a2ba1bb4a0",
+  "last_updated": "2026-12-06T03:50:32.024Z",
   "premium": {
     "links": []
   },
@@ -163,8 +163,8 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-06T00:00:59.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T03:00:32.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "レイモンド ウェイルがアンスラサイトカラーを取り入れた「フリーランサー」の新作2種を発表",
+      "url": "https://www.webchronos.net/news/181337/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/RW_freelancer_1.webp",
+      "peek_preview": "レイモンド ウェイルが、「フリーランサー RW1212」と「フリーランサー コンプリートカレンダー」の新作を発表した。いずれもアンスラサイトの落ち着いたカラーリングを取り入れた。前者はムーブメントのコーティングに、後者は […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-06T03:00:32.000Z",
+      "score_quality": 54,
+      "score_notif": 62,
+      "cluster": "20261206-24ddb8a98ef1",
+      "cluster_main": true
+    },
     {
       "title": "Weekend Reads: Vacheron Constantin's 63 Complications, Alain Silberstein's Final Colors, and a Featherweight Rolex Daytona",
       "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-5",
@@ -384,7 +399,7 @@
       "featured": false,
       "published_at": "2026-12-05T03:00:47.000Z",
       "score_quality": 61,
-      "score_notif": 69,
+      "score_notif": 34,
       "cluster": "20261205-d6146f3c3aef",
       "cluster_main": true
     },
@@ -821,7 +836,7 @@
       "published_at": "2026-12-04T00:00:32.000Z",
       "score_quality": 61,
       "score_notif": 34,
-      "cluster": "20261204-a2c46d6420a8",
+      "cluster": "20261130-71d076d3000d",
       "cluster_main": true
     },
     {
@@ -899,7 +914,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 34,
-      "cluster": "20261203-c932671e5bee",
+      "cluster": "20261203-ad93970d02ba",
       "cluster_main": true
     },
     {
@@ -1021,7 +1036,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -1839,7 +1854,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -1954,21 +1969,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261201-27ee58621a7f",
-      "cluster_main": true
-    },
-    {
-      "title": "ラドー「ダイヤスター オリジナル スケルトン」に温かみのあるゴールドカラーの新作2モデルが登場",
-      "url": "https://www.webchronos.net/news/180563/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/rado_diastar_1.webp",
-      "peek_preview": "ラドーは、オーバル型のケースにスケルトンムーブメントを組み合わせた「ダイヤスター オリジナル スケルトン」に、イエローゴールドカラーとローズゴールドカラーの新作2モデルを追加した。ダイアルから見えるのは、搭載するスケルト […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-12-01T03:00:02.000Z",
-      "score_quality": 63,
-      "score_notif": 34,
-      "cluster": "20261201-7dc42bbcaff7",
       "cluster_main": true
     },
     {
@@ -2232,7 +2232,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2274,7 +2274,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
