@@ -1,6 +1,6 @@
 {
-  "content_hash": "d2ac40ff9fbf966ecc9f02072261353cff613a21f7c12ba52987f0d6096753c0",
-  "last_updated": "2026-12-06T08:47:57.575Z",
+  "content_hash": "9bec7471f30018fbe20ce37ef6976bc9ab521829a35a68e1caefaa00be88da3a",
+  "last_updated": "2026-12-06T10:47:43.192Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-06T06:00:57.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T10:00:34.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T15:00:39.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T10:35:02.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-06T08:01:54.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T11:14:44.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T09:47:35.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,48 @@
     }
   ],
   "items": [
+    {
+      "title": "Buying Guide – Five of the Finest Watches With Grand Feu Enamel Dials Below EUR 5000",
+      "url": "https://monochrome-watches.com/buying-guide-enamel-dials-selten-de-rijke-and-co-o-hora-pictor-ukiyo-seiko-value-proposition/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/10/HoraPictor-Smoked-Ocean-Volcano-Grey-Enamel-Dial-Accessible-10-600x237.jpg",
+      "peek_preview": "When it comes to dials, there’s a seemingly endless range of styles to choose from. From simple lacquered dials to intricately engraved options, and from very classical to very exotic, we’ve pretty much seen it all. And...",
+      "categories": [
+        "De Rijke Watches & Co",
+        "O&HoraPictor",
+        "Seiko",
+        "Selten",
+        "Ukiyo",
+        "2026",
+        "Buying Guide",
+        "Dress Watches",
+        "Value Proposition"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T10:35:02.000Z",
+      "score_quality": 71,
+      "score_notif": 24,
+      "cluster": "20261206-4320f40bdf3f",
+      "cluster_main": true
+    },
+    {
+      "title": "The Watch And The Wearer: Bluey Truscott’s Gold Rolex",
+      "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-bluey-truscotts-gold-rolex/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Bluey-Truscotts-Gold-Rolex-cover.jpg",
+      "peek_preview": "Some watches just tell the time; others also tell a life. The Australian War Memorial holds a gold Rolex with a cracked crystal and a broken bracelet. It belonged to one of Australia’s best-loved airmen, Keith “Bluey” W...",
+      "categories": [
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T10:00:34.000Z",
+      "score_quality": 82,
+      "score_notif": 38,
+      "cluster": "20261206-b2f59cb27058",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On: Sartory Billard SB04-E Shanga Watch With Hand-Crafted Recycled Glass Dial Made In Tanzania",
       "url": "https://www.ablogtowatch.com/hands-on-sartory-billard-sb04-e-shanga-watch-with-hand-crafted-recycled-glass-dial-made-in-tanzania/",
@@ -537,8 +579,8 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
-      "cluster_main": true
+      "cluster": "20261130-cc06d460b27e",
+      "cluster_main": false
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -578,8 +620,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261130-ad3bc3de2b33",
-      "cluster_main": false
+      "cluster": "20261204-9fa3ce3362b0",
+      "cluster_main": true
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -1048,7 +1090,7 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
@@ -1069,7 +1111,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261203-d268bc5fd346",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
@@ -1155,8 +1197,8 @@
       "published_at": "2026-12-03T15:00:08.000Z",
       "score_quality": 54,
       "score_notif": 34,
-      "cluster": "20261203-25dbe7d04887",
-      "cluster_main": false
+      "cluster": "20261203-8f5e36b4581b",
+      "cluster_main": true
     },
     {
       "title": "Parmigiani Fleurier L’Ondine: il capolavoro dei due anniversari",
@@ -1273,27 +1315,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing – Stone Dials for the Nivada Chronomaster & Super Antarctic 100 Years",
-      "url": "https://monochrome-watches.com/stone-dials-for-the-nivada-chronomaster-super-antarctic-100-years-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Nivada-Super-Antarctic-and-Chronomaster-100-Years-Stone-Dial-Editions-3-600x237.jpg",
-      "peek_preview": "Like many brands, Nivada Grenchen had to face the quartz crisis in the 1970s and failed to adapt to the demand for electronic and battery-powered watches. A shame for such a historic name, until the late 2010s, when ent...",
-      "categories": [
-        "Nivada Grenchen",
-        "2026",
-        "Chronographs",
-        "Novelty",
-        "Sports watch"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T08:00:45.000Z",
-      "score_quality": 79,
-      "score_notif": 34,
-      "cluster": "20261203-25dbe7d04887",
-      "cluster_main": true
-    },
-    {
       "title": "Yema x Silberstein Marine 3 : l’ultime éclat de couleur d’Alain Silberstein",
       "url": "https://www.welovewatches.fr/yema-x-silberstein-marine-3-lultime-eclat-de-couleur-dalain-silberstein.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-yema-marine-3-x-alain-silberstein.jpg",
@@ -1308,23 +1329,6 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261203-f7eb5912e4df",
-      "cluster_main": true
-    },
-    {
-      "title": "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
-      "url": "https://www.fratellowatches.com/rjs-best-watches-of-2026-featuring-piaget-chopard-fleming-rolex-and-more/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Fleming-Series-1-Mark-II-12.jpg",
-      "peek_preview": "As my colleagues who’ve already had their turns have explained, we’re nearing 2027, which means it’s time to make lists. That sounds easy enough, but narrowing down my favorites isn’t always straightforward when we’re e...",
-      "categories": [
-        "Best Of"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T06:00:16.000Z",
-      "score_quality": 44,
-      "score_notif": 23,
-      "cluster": "20261203-74cf6ce670af",
       "cluster_main": true
     },
     {
@@ -1771,7 +1775,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1847,7 +1851,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hublot and Jeff Koons take the MP-14 Origin into wild high jewellery territory",
@@ -1889,7 +1893,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -2267,7 +2271,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2493,23 +2497,6 @@
       "score_quality": 48,
       "score_notif": 34,
       "cluster": "20261127-26204f01f929",
-      "cluster_main": true
-    },
-    {
-      "title": "Citizen L Rainell : la goutte d’eau qui fait déborder le style",
-      "url": "https://www.welovewatches.fr/citizen-l-rainell-la-goutte-deau-qui-fait-deborder-le-style.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/presentation-citizen-l-rainell-et-rainell-mini.jpg",
-      "peek_preview": "Les montres Citizen n'ont pas fini de nous surprendre en cette année anniversaire ! Alors que la marque japonaise fête les 50 ans de sa toute première montre à énergie solaire, elle enrichit sa collection...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-11-27T06:30:00.000Z",
-      "score_quality": 44,
-      "score_notif": 34,
-      "cluster": "20261127-702f32a4b998",
       "cluster_main": true
     }
   ]
