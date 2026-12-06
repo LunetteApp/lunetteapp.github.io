@@ -1,6 +1,6 @@
 {
-  "content_hash": "406900fb09d9028b40f517de63d7b713e381d82b5b698e4ecdab646ae949b10c",
-  "last_updated": "2026-12-05T18:47:41.495Z",
+  "content_hash": "5b36d2b56ff4458098f2f0beeb111523c6e6cf8c32232bb3542f1ac02fbff6f2",
+  "last_updated": "2026-12-06T00:47:37.341Z",
   "premium": {
     "links": []
   },
@@ -15,7 +15,7 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.8,
+      "estimated_articles_per_day": 1.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-05T15:00:51.000Z"
     },
@@ -43,7 +43,7 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.9,
+      "estimated_articles_per_day": 0.8,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-04T18:55:00.000Z"
     },
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-05T18:44:55.000Z"
     },
     {
@@ -163,8 +163,8 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T03:00:47.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T00:00:59.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -399,7 +399,7 @@
       "featured": false,
       "published_at": "2026-12-05T00:00:26.000Z",
       "score_quality": 64,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261205-d45f23918f9c",
       "cluster_main": true
     },
@@ -555,7 +555,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -574,7 +574,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -1838,7 +1838,7 @@
       "published_at": "2026-12-01T13:33:29.000Z",
       "score_quality": 80,
       "score_notif": 23,
-      "cluster": "20261201-89875d52354d",
+      "cluster": "20261130-cc06d460b27e",
       "cluster_main": true
     },
     {
@@ -1969,21 +1969,6 @@
       "score_quality": 63,
       "score_notif": 34,
       "cluster": "20261201-7dc42bbcaff7",
-      "cluster_main": true
-    },
-    {
-      "title": "ヴァシュロン・コンスタンタンの「フィフティーシックス」が刷新！ 新デザインの2モデルが登場",
-      "url": "https://www.webchronos.net/news/180543/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/vc_fiftysix_1-1.webp",
-      "peek_preview": "ヴァシュロン・コンスタンタンは「フィフティーシックス」コレクションのデザインを刷新し、「フィフティーシックス・オートマティック」と「フィフティーシックス・コンプリートカレンダー」の新作を発表した。いずれのモデルにも、明度 […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-12-01T00:00:44.000Z",
-      "score_quality": 58,
-      "score_notif": 34,
-      "cluster": "20261201-fd32710a7099",
       "cluster_main": true
     },
     {
@@ -2247,7 +2232,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
