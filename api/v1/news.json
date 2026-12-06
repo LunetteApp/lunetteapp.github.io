@@ -1,6 +1,6 @@
 {
-  "content_hash": "350d158f9afd0249fc69d045b83d4ae95fe372c567afd65dde79f5a2ba1bb4a0",
-  "last_updated": "2026-12-06T03:50:32.024Z",
+  "content_hash": "261af0251e9a8574f376eec4f51a9fb90f898156ac23905041b1ae293de4c299",
+  "last_updated": "2026-12-06T06:47:37.938Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T10:00:20.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T06:00:57.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-06T03:00:32.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Sunday Morning Showdown — Dutch Treat Edition: Lebois & Co Stroopwafel Vs. Holthinrichs Hagelslag",
+      "url": "https://www.fratellowatches.com/sunday-morning-showdown-dutch-treat-edition-lebois-co-stroopwafel-vs-holthinrichs-hagelslag/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LeBois-Co-Stroopwafel-VS-Holthinrichs-Hagelslag_HEADER_2.jpg",
+      "peek_preview": "Good morning, and welcome to another Sunday Morning Showdown. As always, make yourself a warm cup of coffee or tea, and sit back and relax. Yesterday, here in the Netherlands, we celebrated Sinterklaas, when children tr...",
+      "categories": [
+        "Sunday Morning Showdown"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T06:00:57.000Z",
+      "score_quality": 44,
+      "score_notif": 25,
+      "cluster": "20261206-7433eeb02e28",
+      "cluster_main": true
+    },
     {
       "title": "レイモンド ウェイルがアンスラサイトカラーを取り入れた「フリーランサー」の新作2種を発表",
       "url": "https://www.webchronos.net/news/181337/",
@@ -570,7 +587,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -589,7 +606,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -836,7 +853,7 @@
       "published_at": "2026-12-04T00:00:32.000Z",
       "score_quality": 61,
       "score_notif": 34,
-      "cluster": "20261130-71d076d3000d",
+      "cluster": "20261204-a2c46d6420a8",
       "cluster_main": true
     },
     {
@@ -1273,23 +1290,6 @@
       "score_quality": 44,
       "score_notif": 23,
       "cluster": "20261203-74cf6ce670af",
-      "cluster_main": true
-    },
-    {
-      "title": "Fratello Talks: Our Favorite Watch Sightings In Movies And TV",
-      "url": "https://www.fratellowatches.com/fratello-talks-our-favorite-watch-sightings-in-movies-and-tv/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/01/Rolex-Day-Date-18238-5.jpg",
-      "peek_preview": "Watches have always had a place on the big and small screens. Sometimes they are little more than props, but now and then, a watch becomes part of a character’s identity or even a memorable part of a film or TV show. Fo...",
-      "categories": [
-        "Podcast"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T05:00:04.000Z",
-      "score_quality": 60,
-      "score_notif": 24,
-      "cluster": "20261203-c01b0077c85a",
       "cluster_main": true
     },
     {
@@ -1853,7 +1853,7 @@
       "published_at": "2026-12-01T13:33:29.000Z",
       "score_quality": 80,
       "score_notif": 23,
-      "cluster": "20261130-cc06d460b27e",
+      "cluster": "20261201-89875d52354d",
       "cluster_main": true
     },
     {
@@ -2232,7 +2232,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2274,7 +2274,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261130-71d076d3000d",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
