@@ -1,6 +1,6 @@
 {
-  "content_hash": "0205b2e8f1df8c0b8f6ce487cbc44b6b2c729777d9a0da8927938b7be11b9d3b",
-  "last_updated": "2026-12-06T13:47:36.558Z",
+  "content_hash": "26edb2e1ff9dc32d6e28febcdd06b2bfe93ce8e1a61cf388d81705ee7b4857b1",
+  "last_updated": "2026-12-06T14:47:45.999Z",
   "premium": {
     "links": []
   },
@@ -58,7 +58,7 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-06T13:30:00.000Z"
     },
     {
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-06T07:00:16.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T14:30:37.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -176,12 +176,32 @@
   ],
   "items": [
     {
+      "title": "Tangens puts a Danish spin on the ’70s steel sports watch with its Komposition Automatic",
+      "url": "https://timeandtidewatches.com/tangens-komposition-automatic-micro-mondays/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-tangens-komposition-automatic-storm-capsule.jpg",
+      "peek_preview": "Hands-on with the Tangens Komposition Automatic, a Danish steel sports watch with an angular case and matte suede dials in blue and purple The post Tangens puts a Danish spin on the ’70s steel sports watch with its Komp...",
+      "categories": [
+        "Micro Mondays",
+        "meta:micro-mondays",
+        "micro mondays"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T14:30:37.000Z",
+      "score_quality": 79,
+      "score_notif": 61,
+      "cluster": "20261206-a98e0f7c7ba9",
+      "cluster_main": true
+    },
+    {
       "title": "Record Watch Auctions vs the Pre-Owned Market: Commentary and Think Piece",
       "url": "https://deployant.com/record-watch-auctions-vs-the-pre-owned-market-commentary/?utm_source=rss&utm_medium=rss&utm_campaign=record-watch-auctions-vs-the-pre-owned-market-commentary",
       "image": "https://deployant.com/wp-content/uploads/2026/12/Slider1-for-deployant.jpeg",
       "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors On 25 November, a unique F.P. Journe Chronographe sold for SGD17 million at a charity auction in Singapore. It came at the end of a month in which sales by Ph...",
       "categories": [
         "Auctions",
+        "Opinion",
         "Akrivia",
         "auction results",
         "journe",
@@ -606,7 +626,7 @@
       "score_quality": 78,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -646,8 +666,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261204-9fa3ce3362b0",
-      "cluster_main": true
+      "cluster": "20261130-ad3bc3de2b33",
+      "cluster_main": false
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -690,7 +710,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -709,7 +729,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -1034,7 +1054,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 34,
-      "cluster": "20261203-c932671e5bee",
+      "cluster": "20261203-ad93970d02ba",
       "cluster_main": true
     },
     {
@@ -1156,7 +1176,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -1702,7 +1722,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1998,7 +2018,7 @@
       "score_quality": 55,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
@@ -2202,26 +2222,6 @@
       "cluster_main": true
     },
     {
-      "title": "Seiko teams up with Honda to celebrate one of Japan’s coolest little motorcycles",
-      "url": "https://timeandtidewatches.com/seiko-motocompo-seiko-5-video/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-seiko-motocompo-seiko-5-sports.jpg",
-      "peek_preview": "Seiko celebrates Honda’s iconic Motocompo folding scooter with a yellow-dialled, 36.4mm Seiko 5 Sports Field Series limited to 8,000 pieces. The post Seiko teams up with Honda to celebrate one of Japan’s coolest little...",
-      "categories": [
-        "Video",
-        "meta:short",
-        "Seiko",
-        "seiko 5"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T14:30:47.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261130-2f693cebc7d4",
-      "cluster_main": true
-    },
-    {
       "title": "Renaud Tixier Monday Skeleton: Hands-on Review",
       "url": "https://deployant.com/renaud-tixier-monday-skeleton-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=renaud-tixier-monday-skeleton-hands-on-review",
       "image": "https://deployant.com/wp-content/uploads/2026/11/renaud-tixier-wrist.jpg",
@@ -2297,7 +2297,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
