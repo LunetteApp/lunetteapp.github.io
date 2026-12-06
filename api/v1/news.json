@@ -1,6 +1,6 @@
 {
-  "content_hash": "a32b4231d7a3227c0ed37f6b2e8a2fd0c7524d88e5a93a0fab3c9e6f3b093def",
-  "last_updated": "2026-12-06T07:47:23.783Z",
+  "content_hash": "d2ac40ff9fbf966ecc9f02072261353cff613a21f7c12ba52987f0d6096753c0",
+  "last_updated": "2026-12-06T08:47:57.575Z",
   "premium": {
     "links": []
   },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-05T08:01:19.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-06T08:01:54.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-06T07:00:16.000Z"
     },
     {
@@ -99,7 +99,7 @@
     {
       "source_name": "Watch Insanity",
       "lang": "it",
-      "estimated_articles_per_day": 0.3,
+      "estimated_articles_per_day": 0.2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-01T16:37:47.000Z"
     },
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On: Sartory Billard SB04-E Shanga Watch With Hand-Crafted Recycled Glass Dial Made In Tanzania",
+      "url": "https://www.ablogtowatch.com/hands-on-sartory-billard-sb04-e-shanga-watch-with-hand-crafted-recycled-glass-dial-made-in-tanzania/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Sartory-Billard-SB04-E-Shanga-glass-dial-watch-6-768x346.jpg",
+      "peek_preview": "French watchmaker Sartory Billard has produced a new limited-edition watch featuring hand-crafted recycled glass dials made in Africa. Limited to 100 pieces, the watch is known as the Sartory Billard SB04-E Shanga, whic...",
+      "categories": [
+        "Wrist Time Reviews",
+        "Watch Reviews Over $500"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T08:01:54.000Z",
+      "score_quality": 81,
+      "score_notif": 68,
+      "cluster": "20261206-40b43aad7ea2",
+      "cluster_main": true
+    },
     {
       "title": "Split turns on the light for a cause with its In The Skies chrono",
       "url": "https://timeandtidewatches.com/split-in-the-skies-chrono-hands-on/",
@@ -519,8 +537,8 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster": "20261204-c7d005e9f7d9",
+      "cluster_main": true
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -604,7 +622,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -623,7 +641,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -948,7 +966,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 34,
-      "cluster": "20261203-c932671e5bee",
+      "cluster": "20261203-ad93970d02ba",
       "cluster_main": true
     },
     {
@@ -1070,7 +1088,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -1753,7 +1771,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -1829,7 +1847,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hublot and Jeff Koons take the MP-14 Origin into wild high jewellery territory",
@@ -2021,7 +2039,7 @@
       "published_at": "2026-11-30T23:10:34.000Z",
       "score_quality": 74,
       "score_notif": 32,
-      "cluster": "20261126-8118f2b2138d",
+      "cluster": "20261130-e1c05a47a7ca",
       "cluster_main": true
     },
     {
@@ -2493,30 +2511,6 @@
       "score_notif": 34,
       "cluster": "20261127-702f32a4b998",
       "cluster_main": true
-    },
-    {
-      "title": "JLC Reverso Classic Monoface Small Seconds: Rotgold im Maß von 1931",
-      "url": "https://www.uhrenkosmos.com/jlc-classic-monoface-small-seconds-rotgold/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Jaeger-LeCoultre-Reverso-in-Rosegold-Opener.jpg",
-      "peek_preview": "Jaeger-LeCoultre lanciert die Reverso Classic Monoface Small Seconds in 18 Karat Rotgold. Mit 40,1 × 24,4 Millimetern kommt sie den Proportionen der Ur-Reverso von 1931 nahe.",
-      "categories": [
-        "Aktuelle Uhren",
-        "Jaeger-LeCoultre",
-        "Marken & Macher",
-        "Art Deco",
-        "Jaeger-LeCoultre Reverso",
-        "Jaeger-LeCoultre Reverso Classic",
-        "Reverso Classic Monoface Small Seconds",
-        "Rotgold"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-11-26T21:09:33.000Z",
-      "score_quality": 74,
-      "score_notif": 32,
-      "cluster": "20261126-8118f2b2138d",
-      "cluster_main": false
     }
   ]
 }
