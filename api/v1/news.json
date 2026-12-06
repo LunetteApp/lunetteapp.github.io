@@ -1,6 +1,6 @@
 {
-  "content_hash": "5b36d2b56ff4458098f2f0beeb111523c6e6cf8c32232bb3542f1ac02fbff6f2",
-  "last_updated": "2026-12-06T00:47:37.341Z",
+  "content_hash": "43ad19bacc8ac9db117932e8fe8501ab1c90fc97b08fccc5e20384c9bb60aba5",
+  "last_updated": "2026-12-06T01:47:50.413Z",
   "premium": {
     "links": []
   },
@@ -71,7 +71,7 @@
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 1.6,
+      "estimated_articles_per_day": 1.5,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-03T19:27:39.000Z"
     },
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-06T00:00:59.000Z"
     },
     {
@@ -511,8 +511,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261130-ad3bc3de2b33",
-      "cluster_main": false
+      "cluster": "20261204-9fa3ce3362b0",
+      "cluster_main": true
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -555,7 +555,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -574,7 +574,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -899,7 +899,7 @@
       "published_at": "2026-12-03T18:05:44.000Z",
       "score_quality": 72,
       "score_notif": 34,
-      "cluster": "20261203-ad93970d02ba",
+      "cluster": "20261203-c932671e5bee",
       "cluster_main": true
     },
     {
@@ -1021,7 +1021,7 @@
       "score_quality": 70,
       "score_notif": 34,
       "cluster": "20261203-ad93970d02ba",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
@@ -1839,7 +1839,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -2004,7 +2004,7 @@
       "published_at": "2026-11-30T23:10:34.000Z",
       "score_quality": 74,
       "score_notif": 32,
-      "cluster": "20261130-e1c05a47a7ca",
+      "cluster": "20261126-8118f2b2138d",
       "cluster_main": true
     },
     {
@@ -2232,7 +2232,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2495,6 +2495,30 @@
       "score_notif": 34,
       "cluster": "20261127-702f32a4b998",
       "cluster_main": true
+    },
+    {
+      "title": "JLC Reverso Classic Monoface Small Seconds: Rotgold im Maß von 1931",
+      "url": "https://www.uhrenkosmos.com/jlc-classic-monoface-small-seconds-rotgold/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Jaeger-LeCoultre-Reverso-in-Rosegold-Opener.jpg",
+      "peek_preview": "Jaeger-LeCoultre lanciert die Reverso Classic Monoface Small Seconds in 18 Karat Rotgold. Mit 40,1 × 24,4 Millimetern kommt sie den Proportionen der Ur-Reverso von 1931 nahe.",
+      "categories": [
+        "Aktuelle Uhren",
+        "Jaeger-LeCoultre",
+        "Marken & Macher",
+        "Art Deco",
+        "Jaeger-LeCoultre Reverso",
+        "Jaeger-LeCoultre Reverso Classic",
+        "Reverso Classic Monoface Small Seconds",
+        "Rotgold"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-11-26T21:09:33.000Z",
+      "score_quality": 74,
+      "score_notif": 32,
+      "cluster": "20261126-8118f2b2138d",
+      "cluster_main": false
     }
   ]
 }
