@@ -1,6 +1,6 @@
 {
-  "content_hash": "66d76a481ad51687997c0f9bb1fa06f40359c62b8d3b1650d61e5eb9ff36c8d7",
-  "last_updated": "2026-12-07T10:47:59.310Z",
+  "content_hash": "95719727538adcb1b52c7a5cc6d10a3571a3a85a7fa69f7e6d15afaaa45f0772",
+  "last_updated": "2026-12-07T11:47:56.267Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T09:01:32.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T11:05:36.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -92,9 +92,9 @@
     {
       "source_name": "Perpetual Passion",
       "lang": "it",
-      "estimated_articles_per_day": 0,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-11T12:48:19.000Z"
+      "estimated_articles_per_day": 0.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T11:23:06.000Z"
     },
     {
       "source_name": "Watch Insanity",
@@ -114,8 +114,8 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-04T11:58:08.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T11:33:00.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:28:26.000Z"
     },
     {
@@ -175,6 +175,64 @@
     }
   ],
   "items": [
+    {
+      "title": "F.P.Journe, la passione per le sfide",
+      "url": "https://giornaleorologi.it/2026/12/07/f-p-journe-sfide-tecniche/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/Journe_Resonance_IG_copertina-copia-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - F.P.Journe, la passione per le sfide Ricordate il parallelo fra François-Paul Journe e Abraham-Louis Breguet? Qualche settimana fa, su queste pagine, ho cercato di ricostruire le ragioni della...",
+      "categories": [
+        "Approfondimenti"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-07T11:33:00.000Z",
+      "score_quality": 47,
+      "score_notif": 24,
+      "cluster": "20261207-6852d5cf689a",
+      "cluster_main": true
+    },
+    {
+      "title": "A. Lange & Söhne presenta il nuovo Odysseus in platino",
+      "url": "https://www.perpetualpassion.com/2026/12/07/a-lange-sohne-odysseus-platino-2026/",
+      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/3.png",
+      "peek_preview": "A sette anni dal debutto della sua prima collezione di orologi sportivi, A. Lange & Söhne introduce una [...] L'articolo A. Lange & Söhne presenta il nuovo Odysseus in platino proviene da PERPETUAL PASSION.",
+      "categories": [
+        "A. Lange & Söhne",
+        "Just In",
+        "a. lange & shone",
+        "home"
+      ],
+      "source_name": "Perpetual Passion",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-07T11:23:06.000Z",
+      "score_quality": 61,
+      "score_notif": 74,
+      "cluster": "20261207-754c403e69e7",
+      "cluster_main": false
+    },
+    {
+      "title": "Introducing – The New Chopard Classic Tour Auto Chronograph 2027",
+      "url": "https://monochrome-watches.com/introducing-chopard-mille-miglia-classic-chronograph-tour-auto-2027-specs-review-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Chopard-Classic-Chronograph-Tour-Auto-2027-Featured-600x237.jpg",
+      "peek_preview": "Chopard has introduced the Classic Chronograph Tour Auto 2027, a special edition of its Mille Miglia Classic Chronograph, as it takes over from Baltic as the Official Partner and Timekeeper of the French classic car ral...",
+      "categories": [
+        "Chopard",
+        "2026",
+        "Chronographs",
+        "Novelty",
+        "Sports watch"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-07T11:05:36.000Z",
+      "score_quality": 78,
+      "score_notif": 63,
+      "cluster": "20261207-1f95b59d4c0f",
+      "cluster_main": true
+    },
     {
       "title": "A. Lange & Söhne Odysseus Platin: Schwergewicht mit Understatement",
       "url": "https://www.uhrenkosmos.com/a-lange-soehne-odysseus-platin-schwergewicht/",
@@ -685,7 +743,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
@@ -841,8 +899,8 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
-      "cluster_main": true
+      "cluster": "20261130-cc06d460b27e",
+      "cluster_main": false
     },
     {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
@@ -882,8 +940,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261130-ad3bc3de2b33",
-      "cluster_main": false
+      "cluster": "20261204-9fa3ce3362b0",
+      "cluster_main": true
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -926,7 +984,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -945,7 +1003,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -1351,28 +1409,7 @@
       "published_at": "2026-12-03T16:01:35.000Z",
       "score_quality": 77,
       "score_notif": 34,
-      "cluster": "20261203-d268bc5fd346",
-      "cluster_main": false
-    },
-    {
-      "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
-      "url": "https://monochrome-watches.com/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Armin-Strom-Tribute2-Palladium-engraved-dial-video-review-7-600x237.jpg",
-      "peek_preview": "What constitutes a perfect watchmaking marriage? While it may differ for each of us, it will almost certainly be a mix of material selection, colour and texture, finishing, and, of course, mechanics. One watch that migh...",
-      "categories": [
-        "Armin Strom",
-        "2026",
-        "Dress Watches",
-        "Independent Watchmaking",
-        "video"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T16:01:20.000Z",
-      "score_quality": 82,
-      "score_notif": 34,
-      "cluster": "20261203-d268bc5fd346",
+      "cluster": "20261203-043e3357829e",
       "cluster_main": true
     },
     {
@@ -1863,7 +1900,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1962,7 +1999,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -2080,7 +2117,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -2115,7 +2152,7 @@
       "score_quality": 65,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
@@ -2438,7 +2475,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
@@ -2457,46 +2494,6 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261130-ad55ec42cea1",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: The Citizen ATTESA Ever Since Blends Atomic Precision With Wintry Magic",
-      "url": "https://www.ablogtowatch.com/hands-on-limited-edition-citizen-attesa-ever-since-blends-atomic-precision-with-wintry-magic/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Citizen-Atteas-Ever-Since-LOR-Crop-768x346.jpg",
-      "peek_preview": "Despite living in the sunshine and near-perpetual summertime of coastal Southern California, I’ve always loved winter weather, especially around the holidays. There’s a sort of peace and clarity to snowy holiday nights...",
-      "categories": [
-        "Hands-On",
-        "Moonphase Watches",
-        "Perpetual Calendar Watches",
-        "Titanium Watches",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500",
-        "World Timer Watches"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T08:01:15.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261130-71d076d3000d",
-      "cluster_main": true
-    },
-    {
-      "title": "Shaping the Tourbillon: Ernest Guinand",
-      "url": "https://watchesbysjx.com/2026/11/historical-tourbillon-constructors-ernest-guinand.html",
-      "image": "https://watchesbysjx.com/wp-content/uploads/2026/11/Ernest-Guinand-Profile-3x2-header-300x200.jpg",
-      "peek_preview": "On the evening of October 20, 1879, a 66-year-old watchmaker walking home in Le Locle fell into the flooded Bied River and drowned. A passer-by found his body on the bank the next morning. The death notice in Le Nationa...",
-      "categories": [
-        "Knowledge"
-      ],
-      "source_name": "SJX Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-30T01:00:31.000Z",
-      "score_quality": 84,
-      "score_notif": 24,
-      "cluster": "20261130-bf25e2dcb5b2",
       "cluster_main": true
     }
   ]
