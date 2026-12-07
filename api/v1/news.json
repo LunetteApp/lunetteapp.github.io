@@ -1,6 +1,6 @@
 {
-  "content_hash": "95719727538adcb1b52c7a5cc6d10a3571a3a85a7fa69f7e6d15afaaa45f0772",
-  "last_updated": "2026-12-07T11:47:56.267Z",
+  "content_hash": "567a41de411d24e683088dddc41665e1303ae0a11d1c9938a321216500e042b4",
+  "last_updated": "2026-12-07T12:47:48.291Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T11:05:36.000Z"
     },
     {
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-06T14:30:37.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T12:00:53.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -93,7 +93,7 @@
       "source_name": "Perpetual Passion",
       "lang": "it",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T11:23:06.000Z"
     },
     {
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T11:33:00.000Z"
     },
     {
@@ -176,12 +176,34 @@
   ],
   "items": [
     {
+      "title": "A look inside Armin Strom, a truly integrated watchmaker",
+      "url": "https://timeandtidewatches.com/armin-strom-manufacture-tour-video/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/armin-strom-maunfacture-1.jpg",
+      "peek_preview": "A truly vertically integrated brand is a rare bird in today's market, but Armin Strom seem to have hit the perfectly polished nail on the head The post A look inside Armin Strom, a truly integrated watchmaker appeared f...",
+      "categories": [
+        "Video",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-07T12:00:53.000Z",
+      "score_quality": 72,
+      "score_notif": 25,
+      "cluster": "20261207-e9811b22b1dc",
+      "cluster_main": true
+    },
+    {
       "title": "F.P.Journe, la passione per le sfide",
       "url": "https://giornaleorologi.it/2026/12/07/f-p-journe-sfide-tecniche/",
       "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/Journe_Resonance_IG_copertina-copia-1024x683.jpg",
       "peek_preview": "Per l'articolo completo - F.P.Journe, la passione per le sfide Ricordate il parallelo fra François-Paul Journe e Abraham-Louis Breguet? Qualche settimana fa, su queste pagine, ho cercato di ricostruire le ragioni della...",
       "categories": [
-        "Approfondimenti"
+        "Approfondimenti",
+        "F.P.Journe",
+        "F.P.Journe Chronomètre à Résonance",
+        "F.P.Journe Chronomètre Furtif",
+        "F.P.Journe FCC"
       ],
       "source_name": "Giornale degli Orologi",
       "lang": "it",
@@ -1900,7 +1922,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -2117,27 +2139,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
-    },
-    {
-      "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
-      "url": "https://timeandtidewatches.com/longines-conquest-chrono-ski-edition-2027-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/longines-conquest-chrono-ski-edition-2027-1.jpg",
-      "peek_preview": "A closer look at the Longines Conquest Chrono Ski Edition, a 104g chronograph with a titanium case, carbon bezel and textured snowflake dial The post Longines gives the Conquest Chrono a lighter touch with the Ski Editi...",
-      "categories": [
-        "Hands On",
-        "chronograph",
-        "conquest",
-        "longines"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T11:00:06.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines Conquest Chrono Ski Edition 2027: A Lightweight Watch For Snowy Slopes",
@@ -2152,7 +2154,7 @@
       "score_quality": 65,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
@@ -2475,7 +2477,7 @@
       "score_quality": 70,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "One Hand, Three Dials: Mermont Refreshes La Parfaite",
