@@ -1,6 +1,6 @@
 {
-  "content_hash": "723f559b1c9863477835139c20f422ab8ef48ce6c13286e1041c58d0215421f5",
-  "last_updated": "2026-12-07T18:49:17.512Z",
+  "content_hash": "618d1591e817af282fc48cd3909225d3f9b396fabd90b97d485759b303cfed0a",
+  "last_updated": "2026-12-07T19:48:49.594Z",
   "premium": {
     "links": []
   },
@@ -51,8 +51,8 @@
       "source_name": "A Timely Perspective",
       "lang": "en",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-04T17:38:34.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T18:52:53.000Z"
     },
     {
       "source_name": "Deployant",
@@ -78,8 +78,8 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 2.4,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T18:00:52.000Z"
     },
     {
@@ -100,14 +100,14 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T18:00:00.000Z"
     },
     {
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T18:09:13.000Z"
     },
     {
@@ -176,6 +176,26 @@
   ],
   "items": [
     {
+      "title": "A. Lange & Sohne Brings Platinum To Odysseus",
+      "url": "https://www.atimelyperspective.com/a-lange-sohne-brings-platinum-to-odysseus/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/ALS_363_025_B01_ODYSSEUS_2026.jpg-1024x683.jpeg",
+      "peek_preview": "There is something wonderfully indulgent about crafting a sports watch in platinum and pairing it with a black rubber strap. It is an exercise in contrasts that German watchmaker A. Lange & Söhne pulls off particularly...",
+      "categories": [
+        "A. Lange & Sohne",
+        "Timepieces News, Reviews and Articles",
+        "A. Lange & Sohne Odysseus Platinum",
+        "platinum watches"
+      ],
+      "source_name": "A Timely Perspective",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-07T18:52:53.000Z",
+      "score_quality": 68,
+      "score_notif": 74,
+      "cluster": "20261207-754c403e69e7",
+      "cluster_main": false
+    },
+    {
       "title": "Squale Corallo Ultra-Fin x seconde/seconde/: novità 2026",
       "url": "https://www.orologidiclasse.com/squale-corallo-ultra-fin-seconde-seconde/",
       "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/squale-corallo-ultra-fin-seconde-seconde.jpg",
@@ -192,7 +212,7 @@
       "score_quality": 72,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -214,7 +234,7 @@
       "score_quality": 74,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -1159,8 +1179,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261130-ad3bc3de2b33",
-      "cluster_main": false
+      "cluster": "20261204-9fa3ce3362b0",
+      "cluster_main": true
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -1203,7 +1223,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
@@ -1222,7 +1242,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261204-2890609d98ef",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
@@ -2164,7 +2184,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -2221,7 +2241,7 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
@@ -2257,7 +2277,7 @@
       "score_quality": 65,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
@@ -2301,7 +2321,7 @@
       "score_quality": 55,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Electra Meca Electra Blue Bird : Test & Avis",
@@ -2484,24 +2504,6 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261130-7708897786a8",
-      "cluster_main": true
-    },
-    {
-      "title": "Nuovo King Seiko VANAC Cosmic Tokyo: galassie urbane",
-      "url": "https://www.orologidiclasse.com/king-seiko-vanac-cosmic-tokyo/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/11/king-seiko-vanac-cosmic-tokyo-hkf005j1.jpg",
-      "peek_preview": "Non tutte le galassie sono costituite da stelle. Quella che ha ispirato il nuovo King Seiko VANAC Cosmic Tokyo (HKF005J1) è composta da milioni di luci artificiali: quelle della capitale giapponese. Sul quadrante nero,...",
-      "categories": [
-        "Novità Orologi",
-        "Sportivo"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-11-30T14:58:11.000Z",
-      "score_quality": 68,
-      "score_notif": 34,
-      "cluster": "20261130-7b72c5398462",
       "cluster_main": true
     }
   ]
