@@ -1,6 +1,6 @@
 {
-  "content_hash": "160a91d1e91d47fcb982f4b073534696d1c03c77b686a917881b129871cfc6c3",
-  "last_updated": "2026-12-07T09:48:50.409Z",
+  "content_hash": "66d76a481ad51687997c0f9bb1fa06f40359c62b8d3b1650d61e5eb9ff36c8d7",
+  "last_updated": "2026-12-07T10:47:59.310Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:00:48.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:01:32.000Z"
     },
     {
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:00:02.000Z"
     },
     {
@@ -58,14 +58,14 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:00:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T09:00:00.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-06T09:47:35.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-07T09:28:26.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,30 @@
     }
   ],
   "items": [
+    {
+      "title": "A. Lange & Söhne Odysseus Platin: Schwergewicht mit Understatement",
+      "url": "https://www.uhrenkosmos.com/a-lange-soehne-odysseus-platin-schwergewicht/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/A.-Lange-Soehne-Odysseus-Platin-363.025-Aufmacher-UK.jpg",
+      "peek_preview": "Sieben Jahre nach der Premiere ihrer ersten serienmäßig gefertigten Edelstahl-Armbanduhr präsentiert die A. Lange & Söhne ihre begehrte Odysseus in Platin. Zum seltenen Gehäusematerial gesellen sich ein neu gestaltetes...",
+      "categories": [
+        "Aktuell",
+        "A. Lange & Söhne",
+        "Aktuelle Uhren",
+        "A. Lange & Söhne Kaliber L155.1",
+        "A. Lange & Söhne Odysseus",
+        "A. Lange & Söhne Odysseus Chronograph",
+        "A. Lange & Söhne Odysseus Titan",
+        "Platingehäuse"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-07T09:28:26.000Z",
+      "score_quality": 71,
+      "score_notif": 74,
+      "cluster": "20261207-754c403e69e7",
+      "cluster_main": false
+    },
     {
       "title": "First Look – The A. Lange & Söhne Odysseus now in Platinum",
       "url": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
@@ -451,7 +475,7 @@
       "featured": false,
       "published_at": "2026-12-06T10:00:34.000Z",
       "score_quality": 82,
-      "score_notif": 38,
+      "score_notif": 34,
       "cluster": "20261206-b2f59cb27058",
       "cluster_main": true
     },
@@ -661,7 +685,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
@@ -817,7 +841,7 @@
       "published_at": "2026-12-04T18:00:00.000Z",
       "score_quality": 78,
       "score_notif": 23,
-      "cluster": "20261130-cc06d460b27e",
+      "cluster": "20261204-c7d005e9f7d9",
       "cluster_main": true
     },
     {
@@ -858,8 +882,8 @@
       "published_at": "2026-12-04T17:38:34.000Z",
       "score_quality": 65,
       "score_notif": 24,
-      "cluster": "20261204-9fa3ce3362b0",
-      "cluster_main": true
+      "cluster": "20261130-ad3bc3de2b33",
+      "cluster_main": false
     },
     {
       "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
@@ -1839,7 +1863,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1938,7 +1962,7 @@
       "score_quality": 79,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
@@ -2056,7 +2080,7 @@
       "score_quality": 80,
       "score_notif": 23,
       "cluster": "20261130-cc06d460b27e",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
@@ -2091,7 +2115,7 @@
       "score_quality": 65,
       "score_notif": 34,
       "cluster": "20261201-d13f5bcbde8c",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "MeisterSinger Pangaea Bordeaux Edition: Mehr als eine Uhr für die Feiertage",
@@ -2473,31 +2497,6 @@
       "score_quality": 84,
       "score_notif": 24,
       "cluster": "20261130-bf25e2dcb5b2",
-      "cluster_main": true
-    },
-    {
-      "title": "GPHG 2026 Winners: The Seven Watches I Would Buy",
-      "url": "https://deployant.com/gphg-2026-winners-the-seven-watches-i-would-buy/?utm_source=rss&utm_medium=rss&utm_campaign=gphg-2026-winners-the-seven-watches-i-would-buy",
-      "image": "https://deployant.com/wp-content/uploads/2026/11/Winners_L1260385_regory_Maillot_point_of_views_ch_42901c98cb-for-deployant.jpeg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors The 26th Grand Prix d’Horlogerie de Genève handed out 20 prizes on 7 November 2026 in Geneva, and Rexhep Rexhepi’s Chronograph Flyback took the Aiguille d’Or....",
-      "categories": [
-        "Opinion",
-        "Watches",
-        "clegeur",
-        "daniel roth",
-        "Ferdinand Berthoud",
-        "GPHG",
-        "grand seiko",
-        "parmigiani",
-        "Rexhep Rexhepi"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-11-29T13:30:00.000Z",
-      "score_quality": 47,
-      "score_notif": 24,
-      "cluster": "20261129-453d2c1cd3ed",
       "cluster_main": true
     }
   ]
