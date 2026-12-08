@@ -1,6 +1,6 @@
 {
-  "content_hash": "27d95dd07a4d42eca09d07c85002df1ce27fd0e924fe304d4fc6f2f91049340e",
-  "last_updated": "2026-12-08T19:47:45.227Z",
+  "content_hash": "b411dbcaf63fb93391fc08ffdf98c7d5cd039a7858cb017279dcaef33e9a0431",
+  "last_updated": "2026-12-08T20:48:00.953Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T19:00:34.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -93,7 +93,7 @@
       "source_name": "Perpetual Passion",
       "lang": "it",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T17:28:31.000Z"
     },
     {
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-07T20:10:49.000Z"
     },
     {
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T19:00:22.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: Clemence Munro MKII",
+      "url": "https://www.hodinkee.com/articles/clemence-munro-mkii",
+      "image": "https://hodinkee.imgix.net/uploads/articles/ffd5f443-2aaa-40ec-ab94-7ab8fb8f914e/Hero_Pitch-Black-Portrait_HQ.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Clemence Watches updates their most wearable watch with subtle refinements that beg the question: what more could you want for under $1,000?",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T20:00:00.000Z",
+      "score_quality": 74,
+      "score_notif": 61,
+      "cluster": "20261208-75088e1ece92",
+      "cluster_main": true
+    },
     {
       "title": "Ming’s Final Launch of the Year is a Three Piece Collaboration with Artist Jason Anderson",
       "url": "https://wornandwound.com/mings-final-launch-of-the-year-is-a-three-piece-collaboration-with-artist-jason-anderson/",
@@ -274,7 +289,7 @@
       "score_quality": 80,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
@@ -311,7 +326,7 @@
       "score_quality": 78,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -779,7 +794,7 @@
       "featured": false,
       "published_at": "2026-12-07T20:10:49.000Z",
       "score_quality": 45,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261207-23698fc6d59b",
       "cluster_main": true
     },
@@ -797,7 +812,7 @@
       "featured": false,
       "published_at": "2026-12-07T20:00:19.000Z",
       "score_quality": 72,
-      "score_notif": 57,
+      "score_notif": 34,
       "cluster": "20261207-34cb86be7ed5",
       "cluster_main": true
     },
@@ -2027,21 +2042,6 @@
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
       "cluster_main": false
-    },
-    {
-      "title": "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-      "url": "https://www.hodinkee.com/articles/watch-spotting-at-the-hodinkee-happy-hour-november-2026",
-      "image": "https://hodinkee.imgix.net/uploads/articles/9ffa9c2c-b232-41ef-bcc0-813062554ca1/_43A7587.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The crowd (and watches) in the room didn't disappoint.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T18:00:00.000Z",
-      "score_quality": 38,
-      "score_notif": 22,
-      "cluster": "20261203-cba247bdeecd",
-      "cluster_main": true
     },
     {
       "title": "Oris Saddles Up With Yellowstone Creator Taylor Sheridan’s Bosque Ranch",
