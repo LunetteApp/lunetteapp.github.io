@@ -1,6 +1,6 @@
 {
-  "content_hash": "d0744e2c75665ecb9dcc71950a0456c4272d6cfbe8644bc96ae8a1feb3981cee",
-  "last_updated": "2026-12-08T14:48:21.765Z",
+  "content_hash": "314fd00e6e22b91dbae62e9f4d8efd2f0b261e9f308251e9f645946b1411a5b9",
+  "last_updated": "2026-12-08T15:48:03.419Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T20:00:19.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T15:00:09.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:00:20.000Z"
     },
     {
@@ -80,7 +80,7 @@
       "lang": "en",
       "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-08T14:30:08.000Z"
+      "latest_article_at": "2026-12-08T15:30:11.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -135,8 +135,8 @@
       "source_name": "Le Calibre",
       "lang": "fr",
       "estimated_articles_per_day": 0,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-11-01T15:45:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T14:50:29.000Z"
     },
     {
       "source_name": "Uhrenkosmos",
@@ -175,6 +175,58 @@
     }
   ],
   "items": [
+    {
+      "title": "Goldin enters the watch auction market with a little help from Fred Savage",
+      "url": "https://timeandtidewatches.com/goldin-enters-the-watch-auction-market-news/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-timepiece-grading-goldin-auction.webp",
+      "peek_preview": "Goldin launches its inaugural watch auction, with every timepiece independently authenticated by Fred Savage’s Timepiece Grading Specialists. The post Goldin enters the watch auction market with a little help from Fred...",
+      "categories": [
+        "News",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T15:30:11.000Z",
+      "score_quality": 63,
+      "score_notif": 52,
+      "cluster": "20261208-78d51e5adf1f",
+      "cluster_main": true
+    },
+    {
+      "title": "Review: The Ressence Type 11 Is a Greatest Hits Album With Bonus Tracks",
+      "url": "https://wornandwound.com/review/review-the-ressence-type-11-is-a-greatest-hits-album-with-bonus-tracks/",
+      "image": "https://wornandwound.com/library/uploads/2026/11/RESSENCE_TYPE11_4.jpg",
+      "peek_preview": "With the Type 11, Ressence put a long-standing gripe about its watches to rest. Though all used the completely proprietary ROCS module for indicating the time, they were driven by ETA movements. While this worked, and w...",
+      "categories": [
+        "Review"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T15:00:09.000Z",
+      "score_quality": 82,
+      "score_notif": 43,
+      "cluster": "20261208-f113f02d5066",
+      "cluster_main": true
+    },
+    {
+      "title": "Casio CMK-100 : Un montre de terrain automatique sobre mais réussie",
+      "url": "https://www.lecalibre.com/casio-cmk-100/?utm_source=rss&utm_medium=rss&utm_campaign=casio-cmk-100",
+      "image": "https://www.lecalibre.com/wp-content/uploads/2026/12/casio-cmk-100-avis.png",
+      "peek_preview": "Après avoir fait ses premiers pas dans l’univers de la montre automatique avec les Edifice EFK-100 et EFK-200, Casio continue sa route mécanique et propose cette fois une montre de terrain, bien plus sportive et aventur...",
+      "categories": [
+        "Actualité des montres"
+      ],
+      "source_name": "Le Calibre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-08T14:50:29.000Z",
+      "score_quality": 64,
+      "score_notif": 67,
+      "cluster": "20261208-d09b57e2f0eb",
+      "cluster_main": true
+    },
     {
       "title": "The French took over our London Studio for a quick rendez-vous",
       "url": "https://timeandtidewatches.com/vive-lhorlogerie-time-tide-london-wrap-events/",
@@ -324,7 +376,7 @@
       "published_at": "2026-12-08T11:14:33.000Z",
       "score_quality": 68,
       "score_notif": 31,
-      "cluster": "20261201-b7800b257bf0",
+      "cluster": "20261208-075b4ff4bffb",
       "cluster_main": true
     },
     {
@@ -618,7 +670,7 @@
       "score_quality": 72,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -640,7 +692,7 @@
       "score_quality": 74,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -1389,7 +1441,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
@@ -1819,7 +1871,7 @@
       "score_quality": 61,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
@@ -2372,23 +2424,6 @@
       "cluster_main": true
     },
     {
-      "title": "Recap: A Sneak Peek Showroom Event with Baltic and their New Stepgraph Pebble",
-      "url": "https://wornandwound.com/recap-a-sneak-peek-showroom-event-with-baltic-and-their-new-stepgraph-pebble/",
-      "image": "https://wornandwound.com/library/uploads/2026/11/2026_11_WUWS_Baltic_Showroom_Event_024_WR.jpg",
-      "peek_preview": "Baltic’s new Stepgraph Pebble, a 37mm hand-wound chronograph with natural stone dials, made its first appearance in the U.S. at our Brooklyn showroom. Here’s what our guests got to see. To everyone who RSVP’d and filled...",
-      "categories": [
-        "Featured"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T21:00:42.000Z",
-      "score_quality": 52,
-      "score_notif": 31,
-      "cluster": "20261201-b7800b257bf0",
-      "cluster_main": false
-    },
-    {
       "title": "Alain Silberstein’s Anniversary Set Looks to the Future",
       "url": "https://watchesbysjx.com/2026/12/alain-silberstein-40th-anniversary-boxed-set.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/alain-silberstein-40th-anniversary-set-3x2-header-v2-300x200.jpg",
@@ -2444,47 +2479,6 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
-    },
-    {
-      "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
-      "url": "https://www.watchinsanity.it/alain-silberstein-40th-anniversary/",
-      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Alain_Silberstein_40th_Anniversary_Watch_Insanity_10-1024x682.jpg",
-      "peek_preview": "A quasi quarant’anni dal debutto, il marchio Alain Silberstein torna con tre orologi inediti che celebrano il talento e l’eredità creativa del designer francese. The post Alain Silberstein: 40 anni di creatività e un’er...",
-      "categories": [
-        "News",
-        "Timepieces",
-        "Alain Silberstein",
-        "Independents"
-      ],
-      "source_name": "Watch Insanity",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-01T16:37:47.000Z",
-      "score_quality": 46,
-      "score_notif": 34,
-      "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
-    },
-    {
-      "title": "Alain Silberstein: Der Mann, der Farbe in die Zeit brachte",
-      "url": "https://www.uhrenkosmos.com/alain-silberstein-er-praegte-das-uhrendesign/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Alain-Silberstein-Designer-und-Innovator.jpg",
-      "peek_preview": "Zum Tod eines außergewöhnlichen Uhrendesigners: Mit Alain Silberstein (1950–2026) ist einer der eigenwilligsten Gestalter der Uhrenwelt gestorben. Rote Dreiecke, blaue Balken, gelbe Kreise – er bewies, dass mechanische...",
-      "categories": [
-        "Aktuell",
-        "Chrono Sapiens",
-        "Alain Silberstein",
-        "MeisterSinger Kaenos",
-        "Nachruf"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-01T13:33:29.000Z",
-      "score_quality": 80,
-      "score_notif": 23,
-      "cluster": "20261201-89875d52354d",
       "cluster_main": true
     }
   ]
