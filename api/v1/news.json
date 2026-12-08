@@ -1,6 +1,6 @@
 {
-  "content_hash": "314fd00e6e22b91dbae62e9f4d8efd2f0b261e9f308251e9f645946b1411a5b9",
-  "last_updated": "2026-12-08T15:48:03.419Z",
+  "content_hash": "1d42f5a40fe0416ed63c1206ee026202c0fe0872fe51d91070566cf18d3bda03",
+  "last_updated": "2026-12-08T16:48:43.521Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T15:00:09.000Z"
     },
     {
@@ -44,8 +44,8 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T09:00:02.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T16:43:13.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T11:07:54.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T15:30:11.000Z"
     },
     {
@@ -135,7 +135,7 @@
       "source_name": "Le Calibre",
       "lang": "fr",
       "estimated_articles_per_day": 0,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T14:50:29.000Z"
     },
     {
@@ -175,6 +175,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Chanel J12: Reviewing The Contemporary Icon",
+      "url": "https://teddybaldassarre.com/blogs/watches/chanel-j12-review",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Chanel-Premiere-1987-original-2.jpg?v=1796675071",
+      "peek_preview": "[toc-section heading=\"Fighting the 'Fashion Watch' Stigma\"] In the 1980s, the Swiss watch industry, suffering the downturn from the quartz revolution, was miraculously resurrected when Swatch essentially created the “fa...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T16:43:13.000Z",
+      "score_quality": 70,
+      "score_notif": 28,
+      "cluster": "20261208-6024feab8a29",
+      "cluster_main": true
+    },
+    {
+      "title": "Dispatch: A Diary Of My Week In Geneva For The 2026 Grand Prix d’Horlogerie De Geneve",
+      "url": "https://www.hodinkee.com/articles/a-photo-diary-of-my-week-in-geneva-for-the-2026-grand-prix-dhorlogerie-de-geneve",
+      "image": "https://hodinkee.imgix.net/uploads/articles/732d0a34-e603-4753-92be-3adac1b1a0ff/Hero_GPHG.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Mark takes the reins from Ben's 2023 diary and brings you along on the ride for a busy week in the city.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T16:00:00.000Z",
+      "score_quality": 64,
+      "score_notif": 37,
+      "cluster": "20261208-8e83bcbe300c",
+      "cluster_main": true
+    },
     {
       "title": "Goldin enters the watch auction market with a little help from Fred Savage",
       "url": "https://timeandtidewatches.com/goldin-enters-the-watch-auction-market-news/",
@@ -265,7 +295,7 @@
       "score_quality": 86,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -285,7 +315,7 @@
       "score_quality": 84,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -321,7 +351,7 @@
       "featured": false,
       "published_at": "2026-12-08T13:00:20.000Z",
       "score_quality": 53,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
       "cluster_main": false
     },
@@ -785,7 +815,7 @@
       "featured": false,
       "published_at": "2026-12-07T16:00:40.000Z",
       "score_quality": 74,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
       "cluster_main": false
     },
@@ -800,7 +830,7 @@
       "featured": false,
       "published_at": "2026-12-07T16:00:00.000Z",
       "score_quality": 86,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
       "cluster_main": true
     },
@@ -974,7 +1004,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
@@ -1042,7 +1072,7 @@
       "score_quality": 45,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -2204,21 +2234,6 @@
       "cluster_main": true
     },
     {
-      "title": "Essays: What Independent Watchmakers Are Philippe Dufour And Roger Smith Into These Days?",
-      "url": "https://www.hodinkee.com/articles/what-independent-watchmakers-are-philippe-dufour-and-roger-smith-into-these-days-these",
-      "image": "https://hodinkee.imgix.net/uploads/articles/cc460ff9-3348-4965-ad19-583a914bd354/watchmakers_diagonal_2880x1660_v3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "We heard from the two legendary watchmakers themselves.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261202-33b374cc7850",
-      "cluster_main": true
-    },
-    {
       "title": "Anoma A2 : un ruban de Möbius au poignet",
       "url": "https://www.welovewatches.fr/anoma-a2-un-ruban-de-mobius-au-poignet.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/anoma-a2-une-1940x1280-1.jpg",
@@ -2289,7 +2304,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12, una questione di proporzioni",
@@ -2461,24 +2476,6 @@
       "score_quality": 66,
       "score_notif": 34,
       "cluster": "20261201-742c682ad1c1",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Alain Silberstein 40th Anniversary Set—Six Days After He Passed, His Final Colors Arrive",
-      "url": "https://www.watchcollectinglifestyle.com/home/alain-silberstein-40th-anniversary-set-of-3-watches",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796149230466-WCXG4M0BWQ5MCMRV8Z6Y/Alain+Silberstein+40th+Anniversary+Set.jpg?format=1500w",
-      "peek_preview": "Alain Silberstein died last Wednesday, November 25, 2026, in Besançon, France, at 76. That same day, he had shared an Instagram reel announcing that he would come to Watches and Wonders 2027 to present his new collectio...",
-      "categories": [
-        "Alain Silberstein",
-        "Other Brands"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T17:51:34.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261201-21ee8b071d09",
       "cluster_main": true
     }
   ]
