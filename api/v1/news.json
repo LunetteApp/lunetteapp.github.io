@@ -1,6 +1,6 @@
 {
-  "content_hash": "e79973a997c8168412e3f78aaf90260bd3fbd83c5787846b94191403b47a370a",
-  "last_updated": "2026-12-08T13:48:37.845Z",
+  "content_hash": "d0744e2c75665ecb9dcc71950a0456c4272d6cfbe8644bc96ae8a1feb3981cee",
+  "last_updated": "2026-12-08T14:48:21.765Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:00:32.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:01:55.000Z"
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:00:00.000Z"
     },
     {
@@ -72,21 +72,21 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:00:35.000Z"
     },
     {
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T18:00:52.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T14:30:08.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T13:00:00.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "The French took over our London Studio for a quick rendez-vous",
+      "url": "https://timeandtidewatches.com/vive-lhorlogerie-time-tide-london-wrap-events/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/vive-lhorlogerie-time-tide-london-1.jpg",
+      "peek_preview": "We got 12 of the best French brands into our London Studio for a day that was all about Frenchness on the wrist. The post The French took over our London Studio for a quick rendez-vous appeared first on Time+Tide Watche...",
+      "categories": [
+        "Events",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T14:30:08.000Z",
+      "score_quality": 28,
+      "score_notif": 22,
+      "cluster": "20261208-68d8a083332a",
+      "cluster_main": true
+    },
     {
       "title": "First Look – The Nano Foudroyante, Greubel Forsey’s Compact Chronograph, Now in Titanium",
       "url": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/",
@@ -600,7 +618,7 @@
       "score_quality": 72,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -622,7 +640,7 @@
       "score_quality": 74,
       "score_notif": 64,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -1371,7 +1389,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
@@ -1801,7 +1819,7 @@
       "score_quality": 61,
       "score_notif": 34,
       "cluster": "20261201-aae2f0417933",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
@@ -2388,7 +2406,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Atelier Wen Ancestra Bǎishí Watch For TimeForArt 2026",
@@ -2426,7 +2444,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Alain Silberstein: 40 anni di creatività e un’eredità che continua",
@@ -2446,25 +2464,6 @@
       "score_quality": 46,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
-    },
-    {
-      "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
-      "url": "https://timeandtidewatches.com/furlan-marri-community-design-lab-introducing/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-furlan-marri-community-design-lab.webp",
-      "peek_preview": "Furlan Marri’s Community Design Lab brings over 15,000 fan votes to life in a new 38mm watch with a seven-part steel case and blue dial The post Furlan Marri asked watch enthusiasts what they wanted, and this is the res...",
-      "categories": [
-        "Introducing",
-        "dress watch",
-        "Furlan Marri"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-01T14:01:01.000Z",
-      "score_quality": 69,
-      "score_notif": 34,
-      "cluster": "20261201-aae2f0417933",
       "cluster_main": false
     },
     {
