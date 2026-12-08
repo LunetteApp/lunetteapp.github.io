@@ -1,6 +1,6 @@
 {
-  "content_hash": "ee1a60c5107ab631f491a27c4797056cf35d3eba60f10098063087758be23b4e",
-  "last_updated": "2026-12-08T17:47:40.573Z",
+  "content_hash": "ba29eff338951b7ba08227689d53c6694a07de5c3e314aa7e0edb65e7cd93e81",
+  "last_updated": "2026-12-08T18:48:52.759Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T17:00:03.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T17:00:45.000Z"
     },
     {
@@ -64,15 +64,15 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T16:00:00.000Z"
+      "estimated_articles_per_day": 2.3,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-08T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T17:00:29.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: The Unimatic Modello Cinque \"SuperSlim\"",
+      "url": "https://www.hodinkee.com/articles/unimatic-superslim",
+      "image": "https://hodinkee.imgix.net/uploads/articles/bc7f71ff-1a30-48df-a4b1-da8ace366e24/unimaticmodellocinqueheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The Italian brand takes its most compact offering and shrinks down the case height for a new offering with a basic quartz movement.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-08T18:00:00.000Z",
+      "score_quality": 74,
+      "score_notif": 61,
+      "cluster": "20261208-ed25775abc12",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – From Canvas to Wrist with the Ming x Jason Anderson 37.JA Series",
       "url": "https://monochrome-watches.com/introducing-ming-watches-jason-anderson-37-ja-limited-edition-artistic-dial-painting-specs-price/",
@@ -756,9 +771,9 @@
       "featured": false,
       "published_at": "2026-12-07T18:09:13.000Z",
       "score_quality": 72,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -778,9 +793,9 @@
       "featured": false,
       "published_at": "2026-12-07T18:00:52.000Z",
       "score_quality": 74,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -797,7 +812,7 @@
       "featured": false,
       "published_at": "2026-12-07T18:00:37.000Z",
       "score_quality": 65,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261207-ecd2810d8143",
       "cluster_main": true
     },
@@ -818,7 +833,7 @@
       "featured": false,
       "published_at": "2026-12-07T18:00:00.000Z",
       "score_quality": 60,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
       "cluster_main": false
     },
@@ -1062,7 +1077,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
@@ -1130,7 +1145,7 @@
       "score_quality": 45,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -2004,21 +2019,6 @@
       "cluster_main": true
     },
     {
-      "title": "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
-      "url": "https://www.hodinkee.com/articles/hey-wait-theres-my-watch",
-      "image": "https://hodinkee.imgix.net/uploads/articles/c652cceb-724a-4372-8bdd-b9b02283f0b9/Hey-Wait-There-s-My-Watch.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Hey, that's my watch!",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T16:00:00.000Z",
-      "score_quality": 69,
-      "score_notif": 27,
-      "cluster": "20261203-e241ae151aec",
-      "cluster_main": true
-    },
-    {
       "title": "Review: the Mount West Watch Co Summit",
       "url": "https://wornandwound.com/review/review-the-mount-west-watch-co-summit/",
       "image": "https://wornandwound.com/library/uploads/2026/12/2026_10_MWWC_Summit_019_WR.jpg",
@@ -2323,7 +2323,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12, una questione di proporzioni",
@@ -2475,7 +2475,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
+      "cluster_main": false
     }
   ]
 }
