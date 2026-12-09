@@ -1,6 +1,6 @@
 {
-  "content_hash": "d38eb3778a44c01e12ea5464a7d93653bcd96023681517af686f1e8a1b03de8a",
-  "last_updated": "2026-12-09T02:45:45.663Z",
+  "content_hash": "dbd4404f46c76d3a0409fdd6486589ae189aa2be4587ca5c92e4c86259a85ae9",
+  "last_updated": "2026-12-09T03:47:32.055Z",
   "premium": {
     "links": []
   },
@@ -22,9 +22,9 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T17:00:45.000Z"
+      "estimated_articles_per_day": 3.7,
+      "new_articles_since_last_update": 2,
+      "latest_article_at": "2026-12-09T03:05:51.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -163,8 +163,8 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T00:00:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T03:00:18.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -175,6 +175,63 @@
     }
   ],
   "items": [
+    {
+      "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
+      "url": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Presage-Japanese-Garden-HBC012-HBC013-1-600x237.jpg",
+      "peek_preview": "Seiko’s collection is vast, from the accessible Seiko 5 Sports to the tool watches of Prospex, and the Presage range sits between them as the brand’s home for mechanical dress watches. It is divided into several sub-col...",
+      "categories": [
+        "Seiko",
+        "2026",
+        "Dress Watches",
+        "Novelty",
+        "Value Proposition"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T03:05:51.000Z",
+      "score_quality": 77,
+      "score_notif": 65,
+      "cluster": "20261209-47743ffc60d9",
+      "cluster_main": true
+    },
+    {
+      "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
+      "url": "https://monochrome-watches.com/first-look-review-seiko-5-sports-snxs-hdb014-hda001-calibre-4r36-2r06-turquoise-dial-specs-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-5-Sports-SNXS-HDB014-HDA001-11-600x237.jpg",
+      "peek_preview": "It has been a busy year for Seiko’s humble 5 Sports. In May, the Field Series gained a compass bezel in four new references, the HDB006 to HDB009, with a new 41mm case, a Hardlex crystal, a see-through caseback and 100m...",
+      "categories": [
+        "Seiko",
+        "2026",
+        "Novelty",
+        "Sports watch",
+        "Value Proposition"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T03:00:35.000Z",
+      "score_quality": 79,
+      "score_notif": 68,
+      "cluster": "20261209-f7423ab2b5c5",
+      "cluster_main": true
+    },
+    {
+      "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
+      "url": "https://www.webchronos.net/news/181711/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/RD_ladyofthelake_1.webp",
+      "peek_preview": "ロジェ・デュブイは、女性のための新作「エクスカリバー レディ・オブ・ザ・レイク」を発表した。本作は、アーサー王伝説に登場する“湖の貴婦人”ヴィヴィアンをモチーフとしたモデルであり、彼女の賢さや力強さを表現したソブリングレ […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-09T03:00:18.000Z",
+      "score_quality": 70,
+      "score_notif": 56,
+      "cluster": "20261209-ed1467a1ec2f",
+      "cluster_main": true
+    },
     {
       "title": "ロジャー・W・スミス、工房設立25周年の新作「シリーズ セブン」の試作機を披露。自身初のセンターセコンドを採用",
       "url": "https://www.webchronos.net/news/181602/",
@@ -187,8 +244,8 @@
       "published_at": "2026-12-09T00:00:11.000Z",
       "score_quality": 67,
       "score_notif": 57,
-      "cluster": "20261208-f51a105b8fc6",
-      "cluster_main": false
+      "cluster": "20261209-e329646035a2",
+      "cluster_main": true
     },
     {
       "title": "Introducing: Clemence Munro MKII",
@@ -463,7 +520,7 @@
       "score_quality": 86,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -483,7 +540,7 @@
       "score_quality": 84,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -521,7 +578,7 @@
       "score_quality": 53,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
@@ -868,7 +925,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -890,7 +947,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -1000,7 +1057,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -1518,26 +1575,6 @@
       "cluster_main": true
     },
     {
-      "title": "The ABCs of Time – Before Watches and Clocks: How Ancient Civilisations Measured Time",
-      "url": "https://monochrome-watches.com/ancient-timekeeping-devices-before-mechanical-clocks-abcs-of-time/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Before-Watches-and-Clocks-How-Ancient-Civilisations-Measured-Time-2-600x237.jpg",
-      "peek_preview": "Time inundates us in the 21st century. A clock sits at the top of my screen as I write this, while it’s also on my phone’s always-on display and my wrist – can you guess the watch? I just grabbed a soda from the fridge,...",
-      "categories": [
-        "Watch Info",
-        "2026",
-        "History",
-        "The ABCs of Time"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T15:00:39.000Z",
-      "score_quality": 83,
-      "score_notif": 24,
-      "cluster": "20261205-18172ea2d5bc",
-      "cluster_main": true
-    },
-    {
       "title": "New releases from Parmigiani Fleurier, Formex, Armin Strom, and more",
       "url": "https://timeandtidewatches.com/parmigiani-fluerier-formex-armin-strom-last-week-in-watches/",
       "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/IMG_0061.jpeg",
@@ -1969,21 +2006,6 @@
       "score_quality": 43,
       "score_notif": 34,
       "cluster": "20261204-345d8f6902ef",
-      "cluster_main": true
-    },
-    {
-      "title": "H.モーザーが「ヘリテージ」にクロノグラフとセンターセコンドの新作2モデルを追加",
-      "url": "https://www.webchronos.net/news/180156/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/11/moser_heritage_1.webp",
-      "peek_preview": "H.モーザーが、ブランドの歴史を色濃く映し出す「ヘリテージ」コレクションに新作2モデルを追加した。1940年代のクロノグラフに着想を得た「ヘリテージ・クロノグラフ ホワイト フュメ」と、懐中時計から腕時計への移行期を思わ […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-12-04T03:00:10.000Z",
-      "score_quality": 77,
-      "score_notif": 34,
-      "cluster": "20261204-5214030f1172",
       "cluster_main": true
     },
     {
@@ -2455,25 +2477,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-701a5753eed6",
-      "cluster_main": true
-    },
-    {
-      "title": "Dan Henry’s 1943 Calculator Chronograph revisits the age of analogue ingenuity",
-      "url": "https://timeandtidewatches.com/dan-henry-1943-calculator-chronograph-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-dan-henry-1943-calculator-chronograph.jpg",
-      "peek_preview": "The Dan Henry 1943 Calculator Chronograph revives the intricate designs of 1940s slide rule watches, with automatic and meca-quartz options The post Dan Henry’s 1943 Calculator Chronograph revisits the age of analogue i...",
-      "categories": [
-        "Hands On",
-        "chronograph",
-        "vintage"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T07:00:30.000Z",
-      "score_quality": 66,
-      "score_notif": 34,
-      "cluster": "20261202-1c103ce954eb",
       "cluster_main": true
     }
   ]
