@@ -1,6 +1,6 @@
 {
-  "content_hash": "efa23e282e4e9e5430be0c4cb48377139bc8e7d70034236d085ba69f6a00d941",
-  "last_updated": "2026-12-09T17:48:13.458Z",
+  "content_hash": "43a20d6773054a32480993e10264e6a7da5ce19263b0a3ff0c46491eeba3638c",
+  "last_updated": "2026-12-09T18:48:02.917Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T17:00:06.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T16:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -78,9 +78,9 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T14:30:58.000Z"
+      "estimated_articles_per_day": 2.5,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T18:00:52.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,40 @@
     }
   ],
   "items": [
+    {
+      "title": "A. Lange & Söhne’s platinum Odysseus might just be the ultimate stealth wealth sports watch",
+      "url": "https://timeandtidewatches.com/a-lange-sohne-odysseus-platinum-introducing/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-a-lange-sohne-odysseus-platinum.jpg",
+      "peek_preview": "A. Lange & Söhne introduces its first platinum Odysseus, pairing a monochromatic dial with a rubber strap for the ultimate expression of stealth wealth The post A. Lange & Söhne’s platinum Odysseus might just be the ult...",
+      "categories": [
+        "Introducing",
+        "A. LANGE & SÖHNE",
+        "platinum"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T18:00:52.000Z",
+      "score_quality": 68,
+      "score_notif": 34,
+      "cluster": "20261207-754c403e69e7",
+      "cluster_main": false
+    },
+    {
+      "title": "Hands-On: Rémy Cools' Chronomètre d'Atelier",
+      "url": "https://www.hodinkee.com/articles/remy-cools-montre-datelier",
+      "image": "https://hodinkee.imgix.net/uploads/articles/7b5c5d41-10d8-4e70-9bf3-bc4085510770/20261114_RemyCools_014-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The watch that was never announced, but one you should know about before its already gone.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T18:00:00.000Z",
+      "score_quality": 83,
+      "score_notif": 50,
+      "cluster": "20261209-bd7cfd8b9f4f",
+      "cluster_main": true
+    },
     {
       "title": "First Look – The Tissot PRX Powermatic 80 Gets a Blue Gradient Dial, but Only in the US",
       "url": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/",
@@ -507,7 +541,7 @@
       "score_quality": 84,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Seiko 5 Sports SNXS Athletic Retro Color HDB014 And HDA001: A Colorful Pair For Him And Her",
@@ -524,7 +558,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -545,7 +579,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
@@ -566,7 +600,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -670,7 +704,7 @@
       "featured": false,
       "published_at": "2026-12-08T18:00:00.000Z",
       "score_quality": 74,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261208-ed25775abc12",
       "cluster_main": true
     },
@@ -871,7 +905,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -891,7 +925,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -1359,7 +1393,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-on – The Studio Underd0g 04SERIES Calendar, Colour Meets Complication",
@@ -1423,8 +1457,8 @@
       "published_at": "2026-12-07T15:36:17.000Z",
       "score_quality": 74,
       "score_notif": 34,
-      "cluster": "20261207-9840cb66168c",
-      "cluster_main": true
+      "cluster": "20261206-17111838443d",
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne’s Platinum Odysseus is Low-Key Luxe",
@@ -1576,7 +1610,7 @@
       "score_quality": 45,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -1943,21 +1977,6 @@
       "cluster_main": true
     },
     {
-      "title": "In Tribute To Alain Silberstein, We Picked Our Favorite Watches From His Colorful Career",
-      "url": "https://www.hodinkee.com/articles/in-tribute-to-alain-silberstein-we-picked-our-favorite-watches-from-his-colorful-career",
-      "image": "https://hodinkee.imgix.net/uploads/articles/71562df3-1cba-4ac9-af62-e546dd7aa284/Lifestyle-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The storied designer passed away this week at 76. He left behind a legacy of design, collaboration, and a catalog of watches that won't soon be forgotten.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-04T18:00:00.000Z",
-      "score_quality": 78,
-      "score_notif": 23,
-      "cluster": "20261204-c7d005e9f7d9",
-      "cluster_main": true
-    },
-    {
       "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
       "url": "https://www.atimelyperspective.com/part-2-vacheron-constantin-behind-the-scenes-as-a-concours-juror/",
       "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_1712-768x1024.jpeg",
@@ -2270,8 +2289,8 @@
       "published_at": "2026-12-03T17:20:15.000Z",
       "score_quality": 66,
       "score_notif": 34,
-      "cluster": "20261201-21ee8b071d09",
-      "cluster_main": false
+      "cluster": "20261203-b4554199dff7",
+      "cluster_main": true
     },
     {
       "title": "Armin Strom Revs Its Motor with the Tribute² Palladium",
@@ -2449,23 +2468,6 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261203-f7eb5912e4df",
-      "cluster_main": true
-    },
-    {
-      "title": "Alain Silberstein celebrates 40 years with its entry into haute horology",
-      "url": "https://timeandtidewatches.com/alain-silberstein-relaunch-collection-introducing/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Alain-Silberstein-Subscription-Trio-feature.jpg",
-      "peek_preview": "The late Alain Silberstein’s watch brand relaunches with a 40th anniversary trio that opens its Red Period, limited to 40 subscription sets The post Alain Silberstein celebrates 40 years with its entry into haute horolo...",
-      "categories": [
-        "Introducing"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T02:30:45.000Z",
-      "score_quality": 63,
-      "score_notif": 34,
-      "cluster": "20261201-21ee8b071d09",
       "cluster_main": true
     }
   ]
