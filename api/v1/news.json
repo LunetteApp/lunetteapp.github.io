@@ -1,6 +1,6 @@
 {
-  "content_hash": "0ef600ae02e65f77c83311c7e294871a795c12bc825955eb4b4e289b971136ee",
-  "last_updated": "2026-12-09T15:48:25.891Z",
+  "content_hash": "1d116e89eef0788b4872fce2c2e805357937a59ac31da2ce5e44103eb36c942d",
+  "last_updated": "2026-12-09T16:48:28.256Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T15:00:52.000Z"
     },
     {
@@ -65,15 +65,15 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-09T15:00:15.000Z"
+      "latest_article_at": "2026-12-09T16:01:23.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T13:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T16:33:11.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -175,6 +175,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: Piaget Altiplano Métiers d'Art Zodiac Goat Edition—Fire Enamel, Meteorite, and Just 7 mm Thick",
+      "url": "https://www.watchcollectinglifestyle.com/home/piaget-altiplano-metiers-d-art-zodiac-goat-edition",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796833597839-C5UBOYTZVSRX1JNDP73E/Piaget+Piaget+Altiplano+Metiers+d%27Art+Zodiac+Collection+Goat+Edition-2.jpg?format=1500w",
+      "peek_preview": "Piaget greets the Lunar New Year with an Altiplano that treats fire as both subject and method. The Altiplano Métiers d'Art Zodiac Collection Goat Edition honors the Fire Goat, a pairing associated in the Chinese zodiac...",
+      "categories": [
+        "Piaget"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T16:33:11.000Z",
+      "score_quality": 72,
+      "score_notif": 60,
+      "cluster": "20261209-0b3510827975",
+      "cluster_main": true
+    },
+    {
+      "title": "The Louis Vuitton Watch Prize Returns for Third Edition",
+      "url": "https://watchesbysjx.com/2026/12/louis-vuitton-watch-prize-independent-creatives-2027.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/03/jean-arnault-Alexandre-Hazemann-Victor-Monnin-louis-vuitton-watch-prize-2026-300x200.jpg",
+      "peek_preview": "The world’s largest luxury brand might seem like an unlikely partner for small-scale independent watchmaking, but Louis Vuitton has emerged as a significant force in the field under the leadership of Jean Arnault. Along...",
+      "categories": [
+        "News",
+        "Independent watchmaking",
+        "Louis Vuitton"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T16:01:23.000Z",
+      "score_quality": 78,
+      "score_notif": 63,
+      "cluster": "20261209-434923338adf",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing: Hublot And Jeff Koons Team Up Again For The MP-14 Origin Pièce Unique",
+      "url": "https://www.hodinkee.com/articles/hublot-mp-14-jeff-koons-origin-piece-unique",
+      "image": "https://hodinkee.imgix.net/uploads/articles/ec979e23-211b-44b0-ae3c-91634a34b460/hublot-mp-14-origin-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Balloon Dogs are out of the conversation in this maximalist collaboration inspired by the artist's Gazing Ball series of works.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T16:00:00.000Z",
+      "score_quality": 75,
+      "score_notif": 34,
+      "cluster": "20261207-b68dfd92b852",
+      "cluster_main": true
+    },
     {
       "title": "Introducing: The Singer Reimagined Caballero “Sayyid” Titanium UAE Edition",
       "url": "https://www.fratellowatches.com/introducing-the-singer-reimagined-caballero-sayyid-titanium-uae-edition/",
@@ -303,7 +354,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261203-72d05ab6833b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Pursuit of Time: Roger W. Smith racconta i suoi primi 200 orologi",
@@ -452,7 +503,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -494,7 +545,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -705,7 +756,7 @@
       "featured": false,
       "published_at": "2026-12-08T16:00:00.000Z",
       "score_quality": 64,
-      "score_notif": 37,
+      "score_notif": 34,
       "cluster": "20261208-8e83bcbe300c",
       "cluster_main": true
     },
@@ -1334,9 +1385,9 @@
         "Aktuell",
         "F.P. Journe",
         "Handel & Auktionen",
+        "Klassiker",
         "Patek Philippe",
         "Rolex",
-        "Vintage & Stil",
         "F. P. Journe Auktionen",
         "New York Watch Auction Phillips",
         "Patek Philippe 1518",
@@ -1577,7 +1628,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261207-b68dfd92b852",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "ミネルバが独自の「エグゾトゥールビヨン」を搭載した数量限定2モデルを発表",
@@ -1808,7 +1859,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
@@ -2161,6 +2212,7 @@
       "peek_preview": "Beim Furlan Marri Community Design Lab hat die Community in drei Runden über Größe, Gehäuse und Zifferblatt abgestimmt. Weltweit interessierten sich mehr als 25.000 Uhrenfreunde für das Projekt. Das Ergebnis ist eine 38...",
       "categories": [
         "Aktuelle Uhren",
+        "Design",
         "Marken & Macher",
         "Furlan Marri",
         "Furlan Marri Community Design Lab",
@@ -2414,65 +2466,6 @@
       "score_quality": 63,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Vacheron Constantin Les Cabinotiers Grand Complication Acanthus Leaves—A One-Off Double-Sided Astronomical Watch Carved Entirely by Hand",
-      "url": "https://www.watchcollectinglifestyle.com/home/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796224720515-3PNBO690CVDQALGCT5IA/Vacheron+Constantin+Les+Cabinotiers+Grand+Complication+Acanthus+Leaves.jpg?format=1500w",
-      "peek_preview": "Vacheron Constantin has long treated the Les Cabinotiers atelier as the place where its most ambitious ideas can exist without compromise. The latest result is the Les Cabinotiers Grand Complication Acanthus Leaves, a s...",
-      "categories": [
-        "Vacheron Constantin"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T02:00:00.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261203-72d05ab6833b",
-      "cluster_main": true
-    },
-    {
-      "title": "Franck Muller Imperium Bloc: Diese „Tonneau“-Form hat Ecken und Kanten",
-      "url": "https://www.uhrenkosmos.com/franck-muller-imperium-bloc-ecken-und-kanten/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Franck_Muller_Genve_-_Imperium_Bloc_-_Seitlich-Opener.jpg",
-      "peek_preview": "Mit der Imperium Bloc schleift Franck Muller seiner Tonneau-Form die Rundungen ab. Das kantige Stahlgehäuse erinnert an Nautilus, Polo und Alpine Eagle, das Datum sitzt bei 6 Uhr, und im Inneren tickt das Automatikkalib...",
-      "categories": [
-        "Aktuelle Uhren",
-        "Franck Muller",
-        "Marken & Macher",
-        "Chopard Alpine Eagle",
-        "Cintrée Curvex",
-        "Gerald Charles Maestro",
-        "Patek Philippe Nautilus",
-        "Piaget Polo",
-        "Tonneauform"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-03T00:19:39.000Z",
-      "score_quality": 63,
-      "score_notif": 34,
-      "cluster": "20261203-7180109d0e0f",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Parmigiani Fleurier L'Ondine Pocket Watch—A Minute Repeater Chronograph Reborn From a Restored Bare Movement",
-      "url": "https://www.watchcollectinglifestyle.com/home/parmigiani-fleurier-l-ondine-pocket-watch-minute-repeater-chronograph",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796243306243-A3OXP6FCAQWK5A72KQXE/Parmigiani+Fleurier+L%27Ondine+Pocket+Watch.jpg?format=1500w",
-      "peek_preview": "Parmigiani Fleurier closes its 30th anniversary year with a pocket watch that speaks as eloquently as it tells time. Unveiled for Michel Parmigiani’s 76th birthday, L’Ondine is a unique minute repeater chronograph and t...",
-      "categories": [
-        "Parmigiani Fleurier"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T20:38:31.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261202-35196dc569e9",
       "cluster_main": true
     }
   ]
