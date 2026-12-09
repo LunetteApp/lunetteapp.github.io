@@ -1,6 +1,6 @@
 {
-  "content_hash": "180e008911f20616dab5726a27e13ea2b54230c1bf7ec729a6019980b78e9eb1",
-  "last_updated": "2026-12-09T10:47:50.457Z",
+  "content_hash": "6b527904fc64d134e1485ef566da5b4cdfef92dc5f3785349c4deb42ccde1a79",
+  "last_updated": "2026-12-09T11:47:32.508Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T10:00:35.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T10:00:50.000Z"
     },
     {
@@ -107,7 +107,7 @@
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T10:40:07.000Z"
     },
     {
@@ -254,28 +254,6 @@
       "cluster_main": true
     },
     {
-      "title": "Casio G-Shock MTM-Serie: Stil schlägt Smartphone",
-      "url": "https://www.uhrenkosmos.com/casio-g-shock-mtm-serie-stil-statt-smartphone/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/CA001_L1131730_FINAL.jpg",
-      "peek_preview": "Die Armbanduhr hat gegen das Smartphone funktional verloren. Bei der G-Shock setzt Casio deshalb auf Stil: DW-5600MTM-8, DW-6900MTM-8 und DWE-5600MTM-8 in mattem Grau und Schwarz bringen Lifestyle ans Handgelenk.",
-      "categories": [
-        "Aktuelle Uhren",
-        "Casio",
-        "Marken & Macher",
-        "Casio G-Shock",
-        "Casio G-Shock DW-5000C",
-        "Geschichte der G-Shock Uhr"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-09T08:48:06.000Z",
-      "score_quality": 56,
-      "score_notif": 62,
-      "cluster": "20261209-db5558193fbe",
-      "cluster_main": true
-    },
-    {
       "title": "Hoist The Sails: Introducing The Panerai Luminor Luna Rossa GMT Experience Edition PAM01464",
       "url": "https://www.fratellowatches.com/panerai-luminor-luna-rossa-gmt-experience-edition-pam01464/",
       "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Panerai-Luminor-Luna-Rossa-GMT-Experience-Edition-PAM01464_STILLLIFE_01.jpg",
@@ -344,7 +322,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -386,7 +364,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -816,7 +794,7 @@
       "featured": false,
       "published_at": "2026-12-08T11:07:54.000Z",
       "score_quality": 87,
-      "score_notif": 57,
+      "score_notif": 34,
       "cluster": "20261208-f51a105b8fc6",
       "cluster_main": true
     },
@@ -837,7 +815,7 @@
       "featured": false,
       "published_at": "2026-12-08T11:05:25.000Z",
       "score_quality": 82,
-      "score_notif": 69,
+      "score_notif": 34,
       "cluster": "20261208-7f6bfd3fe2c4",
       "cluster_main": true
     },
@@ -877,6 +855,28 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261208-9db25ad3fb37",
+      "cluster_main": true
+    },
+    {
+      "title": "Casio G-Shock MTM-Serie: Stil schlägt Smartphone",
+      "url": "https://www.uhrenkosmos.com/casio-g-shock-mtm-serie-stil-statt-smartphone/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/CA001_L1131730_FINAL.jpg",
+      "peek_preview": "Die Armbanduhr hat gegen das Smartphone funktional verloren. Bei der G-Shock setzt Casio deshalb auf Stil: DW-5600MTM-8, DW-6900MTM-8 und DWE-5600MTM-8 in mattem Grau und Schwarz bringen Lifestyle ans Handgelenk.",
+      "categories": [
+        "Aktuelle Uhren",
+        "Casio",
+        "Marken & Macher",
+        "Casio G-Shock",
+        "Casio G-Shock DW-5000C",
+        "Geschichte der G-Shock Uhr"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-08T08:48:06.000Z",
+      "score_quality": 56,
+      "score_notif": 34,
+      "cluster": "20261208-db5558193fbe",
       "cluster_main": true
     },
     {
@@ -1400,7 +1400,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
@@ -1418,7 +1418,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
@@ -2452,6 +2452,24 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261202-71152058ef3c",
+      "cluster_main": true
+    },
+    {
+      "title": "Tusenö gives its Shellback model a multi-timezone update with new Shellback GMT",
+      "url": "https://timeandtidewatches.com/tuseno-shellback-gmt-hands-on/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Tuseno-Shellback-GMT-feature.jpg",
+      "peek_preview": "Tusenö gives its Shellback diver a GMT twist. We go hands-on with its electric-blue lume, sapphire bezel and a bracelet that steals the show The post Tusenö gives its Shellback model a multi-timezone update with new She...",
+      "categories": [
+        "Hands On",
+        "gmt"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-02T14:30:57.000Z",
+      "score_quality": 78,
+      "score_notif": 27,
+      "cluster": "20261202-1ba358ae4a0b",
       "cluster_main": true
     }
   ]
