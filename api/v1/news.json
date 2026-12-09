@@ -1,6 +1,6 @@
 {
-  "content_hash": "6b527904fc64d134e1485ef566da5b4cdfef92dc5f3785349c4deb42ccde1a79",
-  "last_updated": "2026-12-09T11:47:32.508Z",
+  "content_hash": "b6ffe5dcba755062218e8dd43e14f9838920ae0a44376ff8e36bd360b724ac53",
+  "last_updated": "2026-12-09T12:47:54.800Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T10:00:35.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T12:00:33.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -114,8 +114,8 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T11:33:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T11:58:33.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Vacheron Constantin Unveils The Unique Les Cabinotiers Grand Complication — Acanthus Leaves",
+      "url": "https://www.fratellowatches.com/vacheron-constantin-unveils-the-unique-les-cabinotiers-grand-complication-acanthus-leaves/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VAC_LC_GrandComp_Acanthus_Beauty2_Crop-2.jpg",
+      "peek_preview": "Many watchmaking traditions have slowly disappeared over the centuries. Industrial production has replaced much of the work once carried out by individual artisans, and bespoke workshops have become rare. Even brands th...",
+      "categories": [
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T12:00:33.000Z",
+      "score_quality": 80,
+      "score_notif": 34,
+      "cluster": "20261203-72d05ab6833b",
+      "cluster_main": false
+    },
     {
       "title": "The Pursuit of Time: Roger W. Smith racconta i suoi primi 200 orologi",
       "url": "https://www.orologidiclasse.com/roger-w-smith-the-pursuit-of-time/",
@@ -901,7 +919,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -937,7 +955,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Jorg’s Best Watches Of 2026: Featuring Rolex, AnOrdain, Toledano & Chan, And More",
@@ -1398,24 +1416,6 @@
       "featured": false,
       "published_at": "2026-12-07T09:01:32.000Z",
       "score_quality": 85,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
-    },
-    {
-      "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
-      "url": "https://www.fratellowatches.com/introducing-the-new-a-lange-sohne-odysseus-in-platinum/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/A.-Lange-Sohne_363_025_B06_ODYSSEUS_Platinum_2026.jpg",
-      "peek_preview": "The A. Lange & Söhne Odysseus arrives in its fifth execution and, fittingly, its fifth case material. Meet the new Odysseus in 950 platinum, featuring a platinum case, black rubber strap, platinum deployant clasp, and a...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T09:00:48.000Z",
-      "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
       "cluster_main": true
@@ -2452,24 +2452,6 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261202-71152058ef3c",
-      "cluster_main": true
-    },
-    {
-      "title": "Tusenö gives its Shellback model a multi-timezone update with new Shellback GMT",
-      "url": "https://timeandtidewatches.com/tuseno-shellback-gmt-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Tuseno-Shellback-GMT-feature.jpg",
-      "peek_preview": "Tusenö gives its Shellback diver a GMT twist. We go hands-on with its electric-blue lume, sapphire bezel and a bracelet that steals the show The post Tusenö gives its Shellback model a multi-timezone update with new She...",
-      "categories": [
-        "Hands On",
-        "gmt"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T14:30:57.000Z",
-      "score_quality": 78,
-      "score_notif": 27,
-      "cluster": "20261202-1ba358ae4a0b",
       "cluster_main": true
     }
   ]
