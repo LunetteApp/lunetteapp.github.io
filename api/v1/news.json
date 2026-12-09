@@ -1,6 +1,6 @@
 {
-  "content_hash": "e44ed41cd286c38267551be3179fe186331628571f9bcead1bc0b663c89a8117",
-  "last_updated": "2026-12-09T14:48:10.961Z",
+  "content_hash": "0ef600ae02e65f77c83311c7e294871a795c12bc825955eb4b4e289b971136ee",
+  "last_updated": "2026-12-09T15:48:25.891Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.8,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-09T14:40:48.000Z"
+      "latest_article_at": "2026-12-09T15:00:52.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T13:00:57.000Z"
     },
@@ -65,21 +65,21 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T17:00:29.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T15:00:15.000Z"
     },
     {
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T14:30:58.000Z"
     },
     {
@@ -127,7 +127,7 @@
     {
       "source_name": "Mr Montre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.7,
+      "estimated_articles_per_day": 0.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T07:21:00.000Z"
     },
@@ -175,6 +175,44 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: The Singer Reimagined Caballero “Sayyid” Titanium UAE Edition",
+      "url": "https://www.fratellowatches.com/introducing-the-singer-reimagined-caballero-sayyid-titanium-uae-edition/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/SingerUAEHeader-1.jpg",
+      "peek_preview": "To celebrate its collaboration with Ahmed Seddiqi in the UAE, Singer Reimagined introduces the Caballero “Sayyid” Titanium. Like “caballero” in Spanish, “sayyid” is the Arabic word for “gentleman,” and this special edit...",
+      "categories": [
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T15:00:52.000Z",
+      "score_quality": 78,
+      "score_notif": 61,
+      "cluster": "20261209-6713d14bd783",
+      "cluster_main": true
+    },
+    {
+      "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
+      "url": "https://watchesbysjx.com/2026/12/singer-caballero-uae-sayyid.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Singer-Caballero-UAE-header-v2-300x200.jpg",
+      "peek_preview": "Singer Reimagined gives its most restrained watch a fresh dial with the Caballero Titanium UAE Limited Edition “Sayyid”. Limited to 15 pieces for retailer Ahmed Seddiqi, it combines a matte white palette with a 39 mm ti...",
+      "categories": [
+        "News",
+        "Independent watchmaking",
+        "New Watches 2026",
+        "Singer Reimagined"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T15:00:15.000Z",
+      "score_quality": 76,
+      "score_notif": 61,
+      "cluster": "20261209-6713d14bd783",
+      "cluster_main": false
+    },
     {
       "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
       "url": "https://www.fratellowatches.com/hot-take-the-gallet-multichron-pilot-gets-a-rugged-ford-bronco-edition/",
@@ -414,7 +452,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -456,7 +494,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -685,7 +723,7 @@
       "featured": false,
       "published_at": "2026-12-08T15:30:11.000Z",
       "score_quality": 63,
-      "score_notif": 52,
+      "score_notif": 34,
       "cluster": "20261208-78d51e5adf1f",
       "cluster_main": true
     },
@@ -702,7 +740,7 @@
       "featured": false,
       "published_at": "2026-12-08T15:00:09.000Z",
       "score_quality": 82,
-      "score_notif": 43,
+      "score_notif": 34,
       "cluster": "20261208-f113f02d5066",
       "cluster_main": true
     },
@@ -719,7 +757,7 @@
       "featured": false,
       "published_at": "2026-12-08T14:50:29.000Z",
       "score_quality": 64,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261208-d09b57e2f0eb",
       "cluster_main": true
     },
@@ -761,7 +799,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -781,7 +819,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -1030,24 +1068,6 @@
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
       "cluster_main": false
-    },
-    {
-      "title": "Jorg’s Best Watches Of 2026: Featuring Rolex, AnOrdain, Toledano & Chan, And More",
-      "url": "https://www.fratellowatches.com/jorgs-best-watches-of-2026/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/01/Toledano-Chan-22-1.jpg",
-      "peek_preview": "Since I’m Fratello’s resident list maker, you might think compiling my list of the best watches of 2026 was a walk in the park. It wasn’t. I keep a running list of releases that stand out throughout the year, but someti...",
-      "categories": [
-        "Watch Talk",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T06:00:21.000Z",
-      "score_quality": 48,
-      "score_notif": 28,
-      "cluster": "20261208-31f0f21449ec",
-      "cluster_main": true
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
