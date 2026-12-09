@@ -1,6 +1,6 @@
 {
-  "content_hash": "03ee351268792e8c1e036d768ceac246fddfb1ef455f329f03bd3af3aeb55bbd",
-  "last_updated": "2026-12-09T19:48:05.326Z",
+  "content_hash": "24c9598cad8553764945be3819191022cb6a644a4fd55ad959aba9df1768b45c",
+  "last_updated": "2026-12-09T20:47:28.658Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T19:00:22.000Z"
     },
     {
@@ -44,8 +44,8 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T16:43:13.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T19:56:20.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing: Greubel Forsey’s Innovative Nano Foudroyante, Now In Titanium",
+      "url": "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium",
+      "image": "https://hodinkee.imgix.net/uploads/images/1796832154-4707184ca74a47c8a1291b4e87dba32c/0a252c1391853f8ba454a96fa14064c3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The GPHG Mechanical Exception Watch Prize-winner returns, sleeker and lighter than before.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T20:00:00.000Z",
+      "score_quality": 84,
+      "score_notif": 34,
+      "cluster": "20261208-bb25a11da8da",
+      "cluster_main": false
+    },
+    {
+      "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
+      "url": "https://teddybaldassarre.com/blogs/watches/yema-superman-500-guide",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Besancon-France-2.jpg?v=1678394627",
+      "peek_preview": "Seiko, Tissot, Hamilton, and Certina are perhaps the first names that spring to mind when we talk about affordable dive watches. They dominate this space for good reason. They’re safe bets because they all work off soli...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T19:56:20.000Z",
+      "score_quality": 71,
+      "score_notif": 27,
+      "cluster": "20261209-719f9541274c",
+      "cluster_main": true
+    },
     {
       "title": "Introducing the Arken Parabellum",
       "url": "https://wornandwound.com/introducing-the-arken-parabellum/",
@@ -661,7 +691,7 @@
       "featured": false,
       "published_at": "2026-12-08T20:00:00.000Z",
       "score_quality": 74,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261208-75088e1ece92",
       "cluster_main": true
     },
@@ -691,6 +721,7 @@
       "categories": [
         "Aktuell",
         "Aktuelle Uhren",
+        "Neuheiten",
         "Carl Suchy",
         "Carl Suchy & Söhne",
         "Carl Suchy Belvedere",
@@ -764,7 +795,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
@@ -801,7 +832,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -923,7 +954,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -943,7 +974,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -1120,6 +1151,7 @@
         "Aktuelle Uhren",
         "Casio",
         "Marken & Macher",
+        "Neuheiten",
         "Casio G-Shock",
         "Casio G-Shock DW-5000C",
         "Geschichte der G-Shock Uhr"
@@ -1332,7 +1364,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -1354,7 +1386,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -1411,7 +1443,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-on – The Studio Underd0g 04SERIES Calendar, Colour Meets Complication",
@@ -1564,6 +1596,7 @@
         "Aktuell",
         "A. Lange & Söhne",
         "Aktuelle Uhren",
+        "Neuheiten",
         "A. Lange & Söhne Kaliber L155.1",
         "A. Lange & Söhne Odysseus",
         "A. Lange & Söhne Odysseus Chronograph",
@@ -1613,21 +1646,6 @@
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
       "cluster_main": false
-    },
-    {
-      "title": "Introducing: The A. Lange & Söhne Odysseus Platinum",
-      "url": "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum",
-      "image": "https://hodinkee.imgix.net/uploads/images/cf8b4ee7-afcb-4ef2-8f2c-6f525576b577/ALS_363_025_B07_ODYSSEUS_2026.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Heavy is the case that wears the platinum.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T09:00:00.000Z",
-      "score_quality": 45,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -1895,6 +1913,7 @@
       "categories": [
         "Aktuelle Uhren",
         "Marken & Macher",
+        "Neuheiten",
         "Parmigiani Fleurier",
         "Michel Parmigiani",
         "Minutenrepetition",
@@ -2154,6 +2173,7 @@
       "peek_preview": "Die Uhren von F.P. Journe stehen im Zentrum eines spekulativen Booms. Doch erschafft der Hype ihren Wert – oder macht er nur sichtbar, was François-Paul Journe über Jahrzehnte geduldig aufgebaut hat? Audrey Humbert kenn...",
       "categories": [
         "F.P. Journe",
+        "Independent",
         "Kaliber",
         "Marken & Macher",
         "Uhrenmarkt",
@@ -2250,6 +2270,7 @@
         "Aktuelle Uhren",
         "Design",
         "Marken & Macher",
+        "Neuheiten",
         "Furlan Marri",
         "Furlan Marri Community Design Lab",
         "La Joux-Perret G101"
@@ -2448,26 +2469,6 @@
       "score_quality": 50,
       "score_notif": 34,
       "cluster": "20261203-94cf6c798bc3",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On With Perrelet’s Weekend Watches With Eye-Catching Stone Dials",
-      "url": "https://www.ablogtowatch.com/hands-on-with-perrelets-weekend-watches-with-eye-catching-stone-dials/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/10/Perrelet-Weekend-Stone-Dial-watches-4-768x346.jpg",
-      "peek_preview": "Sometimes the most satisfying watches are those that blend a classic, conservative look with one particularly eye-catching element. Over the last few years, that eye-catching element has proved to be either bright color...",
-      "categories": [
-        "Hands-On",
-        "Stone Dials",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T08:01:37.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261203-a606c16ba12a",
       "cluster_main": true
     }
   ]
