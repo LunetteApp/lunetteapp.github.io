@@ -1,6 +1,6 @@
 {
-  "content_hash": "b6ffe5dcba755062218e8dd43e14f9838920ae0a44376ff8e36bd360b724ac53",
-  "last_updated": "2026-12-09T12:47:54.800Z",
+  "content_hash": "15eb384e0f6e36a0a4545d403b732dcfe462fe2c81f75acdcf51c19930c3652d",
+  "last_updated": "2026-12-09T13:47:46.818Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T12:00:33.000Z"
     },
     {
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T09:00:53.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T13:00:57.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T13:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -78,7 +78,7 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
+      "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T10:00:50.000Z"
     },
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T11:58:33.000Z"
     },
     {
@@ -175,6 +175,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Seiko’s Yukiaki Suganuma on Global Strategy and Singapore Retail",
+      "url": "https://deployant.com/seiko-yukiaki-suganuma-interview-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-yukiaki-suganuma-interview-singapore",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/suganuma.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors The opening of Seiko’s new boutique at JEM in Singapore provided an opportunity to speak with Yukiaki Suganuma, Director and Senior Vice President of Seiko Wa...",
+      "categories": [
+        "In Conversation",
+        "Watches",
+        "seiko"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T13:30:00.000Z",
+      "score_quality": 82,
+      "score_notif": 52,
+      "cluster": "20261209-132c16d38fb7",
+      "cluster_main": true
+    },
+    {
+      "title": "First Look – A New Blue Guilloché Dial for the Favre Leuba Chief Tourbillon",
+      "url": "https://monochrome-watches.com/first-look-favre-leuba-tourbillon-guilloche-blue-dial-limited-edition-specs-price-review/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Favre-Leuba-Chief-Tourbillon-Guilloche-Blue-Featured-600x237.jpg",
+      "peek_preview": "After a year of new releases, it is pretty safe to say that there is no shortage of smart and colourful watches in Favre Leuba’s recent catalogue. Following the orange and gradient Deep Raiders, and the green and purple...",
+      "categories": [
+        "Favre-Leuba",
+        "2026",
+        "Novelty",
+        "Sports watch",
+        "Tourbillon"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T13:00:57.000Z",
+      "score_quality": 76,
+      "score_notif": 62,
+      "cluster": "20261209-84e483bbf999",
+      "cluster_main": true
+    },
     {
       "title": "Vacheron Constantin Unveils The Unique Les Cabinotiers Grand Complication — Acanthus Leaves",
       "url": "https://www.fratellowatches.com/vacheron-constantin-unveils-the-unique-les-cabinotiers-grand-complication-acanthus-leaves/",
@@ -323,7 +363,7 @@
       "score_quality": 84,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The New Seiko 5 Sports SNXS Athletic Retro Color HDB014 And HDA001: A Colorful Pair For Him And Her",
@@ -361,7 +401,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
@@ -528,7 +568,7 @@
       "score_quality": 80,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
@@ -565,7 +605,7 @@
       "score_quality": 78,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -685,9 +725,9 @@
       "featured": false,
       "published_at": "2026-12-08T13:01:55.000Z",
       "score_quality": 86,
-      "score_notif": 65,
+      "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -705,9 +745,9 @@
       "featured": false,
       "published_at": "2026-12-08T13:00:35.000Z",
       "score_quality": 84,
-      "score_notif": 65,
+      "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -722,7 +762,7 @@
       "featured": false,
       "published_at": "2026-12-08T13:00:32.000Z",
       "score_quality": 62,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261208-a7c8df84630f",
       "cluster_main": true
     },
@@ -745,7 +785,7 @@
       "score_quality": 53,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
@@ -763,7 +803,7 @@
       "featured": false,
       "published_at": "2026-12-08T13:00:00.000Z",
       "score_quality": 68,
-      "score_notif": 65,
+      "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": false
     },
@@ -780,7 +820,7 @@
       "featured": false,
       "published_at": "2026-12-08T13:00:00.000Z",
       "score_quality": 71,
-      "score_notif": 65,
+      "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": false
     },
@@ -1246,7 +1286,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -1256,6 +1296,7 @@
       "categories": [
         "Aktuell",
         "F.P. Journe",
+        "Handel & Auktionen",
         "Patek Philippe",
         "Rolex",
         "Vintage & Stil",
@@ -1400,27 +1441,6 @@
       "cluster_main": false
     },
     {
-      "title": "First Look – The A. Lange & Söhne Odysseus now in Platinum",
-      "url": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/2026-A-Lange-Sohne-Odysseus-Platinum-Silver-Dial-Rubber-Strap-363.025F-Limited-Review-8-600x237.jpg",
-      "peek_preview": "In 2019, A. Lange & Söhne introduced the Odysseus, its first sporty-elegant watch for everyday wear. It brought the manufacture’s characteristic Saxon craft and elaborate finishing into a more contemporary, robust, spor...",
-      "categories": [
-        "A. Lange & Söhne",
-        "2026",
-        "Luxury watch",
-        "Novelty",
-        "Sports watch"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T09:01:32.000Z",
-      "score_quality": 85,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
-    },
-    {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
       "url": "https://teddybaldassarre.com/blogs/watches/a-lange-sohne-odysseus-platinum",
       "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/ALS-Odysseus-Platinum-front-2.jpg?v=1796328993",
@@ -1453,7 +1473,7 @@
       "score_quality": 59,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The A. Lange & Söhne Odysseus Platinum",
