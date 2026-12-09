@@ -1,6 +1,6 @@
 {
-  "content_hash": "15eb384e0f6e36a0a4545d403b732dcfe462fe2c81f75acdcf51c19930c3652d",
-  "last_updated": "2026-12-09T13:47:46.818Z",
+  "content_hash": "e44ed41cd286c38267551be3179fe186331628571f9bcead1bc0b663c89a8117",
+  "last_updated": "2026-12-09T14:48:10.961Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T12:00:33.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T14:40:48.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T13:00:57.000Z"
     },
     {
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T20:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T10:00:50.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T14:30:58.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
+      "url": "https://www.fratellowatches.com/hot-take-the-gallet-multichron-pilot-gets-a-rugged-ford-bronco-edition/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/01_Gallet_Multichron-Pilot-Ford-Bronco_Chronograph_42_AG2303371L1W1_CMYK1.jpg",
+      "peek_preview": "Gallet adds a new chapter to its Multichron Pilot story with the introduction of the Multichron Pilot Ford Bronco. Gallet developed this 500-piece limited edition with Ford to pay tribute to the iconic 4X4. It features...",
+      "categories": [
+        "Hot Take",
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T14:40:48.000Z",
+      "score_quality": 66,
+      "score_notif": 62,
+      "cluster": "20261209-4986f94327b0",
+      "cluster_main": true
+    },
+    {
+      "title": "Inside The Manufacture: La Pierrette – Where The Jewels In Watch Movements Are Made",
+      "url": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
+      "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Inside the Le Brassus manufacture, where 60 million jewels are made each year for Rolex, Patek Philippe, and more.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T14:00:00.000Z",
+      "score_quality": 90,
+      "score_notif": 44,
+      "cluster": "20261209-f78182d69630",
+      "cluster_main": true
+    },
     {
       "title": "Seiko’s Yukiaki Suganuma on Global Strategy and Singapore Retail",
       "url": "https://deployant.com/seiko-yukiaki-suganuma-interview-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-yukiaki-suganuma-interview-singapore",
@@ -363,7 +397,7 @@
       "score_quality": 84,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The New Seiko 5 Sports SNXS Athletic Retro Color HDB014 And HDA001: A Colorful Pair For Him And Her",
@@ -380,7 +414,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -401,7 +435,7 @@
       "score_quality": 77,
       "score_notif": 67,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
@@ -422,7 +456,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -568,7 +602,7 @@
       "score_quality": 80,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
@@ -605,7 +639,7 @@
       "score_quality": 78,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -785,7 +819,7 @@
       "score_quality": 53,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
@@ -959,7 +993,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -995,7 +1029,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Jorg’s Best Watches Of 2026: Featuring Rolex, AnOrdain, Toledano & Chan, And More",
@@ -1257,23 +1291,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: The Arken Parabellum — A Titanium GMT Built To Be Prepared",
-      "url": "https://www.fratellowatches.com/introducing-the-arken-parabellum-a-titanium-gmt-built-to-be-prepared/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Arken-Parabellum-2.jpg",
-      "peek_preview": "A good tool watch should be ready for more than just telling the time. That’s the idea behind the new Arken Parabellum, a watch that looks fairly familiar at first but reveals a few interesting tricks the closer you loo...",
-      "categories": [
-        "Watch Releases"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T16:00:40.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
-    },
-    {
       "title": "Introducing: The Arken Parabellum [Live Pics & Review]",
       "url": "https://www.hodinkee.com/articles/the-arken-parabellum-live-pics-and-review",
       "image": "https://hodinkee.imgix.net/uploads/articles/6487d261-846b-47dc-b3fd-90dda83e20bf/L1070986.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
@@ -1286,7 +1303,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -1473,7 +1490,7 @@
       "score_quality": 59,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The A. Lange & Söhne Odysseus Platinum",
@@ -1488,7 +1505,7 @@
       "score_quality": 45,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -2436,42 +2453,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261202-35196dc569e9",
-      "cluster_main": true
-    },
-    {
-      "title": "Anoma A2 : un ruban de Möbius au poignet",
-      "url": "https://www.welovewatches.fr/anoma-a2-un-ruban-de-mobius-au-poignet.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/11/anoma-a2-une-1940x1280-1.jpg",
-      "peek_preview": "Après l’A1 triangulaire, Anoma dévoile sa deuxième montre. Sur l’A2, le boîtier ovale en acier et le verre saphir se tordent en sens inverse. Inclinez la montre et leurs contours se confondent par endroits. Même...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-02T15:25:26.000Z",
-      "score_quality": 68,
-      "score_notif": 34,
-      "cluster": "20261202-b2c9cf9000a9",
-      "cluster_main": true
-    },
-    {
-      "title": "New Release: Chronoswiss ReSec Final Edition Manufacture Watch",
-      "url": "https://www.ablogtowatch.com/new-release-chronoswiss-resec-final-edition-manufacture-watch/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Chronoswiss-ReSec-Final-Edition-featured-768x346.jpg",
-      "peek_preview": "The end of an era: eight years of “modern mechanical” in true Chronoswiss style ends in one final statement: the ReSec Final Edition Manufacture. Introduced in 2018, the ReSec quickly redefined the brand’s design langua...",
-      "categories": [
-        "Watch Releases",
-        "Regulator Watches",
-        "Watch Releases 2026"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-02T15:00:51.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261202-71152058ef3c",
       "cluster_main": true
     }
   ]
