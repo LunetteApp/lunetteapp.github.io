@@ -1,6 +1,6 @@
 {
-  "content_hash": "9811fd0b12b27642d14cd90a389889ffe0a32b34f463f562f4a5e40a146a932e",
-  "last_updated": "2026-12-09T07:47:09.604Z",
+  "content_hash": "3d17ef3772308bcaba9f8cf615becfa4df7cc90008088a7f440aee3a19107500",
+  "last_updated": "2026-12-09T08:47:30.933Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T06:00:06.000Z"
+      "estimated_articles_per_day": 3.7,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T08:00:06.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T03:05:51.000Z"
     },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T13:00:20.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T08:01:33.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T07:21:00.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Hoist The Sails: Introducing The Panerai Luminor Luna Rossa GMT Experience Edition PAM01464",
+      "url": "https://www.fratellowatches.com/panerai-luminor-luna-rossa-gmt-experience-edition-pam01464/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Panerai-Luminor-Luna-Rossa-GMT-Experience-Edition-PAM01464_STILLLIFE_01.jpg",
+      "peek_preview": "Panerai’s latest Luna Rossa collab offers more than a new watch. The Luminor Luna Rossa GMT Experience Edition PAM01464 pairs a 44mm Carbotech travel watch with a ticket to immerse yourself in the Luna Rossa sailing wor...",
+      "categories": [
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T08:00:06.000Z",
+      "score_quality": 78,
+      "score_notif": 70,
+      "cluster": "20261209-afc833972e8e",
+      "cluster_main": true
+    },
     {
       "title": "Neode N01 Slate Grey : l’architecture à l’échelle du poignet",
       "url": "https://www.welovewatches.fr/neode-n01-slate-grey-larchitecture-a-lechelle-du-poignet.html",
@@ -226,7 +244,7 @@
       "score_quality": 68,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -268,7 +286,7 @@
       "score_quality": 79,
       "score_notif": 64,
       "cluster": "20261209-f7423ab2b5c5",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
@@ -391,7 +409,7 @@
       "featured": false,
       "published_at": "2026-12-08T17:28:31.000Z",
       "score_quality": 64,
-      "score_notif": 69,
+      "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
       "cluster_main": false
     },
@@ -781,9 +799,9 @@
       "featured": false,
       "published_at": "2026-12-08T08:02:04.000Z",
       "score_quality": 83,
-      "score_notif": 69,
+      "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -800,7 +818,7 @@
       "featured": false,
       "published_at": "2026-12-08T08:01:54.000Z",
       "score_quality": 80,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261208-35eb0ec120ae",
       "cluster_main": true
     },
@@ -817,9 +835,9 @@
       "featured": false,
       "published_at": "2026-12-08T08:00:00.000Z",
       "score_quality": 86,
-      "score_notif": 69,
+      "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Jorg’s Best Watches Of 2026: Featuring Rolex, AnOrdain, Toledano & Chan, And More",
@@ -1524,23 +1542,6 @@
       "score_quality": 71,
       "score_notif": 24,
       "cluster": "20261206-4320f40bdf3f",
-      "cluster_main": true
-    },
-    {
-      "title": "The Watch And The Wearer: Bluey Truscott’s Gold Rolex",
-      "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-bluey-truscotts-gold-rolex/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Bluey-Truscotts-Gold-Rolex-cover.jpg",
-      "peek_preview": "Some watches just tell the time; others also tell a life. The Australian War Memorial holds a gold Rolex with a cracked crystal and a broken bracelet. It belonged to one of Australia’s best-loved airmen, Keith “Bluey” W...",
-      "categories": [
-        "Watch Talk"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T10:00:34.000Z",
-      "score_quality": 82,
-      "score_notif": 34,
-      "cluster": "20261206-b2f59cb27058",
       "cluster_main": true
     },
     {
@@ -2454,25 +2455,6 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261201-21ee8b071d09",
-      "cluster_main": true
-    },
-    {
-      "title": "Chanel J12, una questione di proporzioni",
-      "url": "https://giornaleorologi.it/2026/12/02/chanel-j12-una-questione-di-proporzioni/",
-      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/HO2025_P11_0010_RGB-1024x683.jpg",
-      "peek_preview": "Per l'articolo completo - Chanel J12, una questione di proporzioni Quanto incide il diametro della cassa sulla personalità di un orologio? La domanda retorica trova una risposta nella collezione Chanel J12, o meglio nel...",
-      "categories": [
-        "Attualità",
-        "Chanel Horlogerie",
-        "Chanel J12"
-      ],
-      "source_name": "Giornale degli Orologi",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-02T11:56:04.000Z",
-      "score_quality": 37,
-      "score_notif": 23,
-      "cluster": "20261202-fc7483be9e79",
       "cluster_main": true
     }
   ]
