@@ -1,6 +1,6 @@
 {
-  "content_hash": "3d17ef3772308bcaba9f8cf615becfa4df7cc90008088a7f440aee3a19107500",
-  "last_updated": "2026-12-09T08:47:30.933Z",
+  "content_hash": "afe5abafad27a0c636ca3d9df1cbbc990f3f3a1000dffdf12495f393fe2e1fdc",
+  "last_updated": "2026-12-09T09:48:05.210Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T08:00:06.000Z"
     },
     {
@@ -22,15 +22,15 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T03:05:51.000Z"
+      "estimated_articles_per_day": 3.7,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T09:00:53.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T08:01:33.000Z"
     },
     {
@@ -141,9 +141,9 @@
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T19:00:22.000Z"
+      "estimated_articles_per_day": 1.3,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-09T08:48:06.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,49 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing – The Breguet Classique 7155 Chinese New Year 2027, Celebrating The Year of the Goat",
+      "url": "https://monochrome-watches.com/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Breguet-Classique-7155-Chinese-New-Year-Year-of-the-Goat-Featured-1-600x237.jpg",
+      "peek_preview": "Chinese New Year falls on 6 February 2027, marking the first day of the first lunar month and the start of the Year of the Goat. The Chinese zodiac operates on a twelve-year cycle represented by twelve animals. The goat...",
+      "categories": [
+        "Breguet",
+        "2026",
+        "Dress Watches",
+        "Metiers d'Arts",
+        "Novelty"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-09T09:00:53.000Z",
+      "score_quality": 84,
+      "score_notif": 63,
+      "cluster": "20261209-876aede62a37",
+      "cluster_main": true
+    },
+    {
+      "title": "Casio G-Shock MTM-Serie: Stil schlägt Smartphone",
+      "url": "https://www.uhrenkosmos.com/casio-g-shock-mtm-serie-stil-statt-smartphone/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/CA001_L1131730_FINAL.jpg",
+      "peek_preview": "Die Armbanduhr hat gegen das Smartphone funktional verloren. Bei der G-Shock setzt Casio deshalb auf Stil: DW-5600MTM-8, DW-6900MTM-8 und DWE-5600MTM-8 in mattem Grau und Schwarz bringen Lifestyle ans Handgelenk.",
+      "categories": [
+        "Aktuelle Uhren",
+        "Casio",
+        "Marken & Macher",
+        "Casio G-Shock",
+        "Casio G-Shock DW-5000C",
+        "Geschichte der G-Shock Uhr"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-09T08:48:06.000Z",
+      "score_quality": 56,
+      "score_notif": 62,
+      "cluster": "20261209-db5558193fbe",
+      "cluster_main": true
+    },
     {
       "title": "Hoist The Sails: Introducing The Panerai Luminor Luna Rossa GMT Experience Edition PAM01464",
       "url": "https://www.fratellowatches.com/panerai-luminor-luna-rossa-gmt-experience-edition-pam01464/",
@@ -432,7 +475,7 @@
       "score_quality": 80,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
@@ -469,7 +512,7 @@
       "score_quality": 78,
       "score_notif": 69,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -591,7 +634,7 @@
       "score_quality": 86,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -611,7 +654,7 @@
       "score_quality": 84,
       "score_notif": 65,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
@@ -649,7 +692,7 @@
       "score_quality": 53,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
@@ -1128,7 +1171,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -1300,7 +1343,7 @@
       "score_quality": 85,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
@@ -1318,7 +1361,7 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
@@ -1517,31 +1560,6 @@
       "score_quality": 64,
       "score_notif": 33,
       "cluster": "20261206-e5c35713ef79",
-      "cluster_main": true
-    },
-    {
-      "title": "Buying Guide – Five of the Finest Watches With Grand Feu Enamel Dials Below EUR 5000",
-      "url": "https://monochrome-watches.com/buying-guide-enamel-dials-selten-de-rijke-and-co-o-hora-pictor-ukiyo-seiko-value-proposition/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/10/HoraPictor-Smoked-Ocean-Volcano-Grey-Enamel-Dial-Accessible-10-600x237.jpg",
-      "peek_preview": "When it comes to dials, there’s a seemingly endless range of styles to choose from. From simple lacquered dials to intricately engraved options, and from very classical to very exotic, we’ve pretty much seen it all. And...",
-      "categories": [
-        "De Rijke Watches & Co",
-        "O&HoraPictor",
-        "Seiko",
-        "Selten",
-        "Ukiyo",
-        "2026",
-        "Buying Guide",
-        "Dress Watches",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T10:35:02.000Z",
-      "score_quality": 71,
-      "score_notif": 24,
-      "cluster": "20261206-4320f40bdf3f",
       "cluster_main": true
     },
     {
