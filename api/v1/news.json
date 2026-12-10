@@ -1,6 +1,6 @@
 {
-  "content_hash": "24c9598cad8553764945be3819191022cb6a644a4fd55ad959aba9df1768b45c",
-  "last_updated": "2026-12-09T20:47:28.658Z",
+  "content_hash": "6fe95f96b01c2aec022cf9cd2b0a374f42d4ee55e987de35eabf5e0104cbb293",
+  "last_updated": "2026-12-10T00:47:06.854Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.8,
+      "estimated_articles_per_day": 3.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T15:00:52.000Z"
     },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T19:56:20.000Z"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-09T20:00:00.000Z"
     },
     {
@@ -163,8 +163,8 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T03:00:18.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-10T00:00:45.000Z"
     },
     {
       "source_name": "GMT Korea",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "ピアジェが「アンディ・ウォーホル ウォッチ カモフラージュ」を発表",
+      "url": "https://www.webchronos.net/news/181892/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/piaget_1.webp",
+      "peek_preview": "ピアジェは、アンディ・ウォーホル美術財団とのコラボレーション第2弾となる「アンディ・ウォーホル ウォッチ カモフラージュ」を発表した。1986年にアンディ・ウォーホルが手掛けた自画像シリーズから着想を得たモデルだ。ゴール […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-10T00:00:45.000Z",
+      "score_quality": 64,
+      "score_notif": 68,
+      "cluster": "20261210-e89ef7530219",
+      "cluster_main": true
+    },
     {
       "title": "Introducing: Greubel Forsey’s Innovative Nano Foudroyante, Now In Titanium",
       "url": "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium",
@@ -676,7 +691,7 @@
       "featured": false,
       "published_at": "2026-12-09T00:00:11.000Z",
       "score_quality": 67,
-      "score_notif": 57,
+      "score_notif": 34,
       "cluster": "20261209-e329646035a2",
       "cluster_main": true
     },
@@ -1187,7 +1202,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -1223,7 +1238,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
@@ -1962,21 +1977,6 @@
       "score_quality": 61,
       "score_notif": 34,
       "cluster": "20261205-d6146f3c3aef",
-      "cluster_main": true
-    },
-    {
-      "title": "ザ・シチズンより、土佐和紙「雲龍紙」をダイアルに採用した「年差±5秒エコ・ドライブ」限定モデルが登場",
-      "url": "https://www.webchronos.net/news/180911/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/thecitizen_unryushi_1.webp",
-      "peek_preview": "シチズンは、フラッグシップラインの「ザ・シチズン」より「高精度年差±5秒 エコ・ドライブ」限定モデルを2026年12月17日（木）に発売する。独特な模様を持つ土佐和紙「雲龍紙」を採用した、水墨画を思わせるダイアルが特徴の […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-12-05T00:00:26.000Z",
-      "score_quality": 64,
-      "score_notif": 34,
-      "cluster": "20261205-d45f23918f9c",
       "cluster_main": true
     },
     {
