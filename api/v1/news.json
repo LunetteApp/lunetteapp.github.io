@@ -1,6 +1,6 @@
 {
-  "content_hash": "d9a65dd2aff5b45e44cadb048c60cc3bf1712d3a7db2906aa2ed37bd5cff7869",
-  "last_updated": "2026-12-10T15:47:52.660Z",
+  "content_hash": "a5df050548f7157ae85f6726af7dde2e22b463ef592cdb9ebc84f4eef3758aa7",
+  "last_updated": "2026-12-10T16:47:33.004Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T14:59:47.000Z"
     },
     {
@@ -65,13 +65,13 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T15:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 1.6,
+      "estimated_articles_per_day": 1.5,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T01:00:36.000Z"
     },
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T15:01:26.000Z"
     },
     {
@@ -93,8 +93,8 @@
       "source_name": "Perpetual Passion",
       "lang": "it",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T17:28:31.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-10T16:20:14.000Z"
     },
     {
       "source_name": "Watch Insanity",
@@ -121,8 +121,8 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T20:10:49.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-10T16:10:07.000Z"
     },
     {
       "source_name": "Mr Montre",
@@ -175,6 +175,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Romain Gauthier presenta il nuovo C Red Gold Edition",
+      "url": "https://www.perpetualpassion.com/2026/12/10/romain-gauthier-c-red-gold-edition/",
+      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/31.-C-by-Romain-Gauthier-Red-Gold-Edition-scaled.jpg",
+      "peek_preview": "Nel panorama dell’orologeria indipendente contemporanea, Romain Gauthier è uno degli interpreti più interessanti del dialogo tra tradizione orologiera [...] L'articolo Romain Gauthier presenta il nuovo C Red Gold Editio...",
+      "categories": [
+        "Just In",
+        "ROMAIN GAUTHIER",
+        "home",
+        "romain gauthier"
+      ],
+      "source_name": "Perpetual Passion",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-10T16:20:14.000Z",
+      "score_quality": 60,
+      "score_notif": 61,
+      "cluster": "20261210-5d77d7aaef0d",
+      "cluster_main": true
+    },
+    {
+      "title": "Omega: dopo 3 anni tornano gli estratti d’archivio",
+      "url": "https://italianwatchspotter.com/omega-estratti-archivio/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/download-12-edited.png",
+      "peek_preview": "Se nella nostra collezione abbiamo un Omega vintage, questa è probabilmente una delle migliori notizie con cui chiudere il 2026. Dopo oltre tre anni di sospensione, Omega ha riattivato il servizio Extract from the Archi...",
+      "categories": [
+        "Nuovi Orologi 2026",
+        "archivio",
+        "estratti d'archivio",
+        "omega"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-10T16:10:07.000Z",
+      "score_quality": 74,
+      "score_notif": 68,
+      "cluster": "20261210-fad73e8f70f6",
+      "cluster_main": true
+    },
     {
       "title": "Introducing: Dennison x Worn & Wound Experimental Series",
       "url": "https://www.hodinkee.com/articles/dennison-x-worn-and-wound-experimental-series",
@@ -634,7 +674,7 @@
       "featured": false,
       "published_at": "2026-12-09T16:33:11.000Z",
       "score_quality": 72,
-      "score_notif": 60,
+      "score_notif": 34,
       "cluster": "20261209-0b3510827975",
       "cluster_main": true
     },
@@ -653,7 +693,7 @@
       "featured": false,
       "published_at": "2026-12-09T16:01:23.000Z",
       "score_quality": 78,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261209-434923338adf",
       "cluster_main": true
     },
@@ -688,7 +728,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
@@ -708,7 +748,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
@@ -959,7 +999,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
@@ -980,7 +1020,7 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
@@ -1064,7 +1104,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Carl Suchy & Söhne Waltz 39: Wiener Moderne im angesagten Format",
@@ -1148,7 +1188,7 @@
       "score_quality": 80,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
