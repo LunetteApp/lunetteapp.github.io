@@ -1,6 +1,6 @@
 {
-  "content_hash": "6fe95f96b01c2aec022cf9cd2b0a374f42d4ee55e987de35eabf5e0104cbb293",
-  "last_updated": "2026-12-10T00:47:06.854Z",
+  "content_hash": "966cde7eb632f5483a8d2e8f654b778a383fa127f0b4d638ac91a59bd899f0bd",
+  "last_updated": "2026-12-10T01:47:20.143Z",
   "premium": {
     "links": []
   },
@@ -72,8 +72,8 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T16:01:23.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-10T01:00:36.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T00:00:45.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Collector-Led Watch Fair “The Escapement” Lands in Las Vegas",
+      "url": "https://watchesbysjx.com/2026/12/the-escapement-watch-fair-las-vegas.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/The-Escapement-Las-Vegas-2-300x200.jpg",
+      "peek_preview": "Originally slated for Abu Dhabi in late 2026, The Escapement will make its debut in Las Vegas on February 5–7, 2027. The three-day watch fair includes talks, workshops, and evening entertainment, with a notable distinct...",
+      "categories": [
+        "News"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-10T01:00:36.000Z",
+      "score_quality": 79,
+      "score_notif": 62,
+      "cluster": "20261210-48e32da454fc",
+      "cluster_main": true
+    },
     {
       "title": "ピアジェが「アンディ・ウォーホル ウォッチ カモフラージュ」を発表",
       "url": "https://www.webchronos.net/news/181892/",
@@ -203,7 +220,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
@@ -969,7 +986,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -1202,7 +1219,7 @@
       "score_quality": 83,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -1238,7 +1255,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
@@ -1379,7 +1396,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -1401,7 +1418,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
@@ -2449,26 +2466,6 @@
       "score_quality": 50,
       "score_notif": 34,
       "cluster": "20261203-7db05dada17c",
-      "cluster_main": true
-    },
-    {
-      "title": "Tendence K9 Tourbillion Lake Lugano Blue: Price and Details",
-      "url": "https://deployant.com/tendence-k9-tourbillion-lake-lugano-blue-price-and-details/?utm_source=rss&utm_medium=rss&utm_campaign=tendence-k9-tourbillion-lake-lugano-blue-price-and-details",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/22196.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Tendence introduces a new colour to its K9 Tourbillion, inspired by Lake Lugano, the Swiss lake at the brand’s birthplace. The limited edition of 80 pieces is...",
-      "categories": [
-        "Announcements",
-        "Watches",
-        "tendence",
-        "tourbillion"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-03T13:30:00.000Z",
-      "score_quality": 50,
-      "score_notif": 34,
-      "cluster": "20261203-94cf6c798bc3",
       "cluster_main": true
     }
   ]
