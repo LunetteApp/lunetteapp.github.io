@@ -1,6 +1,6 @@
 {
-  "content_hash": "c310b625cdff45121a61a249b7a4106c6a703763001fd90ce8b941373be5f518",
-  "last_updated": "2026-12-10T03:47:48.132Z",
+  "content_hash": "908be15260c9b10e807c6bbadc56a402e6efca79d223e0aedc8f195a6f054662",
+  "last_updated": "2026-12-10T05:47:32.567Z",
   "premium": {
     "links": []
   },
@@ -8,9 +8,9 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T15:00:52.000Z"
+      "estimated_articles_per_day": 3.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-10T05:00:01.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -163,18 +163,35 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T03:00:15.000Z"
     },
     {
       "source_name": "GMT Korea",
       "lang": "ko",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T03:29:03.000Z"
     }
   ],
   "items": [
+    {
+      "title": "Fratello Talks: The Best Watches Of 2026",
+      "url": "https://www.fratellowatches.com/fratello-talks-the-best-watches-of-2026/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Omega-Speedmaster-310.30.42.50.01.004-310.60.42.50.01.002-6.jpg",
+      "peek_preview": "As another year in watches comes to a close, it’s time to look back at the releases that made the biggest impressions. And what a year it has been. From major launches by established brands to interesting releases from...",
+      "categories": [
+        "Podcast"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-10T05:00:01.000Z",
+      "score_quality": 58,
+      "score_notif": 30,
+      "cluster": "20261210-b4d261cacef2",
+      "cluster_main": true
+    },
     {
       "title": "취향의 시대, 피아제가 2027년을 맞이하는 방식",
       "url": "https://www.gmtkoreaseoul.com/post/%EC%B7%A8%ED%96%A5%EC%9D%98-%EC%8B%9C%EB%8C%80-%ED%94%BC%EC%95%84%EC%A0%9C%EA%B0%80-2027%EB%85%84%EC%9D%84-%EB%A7%9E%EC%9D%B4%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D",
@@ -1204,24 +1221,6 @@
       "cluster_main": false
     },
     {
-      "title": "The David Candaux DC55 Takes Movement To The Extreme",
-      "url": "https://www.fratellowatches.com/the-david-candaux-dc55-takes-movement-to-the-extreme/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/L1180568-2.jpg",
-      "peek_preview": "David Candaux and Luminari Motor Company have created the DC55 as a restomod that reinterprets the 1955 Mercedes-Benz 300SL Gullwing. The first of five vehicles broke cover in New York on November 18th during the Rétrom...",
-      "categories": [
-        "News",
-        "Watch Talk"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T10:24:50.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261208-9db25ad3fb37",
-      "cluster_main": true
-    },
-    {
       "title": "Casio G-Shock MTM-Serie: Stil schlägt Smartphone",
       "url": "https://www.uhrenkosmos.com/casio-g-shock-mtm-serie-stil-statt-smartphone/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/CA001_L1131730_FINAL.jpg",
@@ -1443,7 +1442,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Squale and seconde/seconde/ put a shark-fin spin on the ’80s Corallo",
@@ -1465,7 +1464,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
