@@ -1,6 +1,6 @@
 {
-  "content_hash": "de9e78e80815f13e5d2c1e33da0cfe883fb020716ce9bc417d129fb2092014c4",
-  "last_updated": "2026-12-11T12:48:04.846Z",
+  "content_hash": "aa7d32e56e697f3f9701ab19ad410f0e5f4c6b847950b66a627ff110236c8b50",
+  "last_updated": "2026-12-11T13:49:04.561Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T12:00:50.000Z"
     },
     {
@@ -22,16 +22,16 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T11:02:50.000Z"
+      "estimated_articles_per_day": 3.6,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T13:00:06.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T08:01:31.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T13:00:31.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-10T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -100,8 +100,8 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-10T11:45:28.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T13:23:49.000Z"
     },
     {
       "source_name": "Orologi di Classe",
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T12:00:00.000Z"
     },
     {
@@ -176,6 +176,67 @@
   ],
   "items": [
     {
+      "title": "Arnold & Son DSTB Stop-Seconds: il design del tempo",
+      "url": "https://www.watchinsanity.it/arnold-son-dstb-stop-seconds/",
+      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Arnold_Son_DSTB_Stop_Seconds_Watch_Insanity_01-1024x682.jpg",
+      "peek_preview": "Con il nuovo DSTB Stop-Seconds, Arnold & Son torna a interpretare uno dei suoi modelli più riconoscibili, tra classicità, design contemporaneo e innovazione meccanica. The post Arnold & Son DSTB Stop-Seconds: il design...",
+      "categories": [
+        "News",
+        "Timepieces",
+        "Arnold&Son"
+      ],
+      "source_name": "Watch Insanity",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-11T13:23:49.000Z",
+      "score_quality": 55,
+      "score_notif": 62,
+      "cluster": "20261211-12463bde703d",
+      "cluster_main": true
+    },
+    {
+      "title": "New Release: Ace Jewelers X Nivada Grenchen F77 Midnight Blue Watch",
+      "url": "https://www.ablogtowatch.com/new-release-ace-jewelers-x-nivada-grenchen-f77-midnight-blue-watch/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Ace-Jewelers-Nivada-Grenchen-F77-Midnight-Blue-Watch-768x346.jpg",
+      "peek_preview": "As one of the collaboration pieces from its 50th-anniversary celebrations, Ace Jewelers teamed up with Nivada Grenchen to create a limited-edition version of the Swiss brand’s popular F77 integrated bracelet watch. Orig...",
+      "categories": [
+        "Watch Releases",
+        "Collaborations",
+        "Integrated Bracelet Watches",
+        "Limited Edition Watches",
+        "Watch Releases 2025"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T13:00:31.000Z",
+      "score_quality": 65,
+      "score_notif": 58,
+      "cluster": "20261211-9d9cbf148367",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
+      "url": "https://monochrome-watches.com/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Konstantin-Chaykin-Santa-2027-Wristmon-Collection-Featured-600x237.jpg",
+      "peek_preview": "Konstantin Chaykin, the multi-talented, independent, self-taught horologist with more patents under his belt than any other watchmaker, also knows how to have fun. His playful, anthropomorphic Wristmons family, with kin...",
+      "categories": [
+        "Konstantin Chaykin",
+        "2026",
+        "Independent Watchmaking",
+        "Novelty",
+        "Other Display"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T13:00:06.000Z",
+      "score_quality": 76,
+      "score_notif": 68,
+      "cluster": "20261211-608ae8a5c159",
+      "cluster_main": true
+    },
+    {
       "title": "Omega Brings Back The Extract From The Archives Service",
       "url": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/",
       "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Constellation-CD167005_RJB.jpg",
@@ -198,7 +259,9 @@
       "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/01_cover_platino_2026-1024x683.jpg",
       "peek_preview": "Per l'articolo completo - Odysseus, l’altra anima di A. Lange & Söhne Un azzardo. O almeno un orologio non convenzionale nel catalogo della Manifattura. Così è stato l’Odysseus di A. Lange & Söhne. Al momento del debutt...",
       "categories": [
-        "Attualità"
+        "Approfondimenti",
+        "A. Lange & Söhne",
+        "A. Lange & Söhne Odysseus"
       ],
       "source_name": "Giornale degli Orologi",
       "lang": "it",
@@ -396,7 +459,7 @@
       "published_at": "2026-12-11T06:00:00.000Z",
       "score_quality": 78,
       "score_notif": 34,
-      "cluster": "20261205-5e630e0272fc",
+      "cluster": "20261211-2327fbc454f1",
       "cluster_main": true
     },
     {
@@ -616,7 +679,7 @@
       "score_quality": 77,
       "score_notif": 63,
       "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands-On Debut: Circula Kontur Combines Retro Dress Watch Styling With A Tool-Oriented Identity",
@@ -696,7 +759,7 @@
       "score_quality": 82,
       "score_notif": 63,
       "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "New Release: Carl Suchy & Söhne Waltz 39 Watches",
@@ -1081,7 +1144,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
@@ -1101,7 +1164,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
@@ -1299,27 +1362,6 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
-    },
-    {
-      "title": "First Look – The New Seiko 5 Sports SNXS HDB014 and HDA001 in Turquoise",
-      "url": "https://monochrome-watches.com/first-look-review-seiko-5-sports-snxs-hdb014-hda001-calibre-4r36-2r06-turquoise-dial-specs-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-5-Sports-SNXS-HDB014-HDA001-11-600x237.jpg",
-      "peek_preview": "It has been a busy year for Seiko’s humble 5 Sports. In May, the Field Series gained a compass bezel in four new references, the HDB006 to HDB009, with a new 41mm case, a Hardlex crystal, a see-through caseback and 100m...",
-      "categories": [
-        "Seiko",
-        "2026",
-        "Novelty",
-        "Sports watch",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T03:00:35.000Z",
-      "score_quality": 79,
-      "score_notif": 34,
-      "cluster": "20261209-f7423ab2b5c5",
       "cluster_main": true
     },
     {
@@ -1959,7 +2001,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -2125,7 +2167,7 @@
       "score_quality": 59,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -2351,68 +2393,6 @@
       "score_notif": 34,
       "cluster": "20261205-e544320d7149",
       "cluster_main": true
-    },
-    {
-      "title": "Which modern Movado collections are the most heritage-driven?",
-      "url": "https://timeandtidewatches.com/which-modern-movado-collections-are-the-most-heritage-driven-video/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Kingmatic-Green.jpg",
-      "peek_preview": "The Movado Heritage Tempo-Matic, Heritage 1917, Museum Classic, and Heritage Kingmatic deliver vintage flavour with a modern build. The post Which modern Movado collections are the most heritage-driven? appeared first o...",
-      "categories": [
-        "Video",
-        "meta:short"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T12:01:28.000Z",
-      "score_quality": 44,
-      "score_notif": 24,
-      "cluster": "20261205-cd8227daabfd",
-      "cluster_main": true
-    },
-    {
-      "title": "Parmigiani Fleurier L’Ondine: Unikat zum 76. Geburtstag von Michel Parmigiani",
-      "url": "https://www.uhrenkosmos.com/parmigiani-fleurier-londine-minutenrepetition/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Michel-Parmigiani-und-die-Taschenuhr-LOndine.jpg",
-      "peek_preview": "Eine historische Minutenrepetition mit Chronograph, neu eingekleidet als Objet d’Art: Mit der Taschenuhr L’Ondine beschließt Parmigiani Fleurier sein Jubiläumsjahr. Die Premiere fand am 2. Dezember 2026 im Wiener Loosha...",
-      "categories": [
-        "Aktuelle Uhren",
-        "Marken & Macher",
-        "Neuheiten",
-        "Parmigiani Fleurier",
-        "Michel Parmigiani",
-        "Minutenrepetition",
-        "Parmigiani Fleurier L'Ondine",
-        "Repetitionsschlagwerk",
-        "Restaurierung",
-        "Taschenuhr"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-05T11:14:44.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261205-b9512bfceb27",
-      "cluster_main": true
-    },
-    {
-      "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
-      "url": "https://www.ablogtowatch.com/unimatic-x-massena-lab-ghost-collection-blue-cerakote-tool-watch-hands-on/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Unimatic-Massena-Lab-Ghost-UT5-G-NV-blue-watch-8-768x346.jpg",
-      "peek_preview": "Milan-based UNIMATIC watches and American limited-edition watch curator and retailer Massena LAB have launched a new collaboration in the form of two “Ghost Collection” (aka “Ghost Project”) watches. William Massena, wh...",
-      "categories": [
-        "Hands-On",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T08:01:19.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261205-5e630e0272fc",
-      "cluster_main": false
     }
   ]
 }
