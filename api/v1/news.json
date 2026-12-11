@@ -1,6 +1,6 @@
 {
-  "content_hash": "c54e545fc59da33d5d9fa655b6a33f6aad0214a094d9ea208bf6764a261395e2",
-  "last_updated": "2026-12-11T19:47:29.116Z",
+  "content_hash": "2523ca14fddffc783562f4c493a28abd7584ddee6d153459e813a015b61f10ba",
+  "last_updated": "2026-12-11T20:48:08.558Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T19:00:35.000Z"
     },
     {
@@ -66,7 +66,7 @@
       "lang": "en",
       "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-11T19:00:00.000Z"
+      "latest_article_at": "2026-12-11T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -78,7 +78,7 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
+      "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T14:30:30.000Z"
     },
@@ -1440,21 +1440,6 @@
       "cluster_main": true
     },
     {
-      "title": "Inside The Manufacture: La Pierrette – Where The Jewels In Watch Movements Are Made",
-      "url": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
-      "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Inside the Le Brassus manufacture, where 60 million jewels are made each year for Rolex, Patek Philippe, and more.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T14:00:00.000Z",
-      "score_quality": 90,
-      "score_notif": 34,
-      "cluster": "20261209-f78182d69630",
-      "cluster_main": true
-    },
-    {
       "title": "Seiko’s Yukiaki Suganuma on Global Strategy and Singapore Retail",
       "url": "https://deployant.com/seiko-yukiaki-suganuma-interview-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-yukiaki-suganuma-interview-singapore",
       "image": "https://deployant.com/wp-content/uploads/2026/12/suganuma.jpg",
@@ -2312,7 +2297,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
@@ -2327,7 +2312,7 @@
       "score_quality": 63,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A. Lange & Söhne Odysseus in Platinum: Price and Details",
