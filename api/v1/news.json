@@ -1,6 +1,6 @@
 {
-  "content_hash": "6138ea035e31325968d1ce9e6ad82dce49f42366ac94609ac6e2dc14ae3dcbbd",
-  "last_updated": "2026-12-11T11:48:02.122Z",
+  "content_hash": "de9e78e80815f13e5d2c1e33da0cfe883fb020716ce9bc417d129fb2092014c4",
+  "last_updated": "2026-12-11T12:48:04.846Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T10:00:36.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T12:00:50.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -22,8 +22,8 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.5,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T11:02:50.000Z"
     },
     {
@@ -114,8 +114,8 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T11:58:33.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T12:00:00.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
@@ -175,6 +175,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Omega Brings Back The Extract From The Archives Service",
+      "url": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Constellation-CD167005_RJB.jpg",
+      "peek_preview": "Omega’s Extract from the Archives service returns! As of December 2026, you can request an extract online in countries where Omega operates an e-commerce platform or through one of its corporate boutiques. Omega offered...",
+      "categories": [
+        "Industry News"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T12:00:50.000Z",
+      "score_quality": 80,
+      "score_notif": 63,
+      "cluster": "20261210-fad73e8f70f6",
+      "cluster_main": true
+    },
+    {
+      "title": "Odysseus, l’altra anima di A. Lange & Söhne",
+      "url": "https://giornaleorologi.it/2026/12/11/a-lange-sohne-odysseus-storia-evoluzione/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/01_cover_platino_2026-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - Odysseus, l’altra anima di A. Lange & Söhne Un azzardo. O almeno un orologio non convenzionale nel catalogo della Manifattura. Così è stato l’Odysseus di A. Lange & Söhne. Al momento del debutt...",
+      "categories": [
+        "Attualità"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-11T12:00:00.000Z",
+      "score_quality": 41,
+      "score_notif": 24,
+      "cluster": "20261211-fc810f59bb22",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – The New Space Rock Editions of the Formex Essence 41 & Essence Leggera",
       "url": "https://monochrome-watches.com/introducing-formex-essence-leggera-41-space-rock-muonionalusta-meteorite-sellita-sw-200-power-plus-cosc-chronometer-specs-price/",
@@ -562,9 +596,9 @@
       "featured": false,
       "published_at": "2026-12-10T16:10:07.000Z",
       "score_quality": 74,
-      "score_notif": 68,
+      "score_notif": 63,
       "cluster": "20261210-fad73e8f70f6",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Poolside In December: Introducing The Brew Metric Automatic 10th Anniversary",
@@ -582,7 +616,7 @@
       "score_quality": 77,
       "score_notif": 63,
       "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On Debut: Circula Kontur Combines Retro Dress Watch Styling With A Tool-Oriented Identity",
@@ -662,7 +696,7 @@
       "score_quality": 82,
       "score_notif": 63,
       "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "New Release: Carl Suchy & Söhne Waltz 39 Watches",
@@ -681,7 +715,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Vacheron Constantin Overseas: il calendario perpetuo ultra-piatto scheletrato in oro rosa e verde",
@@ -890,7 +924,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
@@ -1144,24 +1178,6 @@
       "cluster_main": true
     },
     {
-      "title": "Vacheron Constantin Unveils The Unique Les Cabinotiers Grand Complication — Acanthus Leaves",
-      "url": "https://www.fratellowatches.com/vacheron-constantin-unveils-the-unique-les-cabinotiers-grand-complication-acanthus-leaves/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VAC_LC_GrandComp_Acanthus_Beauty2_Crop-2.jpg",
-      "peek_preview": "Many watchmaking traditions have slowly disappeared over the centuries. Industrial production has replaced much of the work once carried out by individual artisans, and bespoke workshops have become rare. Even brands th...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T12:00:33.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261209-a78cabc4934c",
-      "cluster_main": true
-    },
-    {
       "title": "Tutima Jubiläum 2029: Warum Tutima seine Markengeschichte neu datiert",
       "url": "https://www.uhrenkosmos.com/tutima-jubilaeum-2029-neue-markengeschichte/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2023/03/Tutima-Glashuette-Fliegerchronograph-Kaliber-59-C-Uhrenkosmos.jpg",
@@ -1396,7 +1412,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Unimatic Modello Cinque \"SuperSlim\"",
@@ -1569,7 +1585,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "The Arken Parabellum Is A Grade 4 Titanium Tool Watch With A Unique GMT Complication",
@@ -2397,24 +2413,6 @@
       "score_notif": 34,
       "cluster": "20261205-5e630e0272fc",
       "cluster_main": false
-    },
-    {
-      "title": "Welcome to Worn & Wound’s Best of 2026 Readers’ Poll",
-      "url": "https://wornandwound.com/welcome-to-worn-wounds-best-of-2026-readers-poll/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/v2-Blog-feature-image-%C2%B7-1920%C3%971080@2x.jpg",
-      "peek_preview": "Welcome to the final month of 2026! It’s December, and that means it’s time for all of us to reflect and think about all the watches we saw in the last year. It was, honestly, a great year for new watches. And we’ll hav...",
-      "categories": [
-        "Featured",
-        "Best of 2026"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-04T20:00:30.000Z",
-      "score_quality": 14,
-      "score_notif": 6,
-      "cluster": "20261204-c314db5d32a3",
-      "cluster_main": true
     }
   ]
 }
