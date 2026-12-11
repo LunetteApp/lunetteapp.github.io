@@ -1,6 +1,6 @@
 {
-  "content_hash": "d39eaad0cee6620d07a8d7bcbcabb7eeb09a24429d9ecab9fc6d647b8c50d40f",
-  "last_updated": "2026-12-11T14:47:56.614Z",
+  "content_hash": "d84d8478bfbfdbcf89764d8519584cf2b4755c770066e3fcb99a21b8fd162e1f",
+  "last_updated": "2026-12-11T15:48:03.000Z",
   "premium": {
     "links": []
   },
@@ -16,13 +16,13 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-10T17:00:50.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T15:00:04.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
+      "estimated_articles_per_day": 3.5,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T13:00:06.000Z"
     },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T13:00:31.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T15:00:38.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T14:30:30.000Z"
     },
     {
@@ -92,7 +92,7 @@
     {
       "source_name": "Perpetual Passion",
       "lang": "it",
-      "estimated_articles_per_day": 0.2,
+      "estimated_articles_per_day": 0.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T10:34:06.000Z"
     },
@@ -107,8 +107,8 @@
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-09T10:40:07.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T15:45:34.000Z"
     },
     {
       "source_name": "Giornale degli Orologi",
@@ -141,9 +141,9 @@
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-10T23:16:58.000Z"
+      "estimated_articles_per_day": 1.4,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T15:42:23.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,65 @@
     }
   ],
   "items": [
+    {
+      "title": "Circula Kontur: quando l’orologio rettangolare diventa sportivo",
+      "url": "https://www.orologidiclasse.com/circula-kontur/",
+      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/circula-kontur-carnelian-750x422.webp",
+      "peek_preview": "Ieri Circula ha presentato il Kontur. Ultimamente l’interesse per gli orologi rettangolari è cresciuto sensibilmente e i primi a reinterpretarli sono stati i microbrand: l’italiana echo/neutra, per esempio, è stata la p...",
+      "categories": [
+        "Novità Orologi",
+        "Microbrands",
+        "Sportivo"
+      ],
+      "source_name": "Orologi di Classe",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-11T15:45:34.000Z",
+      "score_quality": 57,
+      "score_notif": 34,
+      "cluster": "20261210-2883ad022409",
+      "cluster_main": false
+    },
+    {
+      "title": "Richard Mille RM 63-01 Dizzy Hands: Hang Loose für das Handgelenk",
+      "url": "https://www.uhrenkosmos.com/richard-mille-rm-63-01-dizzy-hands-hang-loose/",
+      "image": "https://www.youtube.com/embed/q7yaKhs-zbw",
+      "peek_preview": "Silvester ist Hochsaison für die Richard Mille RM 63-01 Dizzy Hands: Auf Knopfdruck kreisen Ziffernscheibe und Stundenzeiger asynchron, während der Minutenzeiger stoisch die richtige Zeit hält. Was die Neuauflage mit Ca...",
+      "categories": [
+        "Neuheiten",
+        "Richard Mille",
+        "Dizzy Hands",
+        "Kaliber CRMA3",
+        "Richard Mille RM 63-01",
+        "Richard Mille RM 63-01 Dizzy Hands"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-11T15:42:23.000Z",
+      "score_quality": 68,
+      "score_notif": 31,
+      "cluster": "20261210-e734395aa8cf",
+      "cluster_main": false
+    },
+    {
+      "title": "Introducing the Autodromo Barchetta",
+      "url": "https://wornandwound.com/introducing-the-autodromo-barchetta/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/Autodromo-Barchetta-40.jpg",
+      "peek_preview": "We have reached that point where some of our favorites among the original crop of microbrands are celebrating anniversaries that make us scratch our heads and wonder if we could really have been doing this so long. That...",
+      "categories": [
+        "News & Releases",
+        "Autodromo"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T15:00:04.000Z",
+      "score_quality": 72,
+      "score_notif": 61,
+      "cluster": "20261211-afa90da7f296",
+      "cluster_main": true
+    },
     {
       "title": "From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT collection",
       "url": "https://timeandtidewatches.com/beaucroft-contour-gmt-introducing-2/",
@@ -878,7 +937,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
@@ -1163,7 +1222,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
@@ -1183,7 +1242,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
@@ -1800,7 +1859,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
@@ -2334,83 +2393,6 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261206-40b43aad7ea2",
-      "cluster_main": true
-    },
-    {
-      "title": "Split turns on the light for a cause with its In The Skies chrono",
-      "url": "https://timeandtidewatches.com/split-in-the-skies-chrono-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Split-In-the-skies-feature-image.jpg",
-      "peek_preview": "Hands-on with the Split In The Skies, an automatic glow in the dark chronograph, from a brand championing mental health The post Split turns on the light for a cause with its In The Skies chrono appeared first on Time+T...",
-      "categories": [
-        "Hands On"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T07:00:16.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261206-177a0b74d0c4",
-      "cluster_main": true
-    },
-    {
-      "title": "Weekend Reads: Vacheron Constantin's 63 Complications, Alain Silberstein's Final Colors, and a Featherweight Rolex Daytona",
-      "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-5",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1774702794192-LS3ATJJL6124AKU9OF9O/Weekend+Reads+WatchCollectingLifestyle.webp?format=1500w",
-      "peek_preview": "Each week at WCL delivers editorial coverage across the spectrum of serious watch collecting—from industry analysis and new-release evaluations to hands-on reviews and first-person experiences. Weekend Reads curates the...",
-      "categories": [
-        "Weekend Reads"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T18:44:55.000Z",
-      "score_quality": 27,
-      "score_notif": 22,
-      "cluster": "20261205-e41db701425a",
-      "cluster_main": true
-    },
-    {
-      "title": "New releases from Parmigiani Fleurier, Formex, Armin Strom, and more",
-      "url": "https://timeandtidewatches.com/parmigiani-fluerier-formex-armin-strom-last-week-in-watches/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/IMG_0061.jpeg",
-      "peek_preview": "It’s another week of heavy hitters, with Parmigiani Fleurier unveiling a one-of-a-kind pocket watch and Armin Strom debuting the third limited-edition chapter of its Tribute² series. But there’s plenty of interest at ot...",
-      "categories": [
-        "Last Week in Watches",
-        "last week in watches"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T14:30:36.000Z",
-      "score_quality": 37,
-      "score_notif": 24,
-      "cluster": "20261205-7959db4367ef",
-      "cluster_main": true
-    },
-    {
-      "title": "TAG Heuer Carrera Chronograph Year of the Goat: 39 mm Glassbox in Warm Beige & Rose Gold",
-      "url": "https://deployant.com/new-tag-heuer-carrera-chronograph-year-of-the-goat/?utm_source=rss&utm_medium=rss&utm_campaign=new-tag-heuer-carrera-chronograph-year-of-the-goat",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/tag-heuer-carrera-chronograph-year-of-the-goat-lantern-hero-deployant.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors TAG Heuer celebrates the upcoming 2027 Lunar New Year with the Carrera Chronograph Year of the Goat (Ref. CBS221N.FC8390), a 250-piece limited edition housed...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "1815 Chronograph",
-        "blue steel",
-        "Carrera",
-        "limited edition",
-        "lunar new year",
-        "tag heuer"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-05T13:30:00.000Z",
-      "score_quality": 68,
-      "score_notif": 34,
-      "cluster": "20261205-e544320d7149",
       "cluster_main": true
     }
   ]
