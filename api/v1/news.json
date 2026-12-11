@@ -1,6 +1,6 @@
 {
-  "content_hash": "ab3556fa500571d2d77c071df471a06fdee7e26fb4833f7a7d655664c0d531d7",
-  "last_updated": "2026-12-11T18:48:58.102Z",
+  "content_hash": "c54e545fc59da33d5d9fa655b6a33f6aad0214a094d9ea208bf6764a261395e2",
+  "last_updated": "2026-12-11T19:47:29.116Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T15:00:04.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T19:00:35.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T18:22:55.000Z"
     },
     {
@@ -64,9 +64,9 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.3,
+      "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-11T18:00:00.000Z"
+      "latest_article_at": "2026-12-11T19:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,39 @@
     }
   ],
   "items": [
+    {
+      "title": "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
+      "url": "https://wornandwound.com/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun/",
+      "image": "https://wornandwound.com/library/uploads/2026/09/2026_09_Hublot-Jeff-Koons_007_WR.jpg",
+      "peek_preview": "Editor’s Note: to round out the year, we’re bringing back our “My Year in Watches” series, in which our team reflects on the year that was in the watch industry. Cait Bazemore starts things off with a reflection on how...",
+      "categories": [
+        "Featured",
+        "Best of 2026"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T19:00:35.000Z",
+      "score_quality": 56,
+      "score_notif": 24,
+      "cluster": "20261211-bacf75fd2cbb",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing: Autodromo Barchetta",
+      "url": "https://www.hodinkee.com/articles/autodromo-barchetta",
+      "image": "https://hodinkee.imgix.net/uploads/articles/f347fa7c-d2ae-4bf0-ba1b-075fc5da00cb/P1024783.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Autodromo celebrates 15 years with their first Swiss Made offering, and a healthy dose of color and sparkle.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "score_quality": 81,
+      "score_notif": 64,
+      "cluster": "20261211-afa90da7f296",
+      "cluster_main": true
+    },
     {
       "title": "Porsche Design Chronograph 1 Review: The Stealthy Design Trailblazer",
       "url": "https://teddybaldassarre.com/blogs/watches/porsche-design-chronograph-1-review",
@@ -338,9 +371,9 @@
       "featured": false,
       "published_at": "2026-12-11T15:00:04.000Z",
       "score_quality": 72,
-      "score_notif": 61,
+      "score_notif": 64,
       "cluster": "20261211-afa90da7f296",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT collection",
@@ -1594,21 +1627,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: Clemence Munro MKII",
-      "url": "https://www.hodinkee.com/articles/clemence-munro-mkii",
-      "image": "https://hodinkee.imgix.net/uploads/articles/ffd5f443-2aaa-40ec-ab94-7ab8fb8f914e/Hero_Pitch-Black-Portrait_HQ.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Clemence Watches updates their most wearable watch with subtle refinements that beg the question: what more could you want for under $1,000?",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T20:00:00.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261208-75088e1ece92",
-      "cluster_main": true
-    },
-    {
       "title": "Ming’s Final Launch of the Year is a Three Piece Collaboration with Artist Jason Anderson",
       "url": "https://wornandwound.com/mings-final-launch-of-the-year-is-a-three-piece-collaboration-with-artist-jason-anderson/",
       "image": "https://wornandwound.com/library/uploads/2026/12/Ming-x-Jason-Anderson-40.jpg",
@@ -2166,7 +2184,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -2294,7 +2312,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
