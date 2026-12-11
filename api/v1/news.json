@@ -1,6 +1,6 @@
 {
-  "content_hash": "95fce83d74e461624123092b70006e9d2ea7764c88206276733a80c9bffd5ccc",
-  "last_updated": "2026-12-11T06:49:37.713Z",
+  "content_hash": "68ca403f0c1262047981a3325986476220d745b6b05e48726029f5d37ab26712",
+  "last_updated": "2026-12-11T07:47:49.861Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T06:00:00.000Z"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
+      "estimated_articles_per_day": 3.5,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-10T17:00:00.000Z"
     },
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T06:01:57.000Z"
     },
     {
@@ -127,9 +127,9 @@
     {
       "source_name": "Mr Montre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-10T10:30:00.000Z"
+      "estimated_articles_per_day": 0.7,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T07:33:00.000Z"
     },
     {
       "source_name": "Le Calibre",
@@ -176,6 +176,23 @@
   ],
   "items": [
     {
+      "title": "Mondaine Classic Black Dial : l’horloge des gares suisses en noir",
+      "url": "https://www.welovewatches.fr/mondaine-classic-black-dial-lhorloge-des-gares-suisses-en-noir.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/mondaine-classic-black-dial-une-1940x1280-1.jpg",
+      "peek_preview": "Mondaine décline sa montre de gare en deux Classic Black Dial de 36 et 40 mm. Toutes deux reprennent la trotteuse rouge des Chemins de fer fédéraux suisses et ajoutent du Super-LumiNova pour lire l’heure...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-11T07:33:00.000Z",
+      "score_quality": 60,
+      "score_notif": 61,
+      "cluster": "20261211-39c27b88df93",
+      "cluster_main": true
+    },
+    {
       "title": "George Daniels 100 Exhibition coming to London in February",
       "url": "https://timeandtidewatches.com/george-daniels-100-exhibition-coming-to-london-in-february-friday-wind-down/",
       "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/George-Daniels-The-Unique-Anniversary-1.jpg",
@@ -209,7 +226,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261205-5e630e0272fc",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "シチズン「エクシード」に、貝素材を採用した「ブリリアント パール」限定モデルが登場",
@@ -488,7 +505,7 @@
       "score_quality": 84,
       "score_notif": 66,
       "cluster": "20261210-938663f3794d",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Czapek Antarctique Mount Erebus Aurum: Rose Gold Edition",
@@ -508,7 +525,7 @@
       "score_quality": 67,
       "score_notif": 66,
       "cluster": "20261210-938663f3794d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: Brew Metric 10th Anniversary (Live Pics)",
@@ -542,7 +559,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Vacheron Constantin Overseas: il calendario perpetuo ultra-piatto scheletrato in oro rosa e verde",
@@ -908,7 +925,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
@@ -928,7 +945,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hot Take: The Gallet Multichron Pilot Gets A Rugged Ford Bronco Edition",
@@ -1294,7 +1311,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing: The Unimatic Modello Cinque \"SuperSlim\"",
@@ -1490,7 +1507,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Hands On: Greubel Forsey Nano Foudroyante Titanium",
@@ -1510,7 +1527,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Arken Parabellum Is A Grade 4 Titanium Tool Watch With A Unique GMT Complication",
@@ -2337,7 +2354,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261205-5e630e0272fc",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Welcome to Worn & Wound’s Best of 2026 Readers’ Poll",
@@ -2411,32 +2428,6 @@
       "score_quality": 65,
       "score_notif": 24,
       "cluster": "20261204-9fa3ce3362b0",
-      "cluster_main": true
-    },
-    {
-      "title": "Rolex Daytona 6239: la storia dell’orologio vinto da Vic Elford",
-      "url": "https://italianwatchspotter.com/rolex-daytona-6239-vic-elford/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/01a-2011-023ludv-1968-b1-80-0031-1-6b17da33961ae-1-1024x683.webp",
-      "peek_preview": "Se conoscevi la storia del Rolex Cosmograph Daytona, forse non conoscevi la storia del primo Rolex Cosmograph Daytona ricevuto in premio da un pilota durante una delle edizioni della corsa di endurance più famosa d’Amer...",
-      "categories": [
-        "Storie di collezionismo",
-        "Cosmograph Daytona",
-        "Jerry Seinfeld",
-        "Orologi vintage",
-        "phillips",
-        "Porsche",
-        "ref. 6239",
-        "rolex",
-        "rolex daytona",
-        "Vic Elford"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-04T17:00:00.000Z",
-      "score_quality": 67,
-      "score_notif": 24,
-      "cluster": "20261204-8c7008f02b11",
       "cluster_main": true
     }
   ]
