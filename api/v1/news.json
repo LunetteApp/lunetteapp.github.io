@@ -1,6 +1,6 @@
 {
-  "content_hash": "2523ca14fddffc783562f4c493a28abd7584ddee6d153459e813a015b61f10ba",
-  "last_updated": "2026-12-11T20:48:08.558Z",
+  "content_hash": "71fc1d55c862566eba1c6399dfe0c49b18027a60321877886d85bc1e17e8629e",
+  "last_updated": "2026-12-11T21:48:13.827Z",
   "premium": {
     "links": []
   },
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T20:00:00.000Z"
     },
     {
@@ -354,8 +354,8 @@
       "published_at": "2026-12-11T15:42:23.000Z",
       "score_quality": 68,
       "score_notif": 31,
-      "cluster": "20261210-e734395aa8cf",
-      "cluster_main": false
+      "cluster": "20261211-8341c96743d0",
+      "cluster_main": true
     },
     {
       "title": "Introducing the Autodromo Barchetta",
@@ -1206,7 +1206,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
@@ -1797,7 +1797,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Arken Parabellum Is A Grade 4 Titanium Tool Watch With A Unique GMT Complication",
@@ -2195,8 +2195,8 @@
       "published_at": "2026-12-07T15:36:17.000Z",
       "score_quality": 74,
       "score_notif": 34,
-      "cluster": "20261207-9840cb66168c",
-      "cluster_main": true
+      "cluster": "20261206-17111838443d",
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne’s Platinum Odysseus is Low-Key Luxe",
@@ -2312,7 +2312,7 @@
       "score_quality": 63,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne Odysseus in Platinum: Price and Details",
@@ -2332,7 +2332,7 @@
       "score_quality": 59,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
@@ -2399,6 +2399,23 @@
       "score_quality": 63,
       "score_notif": 34,
       "cluster": "20261207-51e487b70d75",
+      "cluster_main": true
+    },
+    {
+      "title": "Watch Auctions: The Phillips New York Watch Auction XV—USD 110 Million with F.P. Journe Surpassing USD 51 Million, Led by Souscription No. 13 at USD 8.8 Million",
+      "url": "https://www.watchcollectinglifestyle.com/home/phillips-new-york-watch-auction-xv-fp-journe-surpasses-51-million",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796589699494-E0N4NZAK98WV33FE93DW/F.P.+Journe+Tourbillon+%E2%80%9CSouscription%2C+No.+13%E2%80%9D.webp?format=1500w",
+      "peek_preview": "Phillips billed The New York Watch Auction: XV as the highest-value watch sale ever held in the United States, and the room delivered. Across two days, December 5 and 6, 2026, collectors competed for 196 lots, and every...",
+      "categories": [
+        "Watch Auctions"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-06T20:57:59.000Z",
+      "score_quality": 74,
+      "score_notif": 34,
+      "cluster": "20261206-17111838443d",
       "cluster_main": true
     }
   ]
