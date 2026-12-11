@@ -3397,7 +3397,16 @@
       "published_at": "2026-12-09T11:58:33.000Z",
       "first_seen_at": "2026-12-09T12:45:51.000Z",
       "categories": [
-        "Attualità"
+        "Attualità",
+        "Bvlgari",
+        "Cartier",
+        "Chopard",
+        "Doxa",
+        "F.P.Journe",
+        "Montblanc",
+        "Omega",
+        "Patek Philippe",
+        "Rolex"
       ],
       "event_cluster_id": "20261209-999605fa9a31",
       "event_first_published_at": "2026-12-09T11:58:33.000Z",
@@ -32149,6 +32158,22 @@
       "clustering_pending": false,
       "topic_reviewed": true
     },
+    "https://www.fratellowatches.com/fratellos-top-5-chronograph-watches-of-2026/": {
+      "url": "https://www.fratellowatches.com/fratellos-top-5-chronograph-watches-of-2026/",
+      "title": "Fratello’s Top 5 Chronograph Watches Of 2026",
+      "lang": "en",
+      "published_at": "2026-12-11T10:00:36.000Z",
+      "first_seen_at": "2026-12-11T10:45:48.000Z",
+      "categories": [
+        "Watch Talk",
+        "Watch Releases 2026"
+      ],
+      "event_cluster_id": "20261211-813aa5a33c46",
+      "event_first_published_at": "2026-12-11T10:00:36.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "topic_reviewed": true
+    },
     "https://www.fratellowatches.com/fratellos-top-5-dive-watches-of-2026/": {
       "url": "https://www.fratellowatches.com/fratellos-top-5-dive-watches-of-2026/",
       "title": "Fratello’s Top 5 Dive Watches Of 2026",
@@ -32776,8 +32801,8 @@
         "Watch Releases",
         "Watch Releases 2026"
       ],
-      "event_cluster_id": "20261205-5e630e0272fc",
-      "event_first_published_at": "2026-12-05T08:01:19.000Z",
+      "event_cluster_id": "20261211-2327fbc454f1",
+      "event_first_published_at": "2026-12-11T06:00:00.000Z",
       "scoring_pending": false,
       "clustering_pending": false,
       "topic_reviewed": true
@@ -37803,7 +37828,8 @@
       "event_first_published_at": "2026-12-10T15:00:00.000Z",
       "scoring_pending": false,
       "clustering_pending": false,
-      "topic_reviewed": true
+      "topic_reviewed": true,
+      "marketing": true
     },
     "https://www.hodinkee.com/articles/depth-in-shadow-g-shock": {
       "url": "https://www.hodinkee.com/articles/depth-in-shadow-g-shock",
@@ -42234,8 +42260,8 @@
       "first_seen_at": "2026-11-04T15:45:45.000Z",
       "categories": [
         "Just In",
-        "News",
         "news",
+        "News",
         "Rolex"
       ],
       "event_cluster_id": "20261104-adc93fc58c68",
@@ -42310,6 +42336,25 @@
       ],
       "event_cluster_id": "20261210-5d77d7aaef0d",
       "event_first_published_at": "2026-12-10T16:20:14.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "topic_reviewed": true
+    },
+    "https://www.perpetualpassion.com/2026/12/11/fp-journe-elegante-lang-lang-young-artist-awards/": {
+      "url": "https://www.perpetualpassion.com/2026/12/11/fp-journe-elegante-lang-lang-young-artist-awards/",
+      "title": "F.P. Journe e Lang Lang lanciano i Young Artist Awards e un Élégante inedito",
+      "lang": "it",
+      "published_at": "2026-12-11T10:34:06.000Z",
+      "first_seen_at": "2026-12-11T10:45:48.000Z",
+      "categories": [
+        "F.P. Journe",
+        "Just In",
+        "news",
+        "fp journe",
+        "home"
+      ],
+      "event_cluster_id": "20261211-b4673435e22f",
+      "event_first_published_at": "2026-12-11T10:34:06.000Z",
       "scoring_pending": false,
       "clustering_pending": false,
       "topic_reviewed": true
@@ -53017,6 +53062,22 @@
       "event_first_published_at": "2026-11-13T10:16:40.000Z",
       "scoring_pending": false,
       "clustering_pending": false,
+      "topic_reviewed": true
+    },
+    "https://www.welovewatches.fr/we-love-indies-2-une-soiree-pour-celebrer-les-montres-independantes.html": {
+      "url": "https://www.welovewatches.fr/we-love-indies-2-une-soiree-pour-celebrer-les-montres-independantes.html",
+      "title": "We Love Indies #2 : une soirée pour célébrer les montres indépendantes",
+      "lang": "fr",
+      "published_at": "2026-12-11T10:36:01.000Z",
+      "first_seen_at": "2026-12-11T10:45:48.000Z",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "event_cluster_id": "20261211-92ed8eed06b4",
+      "event_first_published_at": "2026-12-11T10:36:01.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "marketing": true,
       "topic_reviewed": true
     },
     "https://www.welovewatches.fr/we-love-indies-avec-blyne-la-scene-horlogere-independante-a-lhonneur-chez-ocarat.html": {
