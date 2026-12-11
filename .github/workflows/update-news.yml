@@ -3,6 +3,14 @@ name: Update news feed
 on:
   workflow_dispatch:
     inputs:
+      budget_action:
+        description: Daily token budget (run_once bypasses a pause once; reset_daily_count reopens the day and can incur charges)
+        type: choice
+        default: respect_limit
+        options:
+          - respect_limit
+          - run_once
+          - reset_daily_count
       force_rescoring:
         description: Rescore every article in the current feed
         type: boolean
@@ -17,7 +25,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  budget:
+    runs-on: ubuntu-latest
+    outputs:
+      allowed: ${{ steps.check.outputs.allowed }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check UTC daily and monthly token usage
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEWS_BUDGET_ACTION: ${{ inputs.budget_action }}
+        run: node scripts/news-budget.js check
+
   update-news:
+    needs: budget
+    if: ${{ needs.budget.outputs.allowed == 'true' }}
     runs-on: ubuntu-latest
     env:
       # Kill switch for the inference step: set the NEWS_SKIP_INFERENCE
@@ -25,6 +48,8 @@ jobs:
       # stories. New candidates stay outside the public feed until a later review.
       NEWS_SKIP_INFERENCE: ${{ vars.NEWS_SKIP_INFERENCE || 'false' }}
       NEWS_FORCE_RESCORING: ${{ inputs.force_rescoring && 'true' || 'false' }}
+      NEWS_INCREMENTAL_ANALYSIS: ${{ vars.NEWS_INCREMENTAL_ANALYSIS || 'true' }}
+      NEWS_BUDGET_ACTION: ${{ inputs.budget_action }}
       LLM_MODEL: ${{ vars.NEWS_LLM_MODEL || 'gpt-5.4' }}
       LLM_REASONING_EFFORT: ${{ vars.NEWS_LLM_REASONING_EFFORT || 'medium' }}
       # Rates come from scripts/llm-prices.js by model name. Set these variables
@@ -113,10 +138,18 @@ jobs:
           echo "$cli_dir" >> "$GITHUB_PATH"
           "$cli_dir/openai" --version
 
-      - name: Analyse pending news with OpenAI CLI
-        id: analyse_news
+      - name: Reserve the inference run against the daily allowance
+        id: reserve
         if: ${{ steps.news_delta.outputs.needs_inference == 'true' }}
         env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/news-budget.js reserve
+
+      - name: Analyse pending news with OpenAI CLI
+        id: analyse_news
+        if: ${{ steps.reserve.outputs.allowed == 'true' }}
+        env:
+          NEWS_TOKENS_REMAINING: ${{ steps.reserve.outputs.remaining }}
           NEWS_USAGE_PATH: ${{ runner.temp }}/news-api-usage.json
           LLM_URL: ${{ vars.NEWS_LLM_URL }}
           LLM_API_KEY: ${{ secrets.NEWS_LLM_API_KEY }}
@@ -151,3 +184,11 @@ jobs:
           NEWS_USAGE_PATH: ${{ runner.temp }}/news-api-usage.json
           NEWS_ANALYSIS_OUTCOME: ${{ steps.analyse_news.outcome }}
         run: node scripts/news-run-usage.js
+
+      - name: Save actual tokens and fail on the first daily limit crossing
+        if: ${{ always() && steps.reserve.outputs.allowed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEWS_USAGE_DAY: ${{ steps.reserve.outputs.day }}
+          NEWS_USAGE_PATH: ${{ runner.temp }}/news-api-usage.json
+        run: node scripts/news-budget.js finish

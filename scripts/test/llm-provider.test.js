@@ -14,6 +14,21 @@ function response(content = '{"scores":[[70,60]]}', extra = {}) {
   }) };
 }
 
+test("a spent daily allowance blocks both provider retries and later correction calls", async () => {
+  for (const content of ["", "{}"]) {
+    let calls = 0;
+    const provider = createLLMProvider({
+      env: { ...env, NEWS_TOKENS_REMAINING: "120" },
+      sleepFunction: async () => {},
+      runCLIFunction: async () => { calls++; return response(content); }
+    });
+    if (content) await provider.request(request);
+    await assert.rejects(provider.request(request), /Daily news token budget/);
+    assert.equal(calls, 1);
+    assert.equal(provider.totalSpend().output, 20);
+  }
+});
+
 test("CLI receives the full request on stdin and credentials only in its environment", async () => {
   let invocation;
   const provider = createLLMProvider({ env, runCLIFunction: async (value) => { invocation = value; return response(); } });

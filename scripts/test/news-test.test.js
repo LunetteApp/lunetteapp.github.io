@@ -39,7 +39,7 @@ test('comparison uses identical prompts, the production CLI and fixed per-model 
   assert.deepEqual(bodies.map(body => body.model), ['gpt-5.4', 'gpt-5.4-mini']);
   assert.deepEqual(bodies[0].messages, bodies[1].messages);
   assert.deepEqual(bodies[0].response_format, bodies[1].response_format);
-  assert.ok(bodies.every(body => body.reasoning_effort === 'medium' && body.max_completion_tokens === 32000));
+  assert.ok(bodies.every(body => body.reasoning_effort === 'medium' && !Object.hasOwn(body, 'max_completion_tokens')));
   assert.equal(JSON.stringify(options.feed), original);
   for (const item of result.results) {
     assert.equal(item.ok, true);

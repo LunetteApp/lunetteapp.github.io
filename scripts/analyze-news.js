@@ -7,6 +7,9 @@ const { emptyRunUsage, saveRunUsage, formatRunUsage } = require("./news-run-usag
 const { serializedNews } = require("./news-hash");
 const { CANDIDATES_PATH, publishableNews, readAnalysisNews } = require("./news-publication");
 const {
+  incrementalPlan, validateIncrementalResponse, expandIncrementalAnalysis, applyIncrementalGroups
+} = require("./news-incremental");
+const {
   HISTORY_PATH,
   historyRecord,
   readArticleHistory,
@@ -26,7 +29,8 @@ const ROOT = path.resolve(__dirname, "..");
 const NEWS_PATH = path.join(ROOT, "api", "v1", "news.json");
 const RUN_STARTED_AT = Date.now();
 
-const INSTRUCTIONS = `
+function editorialInstructions(incremental = false) {
+  return `
 You are the editorial engine for Lunette, a watch news app. Articles arrive as CSV
 with a header. Each row has an id, publication time in UTC, source_id, language,
 categories, title and preview. Look up source_id in the Sources dictionary.
@@ -39,9 +43,19 @@ evidence in these fields and never invent reporting they do not support. A previ
 may contain site boilerplate rather than substantive reporting.
 Previews ending in an ellipsis may be truncated; missing details are unknown.
 
-Do five things with the same list. First identify off-topic and marketing lines,
+${incremental ? `Update an already reviewed feed. "Score lines" are pending articles: review
+and score every one. Other rows represent existing stories, including singletons;
+their other members are retained by the application. Use these rows only as
+matching and main-title context. Do not re-review or rescore existing stories.
+Match pending articles to an existing story or group them into new stories, then
+choose the main title. Return only changed groups containing pending articles.
+Do not merge existing stories with each other or return unchanged groups.
+The event_first_utc and retained_notification columns supply the original event
+date and retained notification score for existing stories. A blank event_first_utc
+means use published_utc. A pending article joining a story inherits its score,
+even if it becomes the new main. Apply the hard age limit below as well.` : `Do five things with the same list. First identify off-topic and marketing lines,
 then group the remaining lines by event, then choose each main title and score
-the requested lines. Establish event identity and age before notification scores.
+the requested lines.`} Establish event identity and age before notification scores.
 
 OFF TOPIC — the lines whose main subject is not watches or watchmaking.
 
@@ -55,7 +69,7 @@ another subject, such as transport, travel or unrelated technology. An incidenta
 watch mention does not make such a story relevant. Conversely, a non-watch brand
 or subject mentioned in a watch story does not make it off topic. Categories and
 publisher identity are supporting evidence, not sufficient grounds for inclusion
-or exclusion. Apply the same main-subject test to every line.
+or exclusion. Apply the same main-subject test to every ${incremental ? "pending " : ""}line.
 
 SCORES — return one [quality, notification] pair for each line named in the
 "Score lines" field, in that exact order. A first or forced run can name every
@@ -87,7 +101,7 @@ HARD AGE LIMIT, overriding the bands below: a launch or breaking event first
 reported more than 24 hours before "Now" must receive notification 0-34. Apply
 this to SINGLE articles as well as clusters. For a cluster, compare "Now" with
 the EARLIEST publication time among ALL its members, including lines not being
-scored. A later recap or a more prestigious outlet does not reset that time.
+scored.${incremental ? " For existing stories, also use event_first_utc; it includes hidden and historical members." : ""} A later recap or a more prestigious outlet does not reset that time.
 Use an earlier announcement date explicitly stated in the title or preview when
 available. Do not invent an earlier date when there is no evidence for one.
 If the age is unknown, do not assume it is old. Ordinary age within 24 hours
@@ -134,7 +148,7 @@ journalism even when the brand benefits from it and even when the headline is
 enthusiastic, so do not name it here. Judge purpose, not tone. These lines are
 removed from the feed entirely, so only name a line you are confident about.
 
-CLUSTERS — every group of lines reporting the same single news event.
+CLUSTERS — ${incremental ? "changed groups containing pending lines" : "every group of lines"} reporting the same single news event.
 
 Most headlines are their own story and belong to no group. Only group lines that
 report one specific product or announcement, and name that story with the brand
@@ -161,11 +175,11 @@ days of each other, so let a wide gap in publication time make you check the
 headlines again, but never group or split on time alone. Every line belongs to at
 most one group, and a group needs at least two lines. Clustering is also
 notification deduplication: missing a duplicate can interrupt the user twice for
-one story, so include every line that truly reports that event while keeping merely
-related stories separate. Scored lines in one cluster must receive the exact same
+one story, so include every ${incremental ? "pending " : ""}line that truly reports that event while keeping merely
+related stories separate.${incremental ? " Each changed group may contain at most one existing-story representative. Omit a pending singleton from clusters; it remains its own story. Never return an existing story alone." : ""} Scored lines in one cluster must receive the exact same
 notification score because notification measures the story, not its publisher or
-wording. Retained scores for unlisted lines are aligned to the chosen main by the
-application after the response.
+wording. ${incremental ? "Existing story notification scores are preserved even when a pending article becomes the main; new stories use their chosen main's notification score." : `Retained scores for unlisted lines are aligned to the chosen main by the
+application after the response.`}
 
 MAIN TITLE — order the lines inside every cluster.
 
@@ -199,11 +213,14 @@ satisfy the duplicate check. Every scored member of a cluster must have the same
 notification score after applying the age limit.
 
 Return scores ONLY for "Score lines", in that exact order, or [] when it says
-"none". Return marketing and off_topic line numbers for the entire list, using
-empty arrays when there are none. Return clusters for the entire list, or []
-when no two retained lines report one event. Each cluster has story and lines,
+"none". Return marketing and off_topic line numbers for ${incremental ? "pending lines ONLY" : "the entire list"}, using
+empty arrays when there are none. Return ${incremental ? "only changed clusters containing pending lines, or [] when there are no changes" : `clusters for the entire list, or []
+when no two retained lines report one event`}. Each cluster has story and lines,
 with its main title first. Do not add explanations.
 `.trim();
+}
+
+const INSTRUCTIONS = editorialInstructions();
 
 async function main() {
   const usage = emptyRunUsage();
@@ -250,12 +267,15 @@ async function analyzePendingNews(usage, recordUsage) {
   usage.model = provider.model;
   usage.status = "running";
   recordUsage(provider.totalSpend());
-  // Scores, marketing, and clusters are one request over one list: the model
-  // reads each headline once, and every answer comes back from that reading.
-  log(`${pending.length} pending; analysing all ${articles.length} article(s) with ${provider.model}${forceRescoring ? " (forced rescoring)" : ""}`);
+  log(`${pending.length} pending in a feed of ${articles.length} article(s); using ${provider.model}${forceRescoring ? " (forced rescoring)" : ""}`);
 
   try {
-    const analysis = await analyseArticles(articles, provider.model, provider.request, { forceRescoring });
+    const analysis = await analyseArticles(articles, provider.model, provider.request, {
+      forceRescoring,
+      incremental: process.env.NEWS_INCREMENTAL_ANALYSIS === "true",
+      history,
+      pendingIDs: regularPending.map(article => compactArticleID(article.url))
+    });
     const marketing = new Set(analysis.marketing);
     const offTopic = new Set(analysis.off_topic);
     const retained = articles.filter(
@@ -267,7 +287,8 @@ async function analyzePendingNews(usage, recordUsage) {
       article.score_quality = evaluation.quality;
       article.score_notif = evaluation.notification;
     }
-    applyClusterGroups(retained, analysis.clusters);
+    if (analysis.assignments) applyIncrementalGroups(retained, analysis.assignments);
+    else applyClusterGroups(retained, analysis.clusters);
     normalizeEventNotifications(retained, new Date(RUN_STARTED_AT), history);
     for (const article of retained) {
       const record = upsertHistoryRecord(history, article, new Date());
@@ -323,7 +344,17 @@ async function analyzePendingNews(usage, recordUsage) {
   }
 }
 
-async function analyseArticles(articles, model, requestFunction, { forceRescoring = false } = {}) {
+async function analyseArticles(articles, model, requestFunction, {
+  forceRescoring = false, incremental = false, history, pendingIDs
+} = {}) {
+  const originalArticles = articles;
+  const plan = incremental && !forceRescoring ? incrementalPlan(articles, history, pendingIDs) : null;
+  if (plan) {
+    articles = plan.articles;
+    log(`Incremental analysis: ${plan.pending.size} pending + ${plan.stories.length} story representatives; ${originalArticles.length - articles.length} existing members retained locally`);
+  } else if (incremental) {
+    log(`Full analysis: ${forceRescoring ? "forced rescoring" : "initial review or existing state requires full context"}`);
+  }
   const ids = articles.map((article) => compactArticleID(article.url));
   if (new Set(ids).size !== ids.length) {
     throw new Error("Article ID collision in analysis request");
@@ -331,7 +362,7 @@ async function analyseArticles(articles, model, requestFunction, { forceRescorin
   // Both answers use list positions rather than the hash ids: a hash costs
   // several tokens to generate where an index costs one.
   const indices = articles.map((_, index) => index);
-  const scoreIndices = indices.filter((index) =>
+  const scoreIndices = plan?.pendingIndices ?? indices.filter((index) =>
     forceRescoring
       || !isEvaluatedScore(articles[index]?.score_quality)
       || !isEvaluatedScore(articles[index]?.score_notif)
@@ -354,12 +385,12 @@ async function analyseArticles(articles, model, requestFunction, { forceRescorin
       marketing: {
         type: "array",
         uniqueItems: true,
-        items: { type: "integer", enum: indices }
+        items: { type: "integer", enum: plan ? scoreIndices : indices }
       },
       off_topic: {
         type: "array",
         uniqueItems: true,
-        items: { type: "integer", enum: indices }
+        items: { type: "integer", enum: plan ? scoreIndices : indices }
       },
       clusters: {
         type: "array",
@@ -385,25 +416,26 @@ async function analyseArticles(articles, model, requestFunction, { forceRescorin
   const request = {
     model,
     outputSchema: schema,
-    // Reasoning tokens count toward this limit, so leave room for them on top of
-    // the score pairs and the cluster list.
-    maxOutputTokens: 32_000,
     messages: [
       {
         role: "system",
-        content: `${INSTRUCTIONS}\n\nReturn a JSON object with a "scores" array, a "marketing" array, an "off_topic" array, and a "clusters" array.`
+        content: `${plan ? editorialInstructions(true) : INSTRUCTIONS}\n\nReturn a JSON object with a "scores" array, a "marketing" array, an "off_topic" array, and a "clusters" array.`
       },
       {
         role: "user",
-        content: analysisPrompt(articles, new Date(), scoreIndices)
+        content: analysisPrompt(articles, new Date(), scoreIndices, plan)
       }
     ]
   };
   return requestStructuredOutput(request, {
     requestFunction,
-    parse: (result) => normalizeAnalysis(result, ids, articles, scoreIndices),
-    validate: (analysis) => validateAnalysis(analysis, ids),
-    correction: `Return a scores array of exactly ${scoreIndices.length} [quality, notification] pairs for Score lines ${scoreLineList(scoreIndices)}, in that order, each value an integer from 0 to 100. Return a marketing array of the line numbers from 0 to ${articles.length - 1} whose purpose is advertising rather than reporting, empty when there are none. Return an off_topic array of line numbers whose main subject is not watches or watchmaking, empty when there are none. Return a clusters array whose entries each name a story and list two or more line numbers from 0 to ${articles.length - 1}, with the chosen main title first. Each line number may occur in at most one cluster. Give every scored line in one cluster the same notification score, but score each article's quality independently.`,
+    parse: (result) => {
+      if (plan) validateIncrementalResponse(result, plan);
+      const analysis = normalizeAnalysis(result, ids, articles, scoreIndices);
+      return plan ? expandIncrementalAnalysis(analysis, plan) : analysis;
+    },
+    validate: (analysis) => validateAnalysis(analysis, originalArticles.map(article => compactArticleID(article.url))),
+    correction: `Return a scores array of exactly ${scoreIndices.length} [quality, notification] pairs for Score lines ${scoreLineList(scoreIndices)}, in that order, each value an integer from 0 to 100. Return a marketing array of ${plan ? "pending line numbers" : `the line numbers from 0 to ${articles.length - 1}`} whose purpose is advertising rather than reporting, empty when there are none. Return an off_topic array of ${plan ? "pending " : ""}line numbers whose main subject is not watches or watchmaking, empty when there are none. Return a clusters array whose entries each name a story and list two or more line numbers from 0 to ${articles.length - 1}, with the chosen main title first. Each line number may occur in at most one cluster.${plan ? " Every group must contain a pending line and at most one existing-story representative. Omit unchanged stories. Existing story notification scores are retained." : ""} Give every scored line in one cluster the same notification score, but score each article's quality independently.`,
     log
   });
 }
@@ -411,19 +443,25 @@ async function analyseArticles(articles, model, requestFunction, { forceRescorin
 function analysisPrompt(
   articles,
   now,
-  scoreIndices = articles.map((_, index) => index)
+  scoreIndices = articles.map((_, index) => index),
+  plan = null
 ) {
   // One local Python invocation prepares the entire batch, never one per row.
   const previews = articles.length ? JSON.parse(execFileSync("python3", [
     path.join(__dirname, "news-preview.py")
   ], { input: JSON.stringify(articles.map(article => article.peek_preview)), encoding: "utf8" })) : [];
   const sources = new Map();
+  const stories = new Map((plan?.stories ?? []).map(story => [story.mainArticleID, story]));
   const rows = articles.map((article, index) => {
     const source = oneLineSource(article.source_name);
     if (!sources.has(source)) sources.set(source, sources.size);
+    const published = publicationTime(article);
+    const story = stories.get(compactArticleID(article.url));
+    const firstPublished = story?.firstPublished ? publicationStamp(new Date(story.firstPublished)) : "";
     return csvRow([
       index,
-      publicationTime(article),
+      published,
+      ...(plan ? [firstPublished === published ? "" : firstPublished, story?.notification ?? ""] : []),
       sources.get(source),
       oneLineLanguage(article.lang),
       (article.categories ?? []).map(oneLineTitle).join(", ") || "none",
@@ -432,7 +470,9 @@ function analysisPrompt(
     ]);
   });
   const sourceNames = Object.fromEntries([...sources].map(([name, id]) => [id, name]));
-  return `Now: ${publicationStamp(now)} UTC.\nScore lines: ${scoreLineList(scoreIndices)}.\nSources: ${JSON.stringify(sourceNames)}\nCluster all ${articles.length} CSV articles:\nid,published_utc,source_id,language,categories,title,preview\n${rows.join("\n")}`;
+  const storyContext = plan ? "Existing stories: all lines outside Score lines.\n" : "";
+  const storyColumns = plan ? "event_first_utc,retained_notification," : "";
+  return `Now: ${publicationStamp(now)} UTC.\nScore lines: ${scoreLineList(scoreIndices)}.\nSources: ${JSON.stringify(sourceNames)}\n${storyContext}${plan ? "Update using" : "Cluster all"} ${articles.length} CSV articles:\nid,published_utc,${storyColumns}source_id,language,categories,title,preview\n${rows.join("\n")}`;
 }
 
 function csvRow(values) {
