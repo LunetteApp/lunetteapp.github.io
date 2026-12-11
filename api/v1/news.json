@@ -1,6 +1,6 @@
 {
-  "content_hash": "046e6f4138175a4f99d20ac25f077a665f65d85b8c4c2360368654661abe40a0",
-  "last_updated": "2026-12-11T16:49:00.965Z",
+  "content_hash": "cea1c89a9b7c7db97d63bd81effe2622ae2295cc0e295d9c52957d356bf7f133",
+  "last_updated": "2026-12-11T17:48:11.714Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T13:00:06.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T17:30:49.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T16:00:00.000Z"
     },
     {
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T16:21:47.000Z"
     },
     {
@@ -134,14 +134,14 @@
     {
       "source_name": "Le Calibre",
       "lang": "fr",
-      "estimated_articles_per_day": 0,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-08T14:50:29.000Z"
+      "estimated_articles_per_day": 0.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T16:46:27.000Z"
     },
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.4,
+      "estimated_articles_per_day": 1.3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T15:42:23.000Z"
     },
@@ -175,6 +175,44 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-on – The Vacheron Constantin FiftySix Complete Calendar in Steel Goes Grey",
+      "url": "https://monochrome-watches.com/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/2026-Vacheron-Constantin-FiftySix-Complete-Calendar-Stainless-Steel-Two-Tone-Grey-Dial-4000E-review-6-600x237.jpg",
+      "peek_preview": "The FiftySix was introduced in 2018 as Vacheron Constantin’s entry-level collection (at least in its time-and-date form), and it has since lived a relatively discreet life. Blending vintage design with modern elegance,...",
+      "categories": [
+        "Vacheron Constantin",
+        "2026",
+        "Calendar Watches",
+        "Dress Watches",
+        "Luxury watch"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T17:30:49.000Z",
+      "score_quality": 84,
+      "score_notif": 64,
+      "cluster": "20261211-027985dee9e9",
+      "cluster_main": true
+    },
+    {
+      "title": "Frédérique Constant Classic Tourbillon Perpetual Calendar : Une nouvelle pièce exclusive",
+      "url": "https://www.lecalibre.com/frederique-constant-classic-tourbillon-perpetual-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=frederique-constant-classic-tourbillon-perpetual-calendar",
+      "image": "https://www.lecalibre.com/wp-content/uploads/2026/11/frederique-constant-manufacture-classic-tourbillon-perpetual-calendar-review.jpg",
+      "peek_preview": "Frédérique Constant développe encore et toujours sa collection Manufacture, avec une nouvelle pièce qui réunit deux des complications les plus prestigieuses de l’horlogerie, à savoir le tourbillon et le calendrier perpé...",
+      "categories": [
+        "Actualité des montres"
+      ],
+      "source_name": "Le Calibre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-11T16:46:27.000Z",
+      "score_quality": 77,
+      "score_notif": 67,
+      "cluster": "20261211-9dbef74f5e41",
+      "cluster_main": true
+    },
     {
       "title": "Watch Shopping: John Bull Opens Rolex Boutique at Baha Mar—Verde Alpi, Walnut, and Living Greenery in Nassau",
       "url": "https://www.watchcollectinglifestyle.com/home/watch-shopping-john-bull-rolex-boutique-baha-mar-nassau",
@@ -258,7 +296,7 @@
       "image": "https://www.youtube.com/embed/q7yaKhs-zbw",
       "peek_preview": "Silvester ist Hochsaison für die Richard Mille RM 63-01 Dizzy Hands: Auf Knopfdruck kreisen Ziffernscheibe und Stundenzeiger asynchron, während die Uhr im Hintergrund stoisch die richtige Zeit hält. Was die Neuauflage m...",
       "categories": [
-        "Neuheiten",
+        "Modelle",
         "Richard Mille",
         "Dizzy Hands",
         "Kaliber CRMA3",
@@ -271,8 +309,8 @@
       "published_at": "2026-12-11T15:42:23.000Z",
       "score_quality": 68,
       "score_notif": 31,
-      "cluster": "20261210-e734395aa8cf",
-      "cluster_main": false
+      "cluster": "20261211-8341c96743d0",
+      "cluster_main": true
     },
     {
       "title": "Introducing the Autodromo Barchetta",
@@ -653,7 +691,6 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/George-Daniels-Spacetraveller-II-Opener-Phillips.webp",
       "peek_preview": "Vom 9. bis 14. Februar 2027 zeigt Phillips in London 22 Uhren von George Daniels, darunter die beiden Space Traveller. So viele Werke des Mannes, der die unabhängige Uhrmacherei begründet hat, waren selten an einem Ort...",
       "categories": [
-        "Aktuell",
         "Historie",
         "Independent",
         "Kultur",
@@ -740,7 +777,7 @@
       "featured": false,
       "published_at": "2026-12-10T17:00:00.000Z",
       "score_quality": 84,
-      "score_notif": 50,
+      "score_notif": 34,
       "cluster": "20261210-f39f9462ab96",
       "cluster_main": true
     },
@@ -755,7 +792,7 @@
       "featured": false,
       "published_at": "2026-12-10T17:00:00.000Z",
       "score_quality": 78,
-      "score_notif": 59,
+      "score_notif": 34,
       "cluster": "20261210-c5e3d47d9a80",
       "cluster_main": true
     },
@@ -996,7 +1033,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
@@ -1194,6 +1231,41 @@
       "cluster_main": true
     },
     {
+      "title": "Mostrami il bracciale e ti dirò che orologio indossi",
+      "url": "https://italianwatchspotter.com/bracciali-orologi-iconici/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/sizing_Fratello-watches-1-1024x576.jpg",
+      "peek_preview": "Riconoscere una persona dal suo profumo è, di fatto, un istinto umano, celato nel profondo della nostra indole. Una figura che ti passa accanto e che tu, distrattamente, non riesci a riconoscere con esattezza, ma che pe...",
+      "categories": [
+        "Guide ed Approfondimenti",
+        "audemars piguet",
+        "Biver",
+        "bracciali",
+        "Breitling",
+        "bulgari",
+        "Cartier",
+        "daydate",
+        "ebel",
+        "Iwc",
+        "jubilee",
+        "nautilus",
+        "octo finissimo",
+        "Oyster",
+        "Patek Philippe",
+        "Piaget polo",
+        "rolex",
+        "santos",
+        "Vacheron Constantin"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-09T17:15:45.000Z",
+      "score_quality": 61,
+      "score_notif": 23,
+      "cluster": "20261209-789693b82b90",
+      "cluster_main": true
+    },
+    {
       "title": "First Look – The Tissot PRX Powermatic 80 Gets a Blue Gradient Dial, but Only in the US",
       "url": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/",
       "image": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-Featured-600x237.jpg",
@@ -1383,7 +1455,6 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2023/03/Tutima-Glashuette-Fliegerchronograph-Kaliber-59-C-Uhrenkosmos.jpg",
       "peek_preview": "Tutima feiert 2027 nicht den 100. Geburtstag der Marke. Eine gründliche Quellenprüfung verlegt das Tutima Jubiläum auf 2029: Den frühesten Beleg für die Marke liefert eine Anzeige vom 30. Oktober 1929. Ein zunächst unbe...",
       "categories": [
-        "Marken & Macher",
         "Tutima",
         "Dieter Delecate",
         "Dr. Ernst Kurtz",
@@ -1481,27 +1552,6 @@
       "cluster_main": true
     },
     {
-      "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
-      "url": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Presage-Japanese-Garden-HBC012-HBC013-1-600x237.jpg",
-      "peek_preview": "Seiko’s collection is vast, from the accessible Seiko 5 Sports to the tool watches of Prospex, and the Presage range sits between them as the brand’s home for mechanical dress watches. It is divided into several sub-col...",
-      "categories": [
-        "Seiko",
-        "2026",
-        "Dress Watches",
-        "Novelty",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T03:05:51.000Z",
-      "score_quality": 77,
-      "score_notif": 34,
-      "cluster": "20261209-47743ffc60d9",
-      "cluster_main": true
-    },
-    {
       "title": "ロジェ・デュブイ「エクスカリバー」にアーサー王伝説をモチーフにしたレディースウォッチが登場",
       "url": "https://www.webchronos.net/news/181711/",
       "image": "https://www.webchronos.net/wp-content/uploads/2026/12/RD_ladyofthelake_1.webp",
@@ -1570,9 +1620,7 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Carl-Suchy-Vienna-Waltz-39-Night-Aufmacher.jpg",
       "peek_preview": "Mit der Waltz 39 interpretiert Carl Suchy & Söhne die Wiener Moderne in zeitgemäß kompakten Dimensionen. Fünf Zifferblattvarianten, die charakteristische rotierende Walzerscheibe und ein individuell finissiertes Automat...",
       "categories": [
-        "Aktuelle Uhren",
-        "Marken & Macher",
-        "Neuheiten",
+        "Modelle",
         "Carl Suchy",
         "Carl Suchy & Söhne",
         "Carl Suchy Belvedere",
@@ -1852,10 +1900,8 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/CA001_L1131730_FINAL.jpg",
       "peek_preview": "Die Armbanduhr hat gegen das Smartphone funktional verloren. Bei der G-Shock setzt Casio deshalb auf Stil: DW-5600MTM-8, DW-6900MTM-8 und DWE-5600MTM-8 in mattem Grau und Schwarz bringen Lifestyle ans Handgelenk.",
       "categories": [
-        "Aktuelle Uhren",
         "Casio",
-        "Marken & Macher",
-        "Neuheiten",
+        "Modelle",
         "Casio G-Shock",
         "Casio G-Shock DW-5000C",
         "Geschichte der G-Shock Uhr"
@@ -1903,7 +1949,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
@@ -2123,7 +2169,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -2131,7 +2177,6 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Phillips-New-York-Watch-Auction-XV-Aurel-Bacs-Auktion.jpg",
       "peek_preview": "Sämtliche bisherigen Rekorde wurden nichtig gemacht, als es Phillips in Association with Bacs & Russo am 5. und 6. Dezember 2026 in New York gelang, mit 196 Uhren in einem einzigen Sale über 110 Millionen Dollar Umsatz...",
       "categories": [
-        "Aktuell",
         "F.P. Journe",
         "Handel & Auktionen",
         "Patek Philippe",
@@ -2237,10 +2282,8 @@
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/A.-Lange-Soehne-Odysseus-Platin-363.025-Aufmacher-UK.jpg",
       "peek_preview": "Sieben Jahre nach der Premiere ihrer ersten serienmäßig gefertigten Edelstahl-Armbanduhr präsentiert die A. Lange & Söhne ihre begehrte Odysseus in Platin. Zum seltenen Gehäusematerial gesellen sich ein neu gestaltetes...",
       "categories": [
-        "Aktuell",
         "A. Lange & Söhne",
-        "Aktuelle Uhren",
-        "Neuheiten",
+        "Modelle",
         "A. Lange & Söhne Kaliber L155.1",
         "A. Lange & Söhne Odysseus",
         "A. Lange & Söhne Odysseus Chronograph",
@@ -2254,7 +2297,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
@@ -2373,52 +2416,6 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261206-17111838443d",
-      "cluster_main": true
-    },
-    {
-      "title": "Tangens puts a Danish spin on the ’70s steel sports watch with its Komposition Automatic",
-      "url": "https://timeandtidewatches.com/tangens-komposition-automatic-micro-mondays/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-tangens-komposition-automatic-storm-capsule.jpg",
-      "peek_preview": "Hands-on with the Tangens Komposition Automatic, a Danish steel sports watch with an angular case and matte suede dials in blue and purple The post Tangens puts a Danish spin on the ’70s steel sports watch with its Komp...",
-      "categories": [
-        "Micro Mondays",
-        "meta:micro-mondays",
-        "micro mondays"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T14:30:37.000Z",
-      "score_quality": 79,
-      "score_notif": 34,
-      "cluster": "20261206-a98e0f7c7ba9",
-      "cluster_main": true
-    },
-    {
-      "title": "Record Watch Auctions vs the Pre-Owned Market: Commentary and Think Piece",
-      "url": "https://deployant.com/record-watch-auctions-vs-the-pre-owned-market-commentary/?utm_source=rss&utm_medium=rss&utm_campaign=record-watch-auctions-vs-the-pre-owned-market-commentary",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/Slider1-for-deployant.jpeg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors On 25 November, a unique F.P. Journe Chronographe sold for SGD17 million at a charity auction in Singapore. It came at the end of a month in which sales by Ph...",
-      "categories": [
-        "Auctions",
-        "Opinion",
-        "Akrivia",
-        "auction results",
-        "journe",
-        "kari voutilainen",
-        "patek philippe",
-        "philippe dufour",
-        "Rexhep Rexhepi",
-        "rolex",
-        "Sylvain Pinaud"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T13:30:00.000Z",
-      "score_quality": 64,
-      "score_notif": 33,
-      "cluster": "20261206-e5c35713ef79",
       "cluster_main": true
     }
   ]
