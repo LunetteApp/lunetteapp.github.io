@@ -1,6 +1,6 @@
 {
-  "content_hash": "aa7d32e56e697f3f9701ab19ad410f0e5f4c6b847950b66a627ff110236c8b50",
-  "last_updated": "2026-12-11T13:49:04.561Z",
+  "content_hash": "d39eaad0cee6620d07a8d7bcbcabb7eeb09a24429d9ecab9fc6d647b8c50d40f",
+  "last_updated": "2026-12-11T14:47:56.614Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T13:00:06.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T13:00:31.000Z"
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T13:30:00.000Z"
     },
     {
@@ -78,9 +78,9 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T08:00:28.000Z"
+      "estimated_articles_per_day": 2.5,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T14:30:30.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -100,7 +100,7 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T13:23:49.000Z"
     },
     {
@@ -175,6 +175,25 @@
     }
   ],
   "items": [
+    {
+      "title": "From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT collection",
+      "url": "https://timeandtidewatches.com/beaucroft-contour-gmt-introducing-2/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-beaucroft-redeye-arctic-ice.jpg",
+      "peek_preview": "Beaucroft expands its Contour GMT collection with the Redeye and Arctic Ice, featuring new dial colours inspired by aviation views The post From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT co...",
+      "categories": [
+        "Introducing",
+        "gmt",
+        "Time+Tide Shop"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T14:30:30.000Z",
+      "score_quality": 51,
+      "score_notif": 60,
+      "cluster": "20261211-fcb429f047f2",
+      "cluster_main": true
+    },
     {
       "title": "Arnold & Son DSTB Stop-Seconds: il design del tempo",
       "url": "https://www.watchinsanity.it/arnold-son-dstb-stop-seconds/",
@@ -584,7 +603,7 @@
       "featured": false,
       "published_at": "2026-12-10T17:00:50.000Z",
       "score_quality": 72,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261210-2ba94e81d9cd",
       "cluster_main": false
     },
@@ -677,7 +696,7 @@
       "featured": false,
       "published_at": "2026-12-10T14:00:11.000Z",
       "score_quality": 77,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261210-2ba94e81d9cd",
       "cluster_main": false
     },
@@ -701,7 +720,7 @@
       "featured": false,
       "published_at": "2026-12-10T14:00:08.000Z",
       "score_quality": 79,
-      "score_notif": 58,
+      "score_notif": 34,
       "cluster": "20261210-2883ad022409",
       "cluster_main": true
     },
@@ -722,7 +741,7 @@
       "featured": false,
       "published_at": "2026-12-10T14:00:01.000Z",
       "score_quality": 84,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261210-938663f3794d",
       "cluster_main": true
     },
@@ -742,7 +761,7 @@
       "featured": false,
       "published_at": "2026-12-10T14:00:00.000Z",
       "score_quality": 67,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261210-938663f3794d",
       "cluster_main": false
     },
@@ -757,7 +776,7 @@
       "featured": false,
       "published_at": "2026-12-10T14:00:00.000Z",
       "score_quality": 82,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261210-2ba94e81d9cd",
       "cluster_main": true
     },
@@ -859,7 +878,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
@@ -987,7 +1006,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
@@ -1627,7 +1646,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "The Arken Parabellum Is A Grade 4 Titanium Tool Watch With A Unique GMT Complication",
@@ -1781,7 +1800,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "チューダーが「チューダー ブティック 渋谷」をリニューアルオープン",
@@ -2001,7 +2020,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -2167,7 +2186,7 @@
       "score_quality": 59,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Time Machines: The Beauty Of Brute Force With The Circa 1974 Omega Seamaster 600 Ploprof Watch",
