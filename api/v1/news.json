@@ -1,6 +1,6 @@
 {
-  "content_hash": "7050522001c1e046a951b2cbe7d6c696b1b2b8801ffd2c1f72e3dcf5686987c8",
-  "last_updated": "2026-12-11T10:48:34.014Z",
+  "content_hash": "6138ea035e31325968d1ce9e6ad82dce49f42366ac94609ac6e2dc14ae3dcbbd",
+  "last_updated": "2026-12-11T11:48:02.122Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T10:00:36.000Z"
     },
     {
@@ -22,9 +22,9 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T08:00:26.000Z"
+      "estimated_articles_per_day": 3.6,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-11T11:02:50.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -93,7 +93,7 @@
       "source_name": "Perpetual Passion",
       "lang": "it",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T10:34:06.000Z"
     },
     {
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T10:36:01.000Z"
     },
     {
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing – The New Space Rock Editions of the Formex Essence 41 & Essence Leggera",
+      "url": "https://monochrome-watches.com/introducing-formex-essence-leggera-41-space-rock-muonionalusta-meteorite-sellita-sw-200-power-plus-cosc-chronometer-specs-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Formex-Essence-Leggera-41-Space-Rock-Featured-600x237.jpg",
+      "peek_preview": "Formex is widely known for its robust tool-like watches, such as the Reef and the Essence, and regularly plays around with colour and materials to keep things fresh and interesting. One of the favourite materials for th...",
+      "categories": [
+        "Formex",
+        "2026",
+        "Novelty",
+        "Sports watch"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-11T11:02:50.000Z",
+      "score_quality": 77,
+      "score_notif": 65,
+      "cluster": "20261211-e4394aa84127",
+      "cluster_main": true
+    },
     {
       "title": "F.P. Journe e Lang Lang lanciano i Young Artist Awards e un Élégante inedito",
       "url": "https://www.perpetualpassion.com/2026/12/11/fp-journe-elegante-lang-lang-young-artist-awards/",
@@ -267,9 +287,9 @@
       "featured": false,
       "published_at": "2026-12-11T08:00:28.000Z",
       "score_quality": 60,
-      "score_notif": 63,
+      "score_notif": 65,
       "cluster": "20261211-e4394aa84127",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Introducing – The Lebois & Co x The Limited Edition Heritage Script Chronograph in British Racing Green",
@@ -342,7 +362,7 @@
       "published_at": "2026-12-11T06:00:00.000Z",
       "score_quality": 78,
       "score_notif": 34,
-      "cluster": "20261211-2327fbc454f1",
+      "cluster": "20261205-5e630e0272fc",
       "cluster_main": true
     },
     {
@@ -1413,27 +1433,6 @@
       "cluster_main": false
     },
     {
-      "title": "Introducing – From Canvas to Wrist with the Ming x Jason Anderson 37.JA Series",
-      "url": "https://monochrome-watches.com/introducing-ming-watches-jason-anderson-37-ja-limited-edition-artistic-dial-painting-specs-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Ming-x-Jason-Anderson-37.JA-Series-Featured-600x237.jpg",
-      "peek_preview": "Ming, the indie brand launched by designer and photographer Ming Thein in 2017, is closing out 2026 with another dial-led creation. Known for clean, minimal designs with interesting uses of light and colour, the brand h...",
-      "categories": [
-        "Ming",
-        "2026",
-        "Dress Watches",
-        "Independent Watchmaking",
-        "Novelty"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T17:00:45.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
-    },
-    {
       "title": "Ming’s 37.JA Frames Fine Art for the Wrist",
       "url": "https://watchesbysjx.com/2026/12/ming-jason-anderson-37ja.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Ming-Jason-Anderson-37JA-1-300x225.jpg",
@@ -1450,7 +1449,7 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Chanel J12: Reviewing The Contemporary Icon",
@@ -1944,7 +1943,7 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
@@ -2075,7 +2074,7 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "A. Lange & Söhne Unveils Odysseus Limited Edition in Platinum",
@@ -2379,6 +2378,42 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261205-b9512bfceb27",
+      "cluster_main": true
+    },
+    {
+      "title": "UNIMATIC x Massena LAB ‘Ghost Collection’ 36mm Blue Cerakote Tool Watch Hands-On",
+      "url": "https://www.ablogtowatch.com/unimatic-x-massena-lab-ghost-collection-blue-cerakote-tool-watch-hands-on/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Unimatic-Massena-Lab-Ghost-UT5-G-NV-blue-watch-8-768x346.jpg",
+      "peek_preview": "Milan-based UNIMATIC watches and American limited-edition watch curator and retailer Massena LAB have launched a new collaboration in the form of two “Ghost Collection” (aka “Ghost Project”) watches. William Massena, wh...",
+      "categories": [
+        "Hands-On",
+        "Watch Reviews Over $500"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-05T08:01:19.000Z",
+      "score_quality": 71,
+      "score_notif": 34,
+      "cluster": "20261205-5e630e0272fc",
+      "cluster_main": false
+    },
+    {
+      "title": "Welcome to Worn & Wound’s Best of 2026 Readers’ Poll",
+      "url": "https://wornandwound.com/welcome-to-worn-wounds-best-of-2026-readers-poll/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/v2-Blog-feature-image-%C2%B7-1920%C3%971080@2x.jpg",
+      "peek_preview": "Welcome to the final month of 2026! It’s December, and that means it’s time for all of us to reflect and think about all the watches we saw in the last year. It was, honestly, a great year for new watches. And we’ll hav...",
+      "categories": [
+        "Featured",
+        "Best of 2026"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-04T20:00:30.000Z",
+      "score_quality": 14,
+      "score_notif": 6,
+      "cluster": "20261204-c314db5d32a3",
       "cluster_main": true
     }
   ]
