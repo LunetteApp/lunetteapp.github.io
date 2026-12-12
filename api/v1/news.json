@@ -1,6 +1,6 @@
 {
-  "content_hash": "d7320a751188ade08b1e32df1f8ccb22509ee8c434b1f6d95eaf870079fcdc54",
-  "last_updated": "2026-12-12T14:46:33.947Z",
+  "content_hash": "e1f3b20ed03f49e1b07c6edae7e60a19659fd687a4bbb31833be0252ac5dfdbb",
+  "last_updated": "2026-12-12T15:46:11.345Z",
   "premium": {
     "links": []
   },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-12T08:01:48.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-12T15:00:22.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -78,8 +78,8 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 2.4,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-12T14:30:26.000Z"
     },
     {
@@ -345,7 +345,7 @@
       "featured": false,
       "published_at": "2026-12-11T19:00:00.000Z",
       "score_quality": 81,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261211-afa90da7f296",
       "cluster_main": true
     },
@@ -512,7 +512,7 @@
       "featured": false,
       "published_at": "2026-12-11T15:00:04.000Z",
       "score_quality": 72,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261211-afa90da7f296",
       "cluster_main": false
     },
@@ -2298,7 +2298,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A look inside Armin Strom, a truly integrated watchmaker",
@@ -2396,26 +2396,6 @@
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
       "cluster_main": false
-    },
-    {
-      "title": "A. Lange & Söhne Odysseus in Platinum: Price and Details",
-      "url": "https://deployant.com/a-lange-sohne-odysseus-in-platinum-price-and-details/?utm_source=rss&utm_medium=rss&utm_campaign=a-lange-sohne-odysseus-in-platinum-price-and-details",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/odysseus-plat-wrist.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors A. Lange & Söhne introduces the Odysseus in platinum for the first time. Limited to 250 pieces, the new Ref. 363.025F pairs a 950 platinum case with a rhodium...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "lange"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T09:00:00.000Z",
-      "score_quality": 59,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
     }
   ]
 }
