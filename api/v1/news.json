@@ -1,6 +1,6 @@
 {
-  "content_hash": "9a72300e1c2ba0f455ccb67371444a28acded42fc2e3803b7388ce67cc0102fc",
-  "last_updated": "2026-12-12T06:46:20.231Z",
+  "content_hash": "d6819359a99360c47861ef9cf2fd61cd6d1958157cb9898d205a41b8c5498d93",
+  "last_updated": "2026-12-12T07:46:29.779Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-12T06:00:12.000Z"
     },
     {
@@ -78,9 +78,9 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T14:30:30.000Z"
+      "estimated_articles_per_day": 2.5,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-12T07:01:38.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
+      "url": "https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
+      "peek_preview": "The Grand Seiko SLGH031 White Birch is not all that different from the original SLGH005, yet the minor updates are really major. The post Is the Grand Seiko SLGH031 White Birch the new king of the catalogue? appeared fi...",
+      "categories": [
+        "Hands On",
+        "Video"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-12T07:01:38.000Z",
+      "score_quality": 72,
+      "score_notif": 63,
+      "cluster": "20261212-e9aa2da796b3",
+      "cluster_main": true
+    },
     {
       "title": "The Watch Industry Wants You To Be A Collector, But Who Do You Want To Be?",
       "url": "https://www.fratellowatches.com/the-watch-industry-wants-you-to-be-a-collector/",
@@ -688,7 +706,7 @@
       "featured": false,
       "published_at": "2026-12-11T07:33:00.000Z",
       "score_quality": 60,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261211-39c27b88df93",
       "cluster_main": true
     },
@@ -2224,7 +2242,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261206-17111838443d",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A. Lange & Söhne’s Platinum Odysseus is Low-Key Luxe",
@@ -2397,23 +2415,6 @@
       "score_quality": 58,
       "score_notif": 31,
       "cluster": "20261207-914e6fa59689",
-      "cluster_main": true
-    },
-    {
-      "title": "Watch Auctions: The Phillips New York Watch Auction XV—USD 110 Million with F.P. Journe Surpassing USD 51 Million, Led by Souscription No. 13 at USD 8.8 Million",
-      "url": "https://www.watchcollectinglifestyle.com/home/phillips-new-york-watch-auction-xv-fp-journe-surpasses-51-million",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796589699494-E0N4NZAK98WV33FE93DW/F.P.+Journe+Tourbillon+%E2%80%9CSouscription%2C+No.+13%E2%80%9D.webp?format=1500w",
-      "peek_preview": "Phillips billed The New York Watch Auction: XV as the highest-value watch sale ever held in the United States, and the room delivered. Across two days, December 5 and 6, 2026, collectors competed for 196 lots, and every...",
-      "categories": [
-        "Watch Auctions"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-06T20:57:59.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261206-17111838443d",
       "cluster_main": true
     }
   ]
