@@ -1,6 +1,6 @@
 {
-  "content_hash": "ac2c0989977f6f9bc7e4f8434f5761b21efa22602156dafcaacbe3b153f5f63a",
-  "last_updated": "2026-12-12T08:46:19.726Z",
+  "content_hash": "c9565501772b6613a9da6d1a68c0a982717a4dbfce6dbda5f74c7ba3b871e472",
+  "last_updated": "2026-12-12T09:46:43.989Z",
   "premium": {
     "links": []
   },
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
+      "estimated_articles_per_day": 3.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T17:30:49.000Z"
     },
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-12T08:01:48.000Z"
     },
     {
@@ -1226,7 +1226,7 @@
       "score_quality": 49,
       "score_notif": 34,
       "cluster": "20261209-876aede62a37",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "レイモンド ウェイルが創業50周年を記念した「トッカータ ヘリテージ」を8種発売",
@@ -1604,27 +1604,6 @@
       "score_quality": 77,
       "score_notif": 34,
       "cluster": "20261209-bccd243a131c",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing – The Breguet Classique 7155 Chinese New Year 2027, Celebrating The Year of the Goat",
-      "url": "https://monochrome-watches.com/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Breguet-Classique-7155-Chinese-New-Year-Year-of-the-Goat-Featured-1-600x237.jpg",
-      "peek_preview": "Chinese New Year falls on 6 February 2027, marking the first day of the first lunar month and the start of the Year of the Goat. The Chinese zodiac operates on a twelve-year cycle represented by twelve animals. The goat...",
-      "categories": [
-        "Breguet",
-        "2026",
-        "Dress Watches",
-        "Metiers d'Arts",
-        "Novelty"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T09:00:53.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261209-876aede62a37",
       "cluster_main": true
     },
     {
@@ -2415,6 +2394,23 @@
       "score_quality": 63,
       "score_notif": 31,
       "cluster": "20261207-a419e6cee493",
+      "cluster_main": true
+    },
+    {
+      "title": "Electra Miami Sunset : Test & Avis",
+      "url": "https://www.welovewatches.fr/electra-miami-sunset-test-avis.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/montre-electra-miami-sunset-test-avis-magazine-we-love-watches.jpg",
+      "peek_preview": "Après vous avoir proposé le test de l’Electra Meca Electra Blue Bird, c’est au tour d’une autre montre de la maison de passer entre les mains de notre équipe : l’Electra Miami Sunset ! Nous...",
+      "categories": [
+        "Tests de montres & Review"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-07T06:30:00.000Z",
+      "score_quality": 50,
+      "score_notif": 22,
+      "cluster": "20261207-914e6fa59689",
       "cluster_main": true
     }
   ]
