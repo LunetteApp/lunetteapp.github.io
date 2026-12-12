@@ -1,6 +1,6 @@
 {
-  "content_hash": "05cee378ca50b8602d33e14f2a0a47edabcfeb3b134e50a1f3d9718276249c00",
-  "last_updated": "2026-12-12T10:46:16.095Z",
+  "content_hash": "397d443bdf3656bc7a66984a362c48d43dde9e50bdf93f649232cb723af9908a",
+  "last_updated": "2026-12-12T13:46:34.705Z",
   "premium": {
     "links": []
   },
@@ -8,8 +8,8 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.6,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-12T10:00:48.000Z"
     },
     {
@@ -50,7 +50,7 @@
     {
       "source_name": "A Timely Perspective",
       "lang": "en",
-      "estimated_articles_per_day": 0.4,
+      "estimated_articles_per_day": 0.3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-08T10:36:43.000Z"
     },
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-12T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -175,6 +175,31 @@
     }
   ],
   "items": [
+    {
+      "title": "Dear Santa 2026: Chester makes his wishlist for the year",
+      "url": "https://deployant.com/dear-santa-2026-chester-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-2026-chester-makes-his-wishlist-for-the-year",
+      "image": "https://deployant.com/wp-content/uploads/2025/12/dearsanta-1.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors This year’s wishlist leans towards serious mechanical substance dressed in lighter, sharper, and more understated clothing. From nanomechanical tourbillons to...",
+      "categories": [
+        "Opinion",
+        "Watches",
+        "Christmas",
+        "christmas wishlist",
+        "Chronométrie Ferdinand Berthoud",
+        "Dear Santa",
+        "Ferdinand Berthoud",
+        "greubel forsey",
+        "renaud tixier"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-12T13:30:00.000Z",
+      "score_quality": 36,
+      "score_notif": 21,
+      "cluster": "20261212-09707686878e",
+      "cluster_main": true
+    },
     {
       "title": "In Conversation With Van Cleef & Arpels’ Rainer Bernard: The Art Of Hiding Complexity",
       "url": "https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
@@ -508,7 +533,7 @@
       "featured": false,
       "published_at": "2026-12-11T13:23:49.000Z",
       "score_quality": 55,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261211-12463bde703d",
       "cluster_main": true
     },
@@ -529,7 +554,7 @@
       "featured": false,
       "published_at": "2026-12-11T13:00:31.000Z",
       "score_quality": 65,
-      "score_notif": 58,
+      "score_notif": 34,
       "cluster": "20261211-9d9cbf148367",
       "cluster_main": true
     },
@@ -550,7 +575,7 @@
       "featured": false,
       "published_at": "2026-12-11T13:00:06.000Z",
       "score_quality": 76,
-      "score_notif": 68,
+      "score_notif": 34,
       "cluster": "20261211-608ae8a5c159",
       "cluster_main": true
     },
@@ -2393,23 +2418,6 @@
       "score_quality": 63,
       "score_notif": 31,
       "cluster": "20261207-a419e6cee493",
-      "cluster_main": true
-    },
-    {
-      "title": "Electra Miami Sunset : Test & Avis",
-      "url": "https://www.welovewatches.fr/electra-miami-sunset-test-avis.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/montre-electra-miami-sunset-test-avis-magazine-we-love-watches.jpg",
-      "peek_preview": "Après vous avoir proposé le test de l’Electra Meca Electra Blue Bird, c’est au tour d’une autre montre de la maison de passer entre les mains de notre équipe : l’Electra Miami Sunset ! Nous...",
-      "categories": [
-        "Tests de montres & Review"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-07T06:30:00.000Z",
-      "score_quality": 50,
-      "score_notif": 22,
-      "cluster": "20261207-914e6fa59689",
       "cluster_main": true
     }
   ]
