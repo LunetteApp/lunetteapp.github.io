@@ -1,6 +1,6 @@
 {
-  "content_hash": "d83f11f99eadeec2a250db129b01a5c4d8bc1e65bb031e0d00acc8edd7dddbfe",
-  "last_updated": "2026-12-12T18:46:01.608Z",
+  "content_hash": "a3e216f8bcd847c08b2fd75cb2e3a6f3755fec02c021bba6be515b10cd7ed839",
+  "last_updated": "2026-12-12T19:46:23.466Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T19:00:35.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-12T19:00:54.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Autodromo Celebrates Its First Swiss Made Watch with a Saturday Open House at the Windup Watch Shop Showroom",
+      "url": "https://wornandwound.com/autodromo-celebrates-its-first-swiss-made-watch-with-a-saturday-open-house-at-the-windup-watch-shop-showroom/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/Barchetta-Macro-Yellow-1-web.jpg",
+      "peek_preview": "Fifteen years in, and Autodromo, a brand known well to the Worn & Wound audience, has made its first Swiss Made watch. The Barchetta is a 39mm dress watch drawn from the open two-seater race cars of the 1950s, and it’s...",
+      "categories": [
+        "Featured"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-12T19:00:54.000Z",
+      "score_quality": 68,
+      "score_notif": 34,
+      "cluster": "20261211-afa90da7f296",
+      "cluster_main": false
+    },
     {
       "title": "Weekend Reads: Phillips' USD 110 Million Auction, Vacheron Constantin's Green Skeleton, and Greubel Forsey’s Titanium Nano Foudroyante",
       "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-12",
@@ -2296,7 +2313,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A look inside Armin Strom, a truly integrated watchmaker",
@@ -2394,26 +2411,6 @@
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
       "cluster_main": false
-    },
-    {
-      "title": "A. Lange & Söhne Odysseus in Platinum: Price and Details",
-      "url": "https://deployant.com/a-lange-sohne-odysseus-in-platinum-price-and-details/?utm_source=rss&utm_medium=rss&utm_campaign=a-lange-sohne-odysseus-in-platinum-price-and-details",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/odysseus-plat-wrist.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors A. Lange & Söhne introduces the Odysseus in platinum for the first time. Limited to 250 pieces, the new Ref. 363.025F pairs a 950 platinum case with a rhodium...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "lange"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T09:00:00.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
     }
   ]
 }
