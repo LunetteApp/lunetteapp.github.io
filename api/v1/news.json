@@ -1,6 +1,6 @@
 {
-  "content_hash": "c9565501772b6613a9da6d1a68c0a982717a4dbfce6dbda5f74c7ba3b871e472",
-  "last_updated": "2026-12-12T09:46:43.989Z",
+  "content_hash": "05cee378ca50b8602d33e14f2a0a47edabcfeb3b134e50a1f3d9718276249c00",
+  "last_updated": "2026-12-12T10:46:16.095Z",
   "premium": {
     "links": []
   },
@@ -9,13 +9,13 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-12T06:00:12.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-12T10:00:48.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.7,
+      "estimated_articles_per_day": 1.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T19:00:35.000Z"
     },
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "In Conversation With Van Cleef & Arpels’ Rainer Bernard: The Art Of Hiding Complexity",
+      "url": "https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-cover.jpg",
+      "peek_preview": "In conversation with Fratello, Rainer Bernard, director of watchmaking research and development at Van Cleef & Arpels, reveals why storytelling takes precedence over flaunting mechanics, how curiosity drives innovation,...",
+      "categories": [
+        "Interviews"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-12T10:00:48.000Z",
+      "score_quality": 84,
+      "score_notif": 47,
+      "cluster": "20261212-80b97852d357",
+      "cluster_main": true
+    },
     {
       "title": "BVLGARI Aluminium Special Edition Titanium Chronograph & GMT Watches Hands-On",
       "url": "https://www.ablogtowatch.com/bvlgari-aluminium-special-edition-titanium-chronograph-gmt-watches-hands-on/",
@@ -610,7 +627,7 @@
       "featured": false,
       "published_at": "2026-12-11T10:34:06.000Z",
       "score_quality": 66,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261211-b4673435e22f",
       "cluster_main": true
     },
@@ -1465,24 +1482,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: The Singer Reimagined Caballero “Sayyid” Titanium UAE Edition",
-      "url": "https://www.fratellowatches.com/introducing-the-singer-reimagined-caballero-sayyid-titanium-uae-edition/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/SingerUAEHeader-1.jpg",
-      "peek_preview": "To celebrate its collaboration with Ahmed Seddiqi in the UAE, Singer Reimagined introduces the Caballero “Sayyid” Titanium. Like “caballero” in Spanish, “sayyid” is the Arabic word for “gentleman,” and this special edit...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T15:00:52.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261209-6713d14bd783",
-      "cluster_main": true
-    },
-    {
       "title": "Singer’s Caballero Goes All White for Ahmed Seddiqi",
       "url": "https://watchesbysjx.com/2026/12/singer-caballero-uae-sayyid.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Singer-Caballero-UAE-header-v2-300x200.jpg",
@@ -1500,7 +1499,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261209-6713d14bd783",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Seiko’s Yukiaki Suganuma on Global Strategy and Singapore Retail",
