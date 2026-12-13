@@ -1,6 +1,6 @@
 {
-  "content_hash": "eadd8ed1cfd3bb0765812beeed1d0afe95ec7745f1fa4923698fe42094621937",
-  "last_updated": "2026-12-13T14:46:15.455Z",
+  "content_hash": "c7aa5d07222213decabefdcaefbbdf82d083d6d8bee41a8ad4cf85c7784d7c9a",
+  "last_updated": "2026-12-13T15:46:29.807Z",
   "premium": {
     "links": []
   },
@@ -64,7 +64,7 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
+      "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-11T20:00:00.000Z"
     },
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-13T14:30:33.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T15:42:23.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-13T15:12:58.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Seiko 5 Sports SNXS HDB014K1 und HDA001K1: Türkis, Ballonseide, Vokuhila",
+      "url": "https://www.uhrenkosmos.com/seiko-5-sports-snxs-hdb014k1-und-hda001k1/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/80the-Style-der-Seiko-5-Sports-SNXS-Series-HDB014K1-und-HDA001K1.jpg",
+      "peek_preview": "Seiko 5 Sports SNXS HDB014K1 und HDA001K1: Seiko holt den Stil der 80er ans Handgelenk, mit geprägtem Zifferblatt in Türkis, das an die Trainingsanzüge jener Jahre erinnert. Zwei Größen, ein Look.",
+      "categories": [
+        "Modelle",
+        "Seiko",
+        "Seiko 5 Sports",
+        "Seiko 5 Sports SNXS HDA001K1",
+        "Seiko 5 Sports SNXS HDB014K1"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-13T15:12:58.000Z",
+      "score_quality": 62,
+      "score_notif": 62,
+      "cluster": "20261213-9883b61f7424",
+      "cluster_main": false
+    },
     {
       "title": "Angelier Brings Breguet Numerals to Its Automatic BRG collection",
       "url": "https://timeandtidewatches.com/angelier-automatic-brg-collection-micro-mondays/",
@@ -2392,33 +2413,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": true
-    },
-    {
-      "title": "Phillips New York Watch Auction XV: Triumphaler White Glove Sale",
-      "url": "https://www.uhrenkosmos.com/phillips-new-york-watch-auction-xv-triumph/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Phillips-New-York-Watch-Auction-XV-Aurel-Bacs-Auktion.jpg",
-      "peek_preview": "Sämtliche bisherigen Rekorde wurden nichtig gemacht, als es Phillips in Association with Bacs & Russo am 5. und 6. Dezember 2026 in New York gelang, mit 196 Uhren in einem einzigen Sale über 110 Millionen Dollar Umsatz...",
-      "categories": [
-        "F.P. Journe",
-        "Handel & Auktionen",
-        "Patek Philippe",
-        "Rolex",
-        "F. P. Journe Auktionen",
-        "New York Watch Auction Phillips",
-        "Patek Philippe 1518",
-        "Phillips",
-        "Phillips Bacs & Russo",
-        "Phillips New York Watch Auction XV",
-        "Rolex Daytona 6239"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-07T15:36:17.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261207-9840cb66168c",
       "cluster_main": true
     }
   ]
