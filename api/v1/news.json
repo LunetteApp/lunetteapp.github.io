@@ -1,6 +1,6 @@
 {
-  "content_hash": "56552c817bd75d15eef28ef2aa94e4c45fa2ec3c36e20ee2a146609f98f516be",
-  "last_updated": "2026-12-13T10:46:52.070Z",
+  "content_hash": "679134cf8516660a78c16ee6517580b08ca832af860dfb909851aedc4218032c",
+  "last_updated": "2026-12-13T12:46:27.673Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-13T10:00:11.000Z"
     },
     {
@@ -22,8 +22,8 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-13T10:35:41.000Z"
     },
     {
@@ -78,9 +78,9 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-12T14:30:26.000Z"
+      "estimated_articles_per_day": 2.4,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-13T12:00:43.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "What does “Made in France” really mean in watchmaking?",
+      "url": "https://timeandtidewatches.com/what-does-made-in-france-really-mean-in-watchmaking-video/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/what-made-in-france-really-means-1.jpg",
+      "peek_preview": "One of three panel discussions we had during our French watchmaking event in London, talking all about Made in France. The post What does “Made in France” really mean in watchmaking? appeared first on Time+Tide Watches.",
+      "categories": [
+        "Video",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-13T12:00:43.000Z",
+      "score_quality": 48,
+      "score_notif": 24,
+      "cluster": "20261213-32db5401e315",
+      "cluster_main": true
+    },
     {
       "title": "Buying Guide – Less Is MUCH More with these Seven Skeletonised Watches",
       "url": "https://monochrome-watches.com/buying-guide-skeleton-watches-minerva-christiaan-van-der-klaauw-bell-and-ross-cartier-hermes-blancpain-frederique-constant-specs-price/",
@@ -2395,26 +2413,6 @@
       "score_notif": 24,
       "cluster": "20261207-6852d5cf689a",
       "cluster_main": true
-    },
-    {
-      "title": "A. Lange & Söhne presenta il nuovo Odysseus in platino",
-      "url": "https://www.perpetualpassion.com/2026/12/07/a-lange-sohne-odysseus-platino-2026/",
-      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/3.png",
-      "peek_preview": "A sette anni dal debutto della sua prima collezione di orologi sportivi, A. Lange & Söhne introduce una [...] L'articolo A. Lange & Söhne presenta il nuovo Odysseus in platino proviene da PERPETUAL PASSION.",
-      "categories": [
-        "A. Lange & Söhne",
-        "Just In",
-        "a. lange & shone",
-        "home"
-      ],
-      "source_name": "Perpetual Passion",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-07T11:23:06.000Z",
-      "score_quality": 61,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
     }
   ]
 }
