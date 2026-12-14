@@ -108,7 +108,7 @@ function validateNews(news, history) {
     clusterArticles.push(article);
     clusters.set(article.cluster, clusterArticles);
     const record = historyRecord(history, article.url);
-    if (!record) throw new Error(`${label} is missing from old_articles.json`);
+    if (!record) throw new Error(`${label} is missing from article_history.json`);
     if (record.marketing === true) {
       throw new Error(`${label} is flagged as marketing and must not be in the feed`);
     }

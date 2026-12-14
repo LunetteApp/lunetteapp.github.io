@@ -6,7 +6,7 @@ const {
 } = require("./news-utils");
 
 const ROOT = path.resolve(__dirname, "..");
-const HISTORY_PATH = path.join(ROOT, "data", "old_articles.json");
+const HISTORY_PATH = path.join(ROOT, "data", "article_history.json");
 const HISTORY_VERSION = 1;
 
 function emptyHistory() {
@@ -31,14 +31,14 @@ function readArticleHistory(filePath = HISTORY_PATH) {
 
 function validateArticleHistory(history) {
   if (!history || typeof history !== "object" || Array.isArray(history)) {
-    throw new Error("old_articles.json must contain an object");
+    throw new Error("article_history.json must contain an object");
   }
   if (history.version !== HISTORY_VERSION) {
-    throw new Error(`Unsupported old_articles.json version: ${history.version}`);
+    throw new Error(`Unsupported article_history.json version: ${history.version}`);
   }
   if (!history.articles || typeof history.articles !== "object"
       || Array.isArray(history.articles)) {
-    throw new Error("old_articles.json must contain an articles object");
+    throw new Error("article_history.json must contain an articles object");
   }
   for (const [canonicalURL, record] of Object.entries(history.articles)) {
     if (!canonicalURL || !record || typeof record !== "object" || !record.url) {

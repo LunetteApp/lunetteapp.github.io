@@ -266,7 +266,7 @@ function runFixture(t, { enabled = false, fail = false } = {}) {
   const news = { last_updated: now.toISOString(), sources: [], items: data.articles };
   fs.writeFileSync(path.join(root, ".news-candidates.json"), JSON.stringify(news));
   fs.writeFileSync(path.join(root, "api/v1/news.json"), JSON.stringify(publishableNews(news, data.history)));
-  fs.writeFileSync(path.join(root, "data/old_articles.json"), JSON.stringify(data.history));
+  fs.writeFileSync(path.join(root, "data/article_history.json"), JSON.stringify(data.history));
   const raw = enabled ? reply({ off_topic: [4] }) : reply({ clusters: [{ story: "Same", lines: [6, 1, 0, 2] }, { story: "Other", lines: [3, 4] }], off_topic: [7] });
   fs.writeFileSync(path.join(root, "stub.js"), `
     const fs = require('node:fs');
@@ -288,7 +288,7 @@ function runFixture(t, { enabled = false, fail = false } = {}) {
     ...data, root, env, output: result.stdout,
     request: JSON.parse(fs.readFileSync(path.join(root, "request.json"))),
     news: JSON.parse(fs.readFileSync(path.join(root, "api/v1/news.json"))),
-    savedHistory: JSON.parse(fs.readFileSync(path.join(root, "data/old_articles.json")))
+    savedHistory: JSON.parse(fs.readFileSync(path.join(root, "data/article_history.json")))
   };
 }
 
