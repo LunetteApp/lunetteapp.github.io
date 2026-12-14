@@ -1,6 +1,6 @@
 {
-  "content_hash": "8132c8bb7c98a155ac2d913eb21685a9181c12b7e33372a1fc6d72082c176c81",
-  "last_updated": "2026-12-14T11:46:27.760Z",
+  "content_hash": "7389990f2eadd08983d15ddb3061d9e9ba602e21e58b012d1fccde2e6885b24a",
+  "last_updated": "2026-12-14T12:46:32.293Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T08:00:01.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T12:00:27.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-14T11:38:41.000Z"
     },
     {
@@ -175,6 +175,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing – New and Noble, the C by Romain Gauthier Red Gold Edition",
+      "url": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11-600x237.jpg",
+      "peek_preview": "The C by Romain Gauthier started its life as a 41mm luxury sports watch, got a smaller 39.5mm titanium version, and has since popped up in materials such as platinum and Carbonium. Now, the indie watchmaker is bringing...",
+      "categories": [
+        "Romain Gauthier",
+        "2026",
+        "Independent Watchmaking",
+        "Luxury watch",
+        "Novelty"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T12:00:27.000Z",
+      "score_quality": 74,
+      "score_notif": 34,
+      "cluster": "20261210-5d77d7aaef0d",
+      "cluster_main": true
+    },
     {
       "title": "Introducing The Czapek Antarctique Mount Erebus Aurum — “I Want Me Gold!”",
       "url": "https://www.fratellowatches.com/introducing-the-czapek-antarctique-mount-erebus-aurum/",
@@ -1390,7 +1411,7 @@
       "score_quality": 60,
       "score_notif": 34,
       "cluster": "20261210-5d77d7aaef0d",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Omega: dopo 3 anni tornano gli estratti d’archivio",
@@ -1552,27 +1573,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261210-9e97d955ec11",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-on – The DUG Glashütte Purist Typ 2 California Makes A Statement Beyond Its Dial",
-      "url": "https://monochrome-watches.com/hands-on-review-dug-glashutte-purist-typ-2-california-dial-calibre-dug-400-sellita-sw400-specs-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/DUG-Glashutte-Typ-2-Purist-California-Dial-Featured-600x237.jpg",
-      "peek_preview": "There is something very wholesome when something far outshines its basic ‘on paper’ proposition, especially when the parameters are very promising to begin with. A case in point is DUG Glashütte (Deutsche Uhrenmanufaktu...",
-      "categories": [
-        "Watch Info",
-        "2026",
-        "Independent Watchmaking",
-        "Pilot Watches",
-        "Value Proposition"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T08:00:34.000Z",
-      "score_quality": 83,
-      "score_notif": 34,
-      "cluster": "20261210-422bde107965",
       "cluster_main": true
     },
     {
@@ -2391,6 +2391,25 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
+      "cluster_main": true
+    },
+    {
+      "title": "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
+      "url": "https://www.ablogtowatch.com/new-release-bulova-x-pantone-surveyor-aqua-splash-watches/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Bulova-Pantone-Surveyor-11-768x960.jpg",
+      "peek_preview": "Colorful watches are so back — and we are thrilled about it. Bulova stays on point with a fresh collaboration with Pantone, the New Jersey company best known for its Pantone Matching System — and for choosing its “Panto...",
+      "categories": [
+        "Watch Releases",
+        "Colorful Watches",
+        "Watch Releases 2026"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-07T18:00:37.000Z",
+      "score_quality": 64,
+      "score_notif": 26,
+      "cluster": "20261207-ecd2810d8143",
       "cluster_main": true
     }
   ]
