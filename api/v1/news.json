@@ -1,6 +1,6 @@
 {
-  "content_hash": "1546593dffece63facaeb43a3f8c91f8a3238f9bc29c4357983a17922097e5d0",
-  "last_updated": "2026-12-14T18:46:24.861Z",
+  "content_hash": "5b3786f6078adf22208254f5525428b3f027282f2cff84789651985c7b6b22eb",
+  "last_updated": "2026-12-14T19:46:48.690Z",
   "premium": {
     "links": []
   },
@@ -15,9 +15,9 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-12T19:00:54.000Z"
+      "estimated_articles_per_day": 1.6,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T19:00:01.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -37,14 +37,14 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-07T22:07:22.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T19:36:19.000Z"
     },
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-14T18:20:37.000Z"
     },
     {
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-12T17:14:07.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T18:55:24.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -175,6 +175,56 @@
     }
   ],
   "items": [
+    {
+      "title": "26 Watches That Defined 2026",
+      "url": "https://www.unpolishedwatches.com/p/26-watches-that-defined-2026",
+      "image": "https://substackcdn.com/image/fetch/$s_!E5L4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f6fdb7d-014d-4ff6-b254-1c702d7685b9_2200x1440.png",
+      "peek_preview": "New, vintage, and everything in between—a totally subjective and probably incomplete look at some of the best and worst watches of the year.",
+      "categories": [],
+      "source_name": "Unpolished Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T19:36:19.000Z",
+      "score_quality": 36,
+      "score_notif": 22,
+      "cluster": "20261214-1520be945768",
+      "cluster_main": true
+    },
+    {
+      "title": "Formex Introduces a New Version of the Essence Space Rock",
+      "url": "https://wornandwound.com/formex-introduces-a-new-version-of-the-essence-space-rock/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-48.jpg",
+      "peek_preview": "When the history of our current era of stone dial mania is written, I have a feeling Formex might appear in an early chapter. Their first watch with a meteorite dial, the Space Rock, launched in 2020. They beat many sma...",
+      "categories": [
+        "News & Releases",
+        "Formex"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T19:00:01.000Z",
+      "score_quality": 58,
+      "score_notif": 34,
+      "cluster": "20261211-e4394aa84127",
+      "cluster_main": false
+    },
+    {
+      "title": "Introducing: Armin Strom Tribute² Palladium—A Hand-Textured Mainplate Where No Two Impressions Match",
+      "url": "https://www.watchcollectinglifestyle.com/home/armin-strom-tribute-2-palladium-review",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797273312776-JWBM1T4Q12J4G0J084XW/Armin-Strom-Tribute2-Palladium-Edition%286%29.jpg?format=1500w",
+      "peek_preview": "Armin Strom has spent the past couple of years treating the compact Tribute line as much a canvas for decoration as for mechanics, and the new Tribute² Palladium may be the most tactile example yet. Following the Copper...",
+      "categories": [
+        "Armin Strom"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T18:55:24.000Z",
+      "score_quality": 72,
+      "score_notif": 34,
+      "cluster": "20261208-13ba22ca2722",
+      "cluster_main": true
+    },
     {
       "title": "Our Favorite Analog-Digital Watches",
       "url": "https://teddybaldassarre.com/blogs/watches/analog-digital-watches",
@@ -2266,7 +2316,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261208-13ba22ca2722",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Casio G-Shock MTM-Serie: Stil schlägt Smartphone",
@@ -2345,7 +2395,9 @@
       "url": "https://www.watchcollectinglifestyle.com/home/sothebys-important-watches-new-york-results-december-2026",
       "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796680488375-UQ3BI4MBV77MCQ2SRHTU/Patek+Philippe+Reference+5374%3A300P-001+Box.jpg?format=1500w",
       "peek_preview": "Sotheby's opened its Important Watches sale at 945 Madison Avenue with one question hanging over the room: would the Original Owner Collection meet its estimates? The lead lot answered it. Across the day, though, the mo...",
-      "categories": [],
+      "categories": [
+        "Watch Auctions"
+      ],
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "featured": false,
@@ -2354,68 +2406,6 @@
       "score_notif": 34,
       "cluster": "20261207-bf2035dd3b07",
       "cluster_main": true
-    },
-    {
-      "title": "Chopard ha nascosto un orologio dove nessuno penserebbe mai di cercarlo!",
-      "url": "https://italianwatchspotter.com/chopard-mystery-nut-gphg-2026/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/11/image-126-1024x1024-1.png",
-      "peek_preview": "«I really wanted to make them like sculptures», racconta Caroline Scheufele nel 2010, quando Chopard presenta i centocinquanta pezzi unici di Animal World per i centocinquant’anni della Maison. Tra le creature del suo b...",
-      "categories": [
-        "Nuovi Orologi 2026",
-        "Alta Orologeria",
-        "chopard",
-        "Gphg",
-        "gphg 2026",
-        "Haute Horlogerie",
-        "Mystery Nut",
-        "Orologi gioiello"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-07T20:10:49.000Z",
-      "score_quality": 45,
-      "score_notif": 34,
-      "cluster": "20261207-23698fc6d59b",
-      "cluster_main": true
-    },
-    {
-      "title": "Highlights from a Weekend of Auctions in New York: Christie’s and Phillips",
-      "url": "https://wornandwound.com/highlights-from-a-weekend-of-auctions-in-new-york-christies-and-phillips/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/NYC-Auction-weekend-22.jpg",
-      "peek_preview": "This was a busy auction weekend in New York, with sales at Christie’s on Friday, December 4, and two days of sales at Phillips on Saturday and Sunday. Both the Christie’s and Phillips results underscore trends that we’v...",
-      "categories": [
-        "Featured",
-        "auctions"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T20:00:19.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261207-34cb86be7ed5",
-      "cluster_main": true
-    },
-    {
-      "title": "A. Lange & Sohne Brings Platinum To Odysseus",
-      "url": "https://www.atimelyperspective.com/a-lange-sohne-brings-platinum-to-odysseus/",
-      "image": "https://www.atimelyperspective.com/wp-content/uploads/ALS_363_025_B01_ODYSSEUS_2026.jpg-1024x683.jpeg",
-      "peek_preview": "There is something wonderfully indulgent about crafting a sports watch in platinum and pairing it with a black rubber strap. It is an exercise in contrasts that German watchmaker A. Lange & Söhne pulls off particularly...",
-      "categories": [
-        "A. Lange & Sohne",
-        "Timepieces News, Reviews and Articles",
-        "A. Lange & Sohne Odysseus Platinum",
-        "platinum watches"
-      ],
-      "source_name": "A Timely Perspective",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T18:52:53.000Z",
-      "score_quality": 68,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
     }
   ]
 }
