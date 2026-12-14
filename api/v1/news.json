@@ -1,6 +1,6 @@
 {
-  "content_hash": "367706fc1f2fd5a213f42d0fb2b584bf01a512f710d14017f319a59aa01b9334",
-  "last_updated": "2026-12-14T17:46:34.357Z",
+  "content_hash": "1546593dffece63facaeb43a3f8c91f8a3238f9bc29c4357983a17922097e5d0",
+  "last_updated": "2026-12-14T18:46:24.861Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-14T17:00:46.000Z"
     },
     {
@@ -44,8 +44,8 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T18:22:55.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T18:20:37.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Our Favorite Analog-Digital Watches",
+      "url": "https://teddybaldassarre.com/blogs/watches/analog-digital-watches",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Casio-AQ-230-5.jpg?v=1758128207",
+      "peek_preview": "Analog-digital watches, or \"ana-digi\" watches as they're commonly known among enthusiasts, have been around for much of the history of quartz watchmaking. The appeal of this style is easy to understand, with a pair of a...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T18:20:37.000Z",
+      "score_quality": 34,
+      "score_notif": 24,
+      "cluster": "20261214-237d4f4b9245",
+      "cluster_main": true
+    },
     {
       "title": "First Look – The Tissot PRX Automatic Chronograph Gets a Gradient Blue Waffle Dial",
       "url": "https://monochrome-watches.com/tissot-prx-automatic-chronograph-gradient-blue-waffle-dial-t1374271104101-integrated-bracelet-accessible-review-price/",
@@ -2401,25 +2416,6 @@
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
       "cluster_main": false
-    },
-    {
-      "title": "Squale Corallo Ultra-Fin x seconde/seconde/: novità 2026",
-      "url": "https://www.orologidiclasse.com/squale-corallo-ultra-fin-seconde-seconde/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/squale-corallo-ultra-fin-seconde-seconde.jpg",
-      "peek_preview": "Nel 2023, sul 1521 Militaire “Watch Your Hand”, a farne le spese era stata la lancetta delle ore: Romaric André l’aveva lasciata con il segno di un morso. Per il secondo capitolo della collaborazione, lo Squale x second...",
-      "categories": [
-        "Novità Orologi",
-        "Edizione Limitata",
-        "Orologi Subacquei"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-07T18:09:13.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261207-d0482d5df7cf",
-      "cluster_main": true
     }
   ]
 }
