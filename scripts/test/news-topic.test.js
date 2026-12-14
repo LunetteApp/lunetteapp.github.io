@@ -136,7 +136,7 @@ function analysisFixture(t, fail) {
   const news = { last_updated: now, sources: [], items: articles };
   fs.writeFileSync(path.join(root, ".news-candidates.json"), serializedNews(news));
   fs.writeFileSync(path.join(root, "api/v1/news.json"), serializedNews(publishableNews(news, history)));
-  fs.writeFileSync(path.join(root, "data/old_articles.json"), JSON.stringify(history));
+  fs.writeFileSync(path.join(root, "data/article_history.json"), JSON.stringify(history));
   const response = { scores: [[75, 65]], marketing: [], off_topic: [1], clusters: [] };
   fs.writeFileSync(path.join(root, "provider-stub.js"), `
     require('./scripts/llm-provider').createLLMProvider = () => ({
@@ -154,7 +154,7 @@ function analysisFixture(t, fail) {
     root, articles, env: fixtureEnv, output: result.stdout,
     usage: JSON.parse(fs.readFileSync(fixtureEnv.NEWS_USAGE_PATH, "utf8")),
     news: JSON.parse(fs.readFileSync(path.join(root, "api/v1/news.json"), "utf8")),
-    history: JSON.parse(fs.readFileSync(path.join(root, "data/old_articles.json"), "utf8"))
+    history: JSON.parse(fs.readFileSync(path.join(root, "data/article_history.json"), "utf8"))
   };
 }
 
