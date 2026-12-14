@@ -1,6 +1,6 @@
 {
-  "content_hash": "829c366e9275114dbab94b17f11d5a524e82865ba48bf12a5e5ad59af12305be",
-  "last_updated": "2026-12-14T03:46:39.876Z",
+  "content_hash": "3a10e9a5aa2408d87075505c59b1e849adafbbf1de39b5d10a3d16d54e34fd75",
+  "last_updated": "2026-12-14T06:46:24.796Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-13T10:00:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T06:00:48.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-14T03:00:14.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "The Escapement: A Weekend In Las Vegas For Watch Lovers",
+      "url": "https://www.fratellowatches.com/the-escapement-a-weekend-in-las-vegas-for-watch-lovers/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/T-MobileArenaMainStageTheEscapement.jpg",
+      "peek_preview": "Over the years, I have attended many watch events, and the best moments often happen at the bar afterward, when friends argue about the new releases and show each other what is on their wrists. The Escapement builds a w...",
+      "categories": [
+        "Events & Auctions"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T06:00:48.000Z",
+      "score_quality": 35,
+      "score_notif": 34,
+      "cluster": "20261210-48e32da454fc",
+      "cluster_main": false
+    },
     {
       "title": "コーニッシュがグリーンのセラミック文字盤を備えた「ヘリテージ クロノグラフ ヴィサージュ II リミテッド エディション」を発売",
       "url": "https://www.webchronos.net/news/182446/",
@@ -243,7 +260,7 @@
       "featured": false,
       "published_at": "2026-12-13T15:12:58.000Z",
       "score_quality": 62,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261213-9883b61f7424",
       "cluster_main": false
     },
@@ -405,7 +422,7 @@
       "featured": false,
       "published_at": "2026-12-13T06:30:00.000Z",
       "score_quality": 56,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261213-9883b61f7424",
       "cluster_main": true
     },
@@ -1501,24 +1518,6 @@
       "cluster_main": true
     },
     {
-      "title": "The Vacheron Constantin Overseas Perpetual Calendar Ultra-Thin Skeleton Goes Pink Gold And Green",
-      "url": "https://www.fratellowatches.com/pink-gold-and-green-vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Cover.jpg",
-      "peek_preview": "I have no idea who’s counting, but the Overseas collection now has five skeletonized perpetual calendars. That sounds like a bit much, but upon seeing the latest version, you might, just like me, embrace the motto “the...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T08:00:13.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
-    },
-    {
       "title": "취향의 시대, 피아제가 2027년을 맞이하는 방식",
       "url": "https://www.gmtkoreaseoul.com/post/%EC%B7%A8%ED%96%A5%EC%9D%98-%EC%8B%9C%EB%8C%80-%ED%94%BC%EC%95%84%EC%A0%9C%EA%B0%80-2027%EB%85%84%EC%9D%84-%EB%A7%9E%EC%9D%B4%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D",
       "image": "https://static.wixstatic.com/media/bd93d4_ef3ed7b37e164cc8b55c412ef096cff3~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
@@ -2244,7 +2243,7 @@
       "score_quality": 86,
       "score_notif": 34,
       "cluster": "20261208-929a813ac6d2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Neo-vintage doesn’t mean rare",
