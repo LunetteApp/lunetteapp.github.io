@@ -65,6 +65,14 @@ async function main() {
   const { history, existed: historyExisted } = readArticleHistory();
   const historyBefore = JSON.stringify(history);
   const knownBefore = new Set(Object.keys(history.articles));
+  const existingItemsByURL = new Map(
+    (Array.isArray(existingNews?.items) ? existingNews.items : [])
+      .map((item) => [canonicalNewsURL(item.url), item])
+  );
+  // Only previously published stories can exceed the normal feed limits.
+  const withinLimit = (limit) => (item, index) =>
+    index < limit || (existingItemsByURL.has(canonicalNewsURL(item.url))
+      && hasWeekendGrace(item.published_at, checkedAt));
 
   const settled = await mapWithConcurrency(
     sources,
@@ -73,7 +81,7 @@ async function main() {
       const feedText = await fetchText(source.feed_url, timeoutMs);
       const parsedItems = await parseFeed(feedText, source);
       const acceptedItems = parsedItems.filter((item) => matchesSourceFilters(item, source, globalExcludeKeywords));
-      const keptItems = acceptedItems.slice(0, maxItemsPerSource);
+      const keptItems = acceptedItems.filter(withinLimit(maxItemsPerSource));
 
       logSourceResult(source, {
         parsedCount: parsedItems.length,
@@ -81,17 +89,21 @@ async function main() {
         keptCount: keptItems.length
       });
 
-      return { acceptedItems, keptItems };
+      return { parsedItems, acceptedItems, keptItems };
     }
   );
 
   const items = [];
+  const fetchedURLs = new Set();
   const sourceFetches = [];
 
   for (let index = 0; index < settled.length; index += 1) {
     const result = settled[index];
 
     if (result.status === "fulfilled") {
+      for (const item of result.value.parsedItems) {
+        fetchedURLs.add(canonicalNewsURL(item.url));
+      }
       items.push(...result.value.keptItems);
       sourceFetches[index] = {
         succeeded: true,
@@ -100,7 +112,7 @@ async function main() {
     } else {
       const fallbackItems = existingItemsForSource(existingNews, sources[index])
         .filter((item) => matchesSourceFilters(item, sources[index], globalExcludeKeywords))
-        .slice(0, maxItemsPerSource);
+        .filter(withinLimit(maxItemsPerSource));
       sourceFetches[index] = {
         succeeded: false,
         acceptedItems: fallbackItems
@@ -115,29 +127,63 @@ async function main() {
     }
   }
 
-  for (const fetchResult of sourceFetches) {
+  const missingItems = [];
+  for (const [index, fetchResult] of sourceFetches.entries()) {
     if (!fetchResult?.succeeded) continue;
     for (const article of fetchResult.acceptedItems) {
       upsertHistoryRecord(history, article, checkedAt, {
         bootstrap: !historyExisted
       });
     }
+
+    // A fetched article may have been newly excluded. Only reuse missing URLs.
+    const source = sources[index];
+    for (const item of existingItemsForSource(existingNews, source)) {
+      if (!hasWeekendGrace(item.published_at, checkedAt)
+          || !/^https?:\/\//i.test(item.url)
+          || fetchedURLs.has(canonicalNewsURL(item.url))
+          || !matchesSourceFilters(item, source, globalExcludeKeywords)) continue;
+      const record = historyRecord(history, item.url);
+      if (record?.topic_reviewed === true && !record.marketing && !record.off_topic) {
+        missingItems.push(item);
+      }
+    }
   }
 
-  const rankedItems = dedupeByUrl(items)
+  const checks = await mapWithConcurrency(missingItems, ARTICLE_METADATA_FETCH_CONCURRENCY, async (item) => {
+    const page = await fetchText(item.url, timeoutMs, {
+      label: "article",
+      validate: looksLikeArticleHtml,
+      checkAvailability: true
+    });
+    if (page === null) return null;
+    return { ...item, image: item.image || absolutize(extractPageImage(page), item.url) };
+  });
+  const retainedItems = new Set();
+  for (const [index, check] of checks.entries()) {
+    const item = missingItems[index];
+    if (check.status === "rejected") {
+      // A temporary failure must not permanently evict the only cached copy.
+      console.warn(`Keeping article until the next availability check: ${item.url}`);
+      retainedItems.add(item);
+    } else if (check.value === null) {
+      console.log(`Dropping removed article: ${item.url}`);
+    } else {
+      retainedItems.add(check.value);
+    }
+  }
+
+  const rankedItems = dedupeByUrl([...items, ...retainedItems])
     .filter((item) => {
       const record = historyRecord(history, item.url);
       return record?.marketing !== true && record?.off_topic !== true;
     })
     .sort(compareNewsPriority)
-    .slice(0, maxItems);
+    .filter(withinLimit(maxItems));
 
-  await attachArticleMetadata(rankedItems, existingNews, history, checkedAt, timeoutMs);
+  const uncheckedItems = rankedItems.filter((item) => !retainedItems.has(item));
+  await attachArticleMetadata(uncheckedItems, existingNews, history, checkedAt, timeoutMs);
 
-  const existingItemsByURL = new Map(
-    (Array.isArray(existingNews?.items) ? existingNews.items : [])
-      .map((item) => [canonicalNewsURL(item.url), item])
-  );
   const newsItems = rankedItems.map((item) => {
     const output = {
       title: item.title,
@@ -260,6 +306,7 @@ async function fetchText(url, timeoutMs, options = {}) {
         failures.push(`${engine} unavailable`);
         continue;
       }
+      if (options.checkAvailability && isRemovedArticle(result)) return null;
       if (validate(result.text)) return done(engine, result.text);
 
       const preview = result.text.trim().slice(0, 120).replace(/\s+/g, " ");
@@ -268,6 +315,7 @@ async function fetchText(url, timeoutMs, options = {}) {
         `  [browser] ${engine} response did not look like ${label} for ${url} (${result.text.length} bytes): ${preview}`
       );
     } catch (error) {
+      if (options.checkAvailability && (error?.status === 404 || error?.status === 410)) return null;
       failures.push(`${engine}: ${error?.message ?? error}`);
       console.warn(`  [browser] ${engine} failed for ${url}: ${error?.message ?? error}`);
     }
@@ -280,6 +328,12 @@ async function fetchText(url, timeoutMs, options = {}) {
 function looksLikeFeed(text) {
   const trimmed = (text || "").trim();
   return /<(rss|feed|channel|item|entry)\b/i.test(trimmed) || trimmed.startsWith("{");
+}
+
+function isRemovedArticle({ finalURL, text }) {
+  const destination = new URL(canonicalNewsURL(finalURL));
+  if (destination.pathname === "/" && !destination.search) return true;
+  return /<(?:title|h1)\b[^>]*>\s*(?:404\b|(?:page|article) not found\b)/i.test(text);
 }
 
 // A usable HTML article page: substantial body with at least one paragraph.
@@ -441,6 +495,16 @@ async function readExistingNews() {
     if (error?.code === "ENOENT") return null;
     throw error;
   }
+}
+
+function hasWeekendGrace(publishedAt, checkedAt) {
+  const published = new Date(publishedAt || "");
+  // Friday, Saturday and Sunday share the same Tuesday 00:00 UTC deadline.
+  const daysUntilTuesday = { 5: 4, 6: 3, 0: 2 }[published.getUTCDay()];
+  if (!daysUntilTuesday || published > checkedAt) return false;
+  const expires = new Date(published);
+  expires.setUTCHours(daysUntilTuesday * 24, 0, 0, 0);
+  return checkedAt < expires;
 }
 
 function existingItemsForSource(existingNews, source) {

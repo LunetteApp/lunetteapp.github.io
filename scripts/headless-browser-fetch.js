@@ -163,7 +163,9 @@ function createBrowserFetchManager(options = {}) {
         const text = await response.text();
         if (!response.ok()) {
           const preview = text.trim().slice(0, 120).replace(/\s+/g, " ");
-          throw new Error(`HTTP ${response.status()} for ${url} — ${preview}`);
+          const error = new Error(`HTTP ${response.status()} for ${url} — ${preview}`);
+          error.status = response.status();
+          throw error;
         }
 
         return {
