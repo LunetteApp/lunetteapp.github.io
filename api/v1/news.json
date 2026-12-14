@@ -1,6 +1,6 @@
 {
-  "content_hash": "310ca14a8807bf8d8cf621d6eefec07ce3394d27be3b972cb9200b036a631a3c",
-  "last_updated": "2026-12-14T00:46:15.144Z",
+  "content_hash": "b32904d3ac4d7bc7908388634f447a58d0edefdbbda2edebf1a6f81796a8849f",
+  "last_updated": "2026-12-14T01:46:32.805Z",
   "premium": {
     "links": []
   },
@@ -72,8 +72,8 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T01:00:31.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-14T01:00:43.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-14T00:00:30.000Z"
     },
     {
@@ -175,6 +175,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Better Together: Best Collaborations of 2026",
+      "url": "https://watchesbysjx.com/2026/12/best-of-2026-collaborations.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/09/Bulgari-Octo-Finissimo-Dual-Time-Vianney-Halter-3x2-header-300x200.jpg",
+      "peek_preview": "Twenty twenty-six has been a particularly fruitful year for collaborations between established brands and independent watchmakers. Some partnerships make more sense than others, but the best go beyond combining recognis...",
+      "categories": [
+        "Opinions",
+        "Editorials",
+        "Independent watchmaking",
+        "Opinion",
+        "Year in review"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-14T01:00:43.000Z",
+      "score_quality": 55,
+      "score_notif": 24,
+      "cluster": "20261214-96799c2bb0fb",
+      "cluster_main": true
+    },
     {
       "title": "シチズンが「ウィッカ」からホリデーパーティーをテーマにした限定モデルを発売",
       "url": "https://www.webchronos.net/news/182162/",
@@ -1626,7 +1647,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261207-754c403e69e7",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: Rémy Cools' Chronomètre d'Atelier",
@@ -2396,23 +2417,6 @@
       "score_quality": 60,
       "score_notif": 34,
       "cluster": "20261207-6ad4640ae661",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: A. Lange & Söhne Odysseus in Platinum—The Sports Watch Goes Full Precious Metal",
-      "url": "https://www.watchcollectinglifestyle.com/home/a-lange-sohne-odysseus-in-platinum",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796661193465-NIHCBEAD4Q6O15MMOVS0/A.+Lange+%26+So%CC%88hne+Odysseus+Platinum-6.jpg?format=1500w",
-      "peek_preview": "A. Lange & Söhne has spent seven years turning the Odysseus into the most convincing argument that a sports watch from the brand can exist without apology, and its newest chapter makes the case by reaching for a metal t...",
-      "categories": [
-        "A Lange Sohne"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-07T17:20:15.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261207-754c403e69e7",
       "cluster_main": true
     }
   ]
