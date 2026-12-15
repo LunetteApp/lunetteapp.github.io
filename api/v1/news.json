@@ -1,6 +1,6 @@
 {
-  "content_hash": "3f4ad9d95aa9ce9518d3d3d6d97da35efdcd504809c22ffd18723baf45618ef8",
-  "last_updated": "2026-12-15T17:47:11.734Z",
+  "content_hash": "ed027f513a54ce8361680f63018d91db68c8f2ed8e1f7058f04b4b6bbadc5405",
+  "last_updated": "2026-12-15T18:46:27.309Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T17:05:58.000Z"
     },
     {
@@ -43,9 +43,9 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T18:20:37.000Z"
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T17:56:45.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Our Favorite Green-Dial Watches, From Entry-Level to Luxury",
+      "url": "https://teddybaldassarre.com/blogs/watches/green-dial-watches",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Tissot-PRX-Quartz-Mint-2.jpg?v=1669995361",
+      "peek_preview": "For many watch brands, green dials have become less of a niche novelty and more of an essential option, often even a go-to variation for their most popular models. After several years of steadily trending in the enthusi...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T17:56:45.000Z",
+      "score_quality": 34,
+      "score_notif": 22,
+      "cluster": "20261215-466d9d6a03ff",
+      "cluster_main": true
+    },
     {
       "title": "Hands-on – The A. Lange & Söhne Datograph Perpetual with Black Diamond Dial, and the Return of the Platinum Bracelet",
       "url": "https://monochrome-watches.com/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review/",
@@ -2381,7 +2396,7 @@
       "score_quality": 84,
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
@@ -2402,23 +2417,6 @@
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": false
-    },
-    {
-      "title": "Introducing: Greubel Forsey Nano Foudroyante in Titanium—The Third Edition, Limited Only by Time",
-      "url": "https://www.watchcollectinglifestyle.com/home/greubel-forsey-nano-foudroyante-in-titanium",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796700018217-5CYQP994L2JNVMJJQHQR/Greubel+Forsey+Nano+Foudroyante+Titanium.jpg?format=1500w",
-      "peek_preview": "Greubel Forsey has added a third chapter to its 10th Fundamental Invention, and this one changes the material rather than the mechanism. The titanium edition follows the 2024 Experimental Watch Technology edition and th...",
-      "categories": [
-        "Greubel Forsey"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T13:00:00.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261208-bb25a11da8da",
-      "cluster_main": true
     }
   ]
 }
