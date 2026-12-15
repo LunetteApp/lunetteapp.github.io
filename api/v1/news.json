@@ -1,6 +1,6 @@
 {
-  "content_hash": "3df639416b299d36bf80ff039fc0e504fb77fde27c942753107c5b716f9585df",
-  "last_updated": "2026-12-15T15:47:02.895Z",
+  "content_hash": "a9d22a7b83382e21396ef7a41a5df3989284b228e4c786b3fa92b33fa4c83c88",
+  "last_updated": "2026-12-15T16:46:36.312Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T15:00:59.000Z"
     },
     {
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T14:00:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T16:00:09.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T15:30:00.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On: The Christopher Ward C1 Loco Classic",
+      "url": "https://www.hodinkee.com/articles/the-christopher-ward-c1-loco-classic",
+      "image": "https://hodinkee.imgix.net/uploads/articles/041c7d87-8d43-4eda-a770-4a2a20d7554c/P1022905.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "It’s GPHG-nominated and potentially Christopher Ward’s best watch yet — is that enough?",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T16:00:00.000Z",
+      "score_quality": 82,
+      "score_notif": 44,
+      "cluster": "20261215-dfb534834bd4",
+      "cluster_main": true
+    },
     {
       "title": "We Love Indies Collection #2 : Ho! WoW! Ho! – The Festive Season Collection débarque chez Ocarat",
       "url": "https://www.welovewatches.fr/we-love-indies-collection-2-ho-wow-ho-the-festive-season-collection-debarque-chez-ocarat.html",
@@ -1795,7 +1810,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: Chopard's Worldwide Look At Racing, With The Mille Miglia Chronograph LE Series",
@@ -1896,21 +1911,6 @@
       "score_notif": 34,
       "cluster": "20261210-938663f3794d",
       "cluster_main": false
-    },
-    {
-      "title": "Introducing: Brew Metric 10th Anniversary (Live Pics)",
-      "url": "https://www.hodinkee.com/articles/brew-metric-10th-anniversary",
-      "image": "https://hodinkee.imgix.net/uploads/articles/98881b53-c9f2-4379-80d2-9ebe9253a705/Header-Image.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Ringing in a decade of espresso-themed timekeeping with a bold Miami color palette.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T14:00:00.000Z",
-      "score_quality": 82,
-      "score_notif": 34,
-      "cluster": "20261210-2ba94e81d9cd",
-      "cluster_main": true
     },
     {
       "title": "New Release: Carl Suchy & Söhne Waltz 39 Watches",
@@ -2401,23 +2401,6 @@
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": true
-    },
-    {
-      "title": "Introducing: Greubel Forsey Nano Foudroyante in Titanium—The Third Edition, Limited Only by Time",
-      "url": "https://www.watchcollectinglifestyle.com/home/greubel-forsey-nano-foudroyante-in-titanium",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1796700018217-5CYQP994L2JNVMJJQHQR/Greubel+Forsey+Nano+Foudroyante+Titanium.jpg?format=1500w",
-      "peek_preview": "Greubel Forsey has added a third chapter to its 10th Fundamental Invention, and this one changes the material rather than the mechanism. The titanium edition follows the 2024 Experimental Watch Technology edition and th...",
-      "categories": [
-        "Greubel Forsey"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T13:00:00.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
     }
   ]
 }
