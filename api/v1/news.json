@@ -1,6 +1,6 @@
 {
-  "content_hash": "797023d687c1fb4cb8e768c52d2ad27fe25155256535c72546b029294191ae68",
-  "last_updated": "2026-12-15T19:46:52.896Z",
+  "content_hash": "82af4873caf0e914cf96e482894c0756b22aaaab59acd09602e02c4ff3bb88ff",
+  "last_updated": "2026-12-15T21:46:22.231Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T19:00:34.000Z"
     },
     {
@@ -85,9 +85,9 @@
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
-      "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T18:55:24.000Z"
+      "estimated_articles_per_day": 1.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T20:57:41.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Insider: Daniel Roth Tourbillon Platinum—The Revival in the Metal It Was Always Meant to Wear",
+      "url": "https://www.watchcollectinglifestyle.com/home/daniel-roth-tourbillon-platinum-review",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797364836006-HA43ZCX7JIZHI8LX4JYU/Daniel+Roth+Tourbillon-10.jpg?format=1500w",
+      "peek_preview": "The double-ellipse case exists for one reason: to give a tourbillon the stage it deserves. After his years at Breguet, Daniel Roth built his own brand around that idea in the late 1980s, and his first watch was a tourbi...",
+      "categories": [
+        "Daniel Roth",
+        "Other Brands"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T20:57:41.000Z",
+      "score_quality": 77,
+      "score_notif": 66,
+      "cluster": "20261215-ee9d9f67e4c3",
+      "cluster_main": true
+    },
     {
       "title": "Hands On: the New Manually Wound Breitling Navitimer B09 Chronograph",
       "url": "https://wornandwound.com/review/hands-on-the-new-manually-wound-breitling-navitimer-b09-chronograph/",
@@ -2397,26 +2415,6 @@
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": true
-    },
-    {
-      "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
-      "url": "https://deployant.com/greubel-forsey-nano-foudroyante-titanium-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=greubel-forsey-nano-foudroyante-titanium-hands-on-review",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/greubelforsey-nanofoudroyante-wrist.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors The Greubel Forsey Nano Foudroyante returns in a titanium case, accompanied by a new gold dial treatment. This is the third expression of the watch, following...",
-      "categories": [
-        "Reviews",
-        "Watches",
-        "greubel forsey",
-        "nano foudroyante"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T13:00:00.000Z",
-      "score_quality": 68,
-      "score_notif": 34,
-      "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
     }
   ]
 }
