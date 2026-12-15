@@ -1,6 +1,6 @@
 {
-  "content_hash": "888f230db5a9f1ed03826d4d5b4aab9b55bbf39e925d321fa5804594b5b74713",
-  "last_updated": "2026-12-15T13:46:39.056Z",
+  "content_hash": "b93cdd6fb0590279ea12c058f7ab1766319f0fd5376555b4e8fc556dd19fce63",
+  "last_updated": "2026-12-15T14:47:00.246Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T13:00:36.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "estimated_articles_per_day": 2.3,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-15T13:00:59.000Z"
+      "latest_article_at": "2026-12-15T14:00:11.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-15T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T20:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T07:00:55.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-15T14:30:09.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,56 @@
     }
   ],
   "items": [
+    {
+      "title": "Seiko prepares for winter with two new Presage models",
+      "url": "https://timeandtidewatches.com/seiko-presage-hcb012j-hcb013j-introducing/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Seiko-Presage-HCB012J-HCB013J-feature1.jpg",
+      "peek_preview": "Seiko adds new dial textures to its Presage line inspired by a view out on to a Japanese garden in the snow and at night. The post Seiko prepares for winter with two new Presage models appeared first on Time+Tide Watche...",
+      "categories": [
+        "Introducing",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T14:30:09.000Z",
+      "score_quality": 45,
+      "score_notif": 62,
+      "cluster": "20261215-1109ab70bdd0",
+      "cluster_main": true
+    },
+    {
+      "title": "New Release: Formex Essence 41 And Essence Leggera 41 Space Rock Watches",
+      "url": "https://www.ablogtowatch.com/new-release-formex-essence-41-and-essence-leggera-41-space-rock-watches/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Formex-Essence-41-And-Essence-Leggera-41-Space-Rock-Watches-21-768x346.jpg",
+      "peek_preview": "Six years after creating its first meteorite dial, Formex is returning to its extraterrestrial roots with a duo of Essence Space Rock watches. Unlike previous releases that coated their meteorite dials with finishes ran...",
+      "categories": [
+        "Watch Releases"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T14:00:11.000Z",
+      "score_quality": 68,
+      "score_notif": 34,
+      "cluster": "20261211-e4394aa84127",
+      "cluster_main": true
+    },
+    {
+      "title": "Hands-On: The Berneron Mirage Miroir",
+      "url": "https://www.hodinkee.com/articles/berneron-mirage-miroir",
+      "image": "https://hodinkee.imgix.net/uploads/articles/5fd68756-9253-43db-b772-524ada5de3e1/tan2h-berneron-mirage-miroir-09616-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "A darling of the independent watchmaking space turns its original design up to 11 with a big visual twist and a heavy bracelet.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-15T14:00:00.000Z",
+      "score_quality": 81,
+      "score_notif": 60,
+      "cluster": "20261215-9bd7e5568146",
+      "cluster_main": true
+    },
     {
       "title": "Dear Santa: Daryll makes his wishlist for the year",
       "url": "https://deployant.com/dear-santa-daryll-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-daryll-makes-his-wishlist-for-the-year",
@@ -615,7 +665,7 @@
       "featured": false,
       "published_at": "2026-12-14T14:00:05.000Z",
       "score_quality": 78,
-      "score_notif": 46,
+      "score_notif": 34,
       "cluster": "20261214-1cbd2d1a9b70",
       "cluster_main": true
     },
@@ -1551,7 +1601,7 @@
       "score_quality": 60,
       "score_notif": 34,
       "cluster": "20261211-e4394aa84127",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Mondaine Classic Black Dial : l’horloge des gares suisses en noir",
@@ -1938,21 +1988,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: Greubel Forsey’s Innovative Nano Foudroyante, Now In Titanium",
-      "url": "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium",
-      "image": "https://hodinkee.imgix.net/uploads/images/1796832154-4707184ca74a47c8a1291b4e87dba32c/0a252c1391853f8ba454a96fa14064c3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The GPHG Mechanical Exception Watch Prize-winner returns, sleeker and lighter than before.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T20:00:00.000Z",
-      "score_quality": 84,
-      "score_notif": 34,
-      "cluster": "20261208-bb25a11da8da",
-      "cluster_main": false
-    },
-    {
       "title": "Yema Superman 500 Review: Is This Discontinued French Dive Watch Worth Hunting Down?",
       "url": "https://teddybaldassarre.com/blogs/watches/yema-superman-500-guide",
       "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Besancon-France-2.jpg?v=1678394627",
@@ -1983,7 +2018,7 @@
       "score_quality": 67,
       "score_notif": 34,
       "cluster": "20261207-fd59218d0283",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "A. Lange & Söhne’s platinum Odysseus might just be the ultimate stealth wealth sports watch",
@@ -2161,24 +2196,6 @@
       "cluster_main": true
     },
     {
-      "title": "TimeForArt Raises $4 Million for Swiss Institute, More Than Its First Two Editions Combined",
-      "url": "https://timeandtidewatches.com/timeforart-2026-auctions/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Simon-Brette-TFA-1.jpg",
-      "peek_preview": "TimeForArt 2026 raises a record US$4 million at Phillips New York, led by Simon Brette's US$2.6 million result and a strong showing from independent watchmakers The post TimeForArt Raises $4 Million for Swiss Institute,...",
-      "categories": [
-        "Auctions",
-        "Events"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-09T10:00:50.000Z",
-      "score_quality": 77,
-      "score_notif": 34,
-      "cluster": "20261209-bccd243a131c",
-      "cluster_main": true
-    },
-    {
       "title": "Neode N01 Slate Grey : l’architecture à l’échelle du poignet",
       "url": "https://www.welovewatches.fr/neode-n01-slate-grey-larchitecture-a-lechelle-du-poignet.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/neode-n01-slate-grey-une-1940x1280-1.jpg",
@@ -2346,27 +2363,6 @@
       "score_notif": 34,
       "cluster": "20261208-bb25a11da8da",
       "cluster_main": false
-    },
-    {
-      "title": "The Arken Parabellum Is A Grade 4 Titanium Tool Watch With A Unique GMT Complication",
-      "url": "https://www.ablogtowatch.com/new-release-arken-parabellum-is-a-grade-4-titanium-tool-watch-with-a-unique-gmt-complication/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Arken-Parabellum-Titanium-GMT-Watch-768x346.jpg",
-      "peek_preview": "The UK-based watch brand Arken has just announced its third timepiece, and since there’s quite a lot of interest in this particular release, the first batch of examples will likely be completely claimed shortly after th...",
-      "categories": [
-        "Watch Releases",
-        "British Watches",
-        "GMT Watches",
-        "Titanium Watches",
-        "Watch Releases 2026"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T13:00:20.000Z",
-      "score_quality": 53,
-      "score_notif": 34,
-      "cluster": "20261207-fd59218d0283",
-      "cluster_main": true
     },
     {
       "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
