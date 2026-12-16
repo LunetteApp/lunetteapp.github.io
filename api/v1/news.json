@@ -1,6 +1,6 @@
 {
-  "content_hash": "ebd79476b11673d03b051acb3ae8e9f6f2f509c51eff6a29d8b34a54d5b750d1",
-  "last_updated": "2026-12-16T11:46:39.205Z",
+  "content_hash": "812298b7afe0b2bb1d8225795321fa493aa3b6d070625a5222410bafadfc3022",
+  "last_updated": "2026-12-16T12:46:50.173Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T11:00:00.000Z"
     },
     {
@@ -113,9 +113,9 @@
     {
       "source_name": "Giornale degli Orologi",
       "lang": "it",
-      "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T11:38:41.000Z"
+      "estimated_articles_per_day": 0.5,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-16T12:02:27.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Versace V-Arcadis, rétro senza nostalgia",
+      "url": "https://giornaleorologi.it/2026/12/16/versace-v-arcadis/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/V-Arcadis-copertina-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - Versace V-Arcadis, rétro senza nostalgia Negli anni Sessanta, l’oro era terreno di sperimentazioni materiche. Sui bracciali degli orologi-gioiello, per esempio, Chopard riproduceva le striature...",
+      "categories": [
+        "Attualità"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-16T12:02:27.000Z",
+      "score_quality": 47,
+      "score_notif": 52,
+      "cluster": "20261216-ed0ddeadcda7",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – Lorige BL-Evolution JOTA #109, Made From Actual Parts of a Porsche 963 Racer",
       "url": "https://monochrome-watches.com/lorige-bl-evolution-jota-109-made-from-actual-parts-of-a-porsche-963-racer/",
@@ -2391,23 +2408,6 @@
       "score_quality": 73,
       "score_notif": 34,
       "cluster": "20261209-fb93d3f18af3",
-      "cluster_main": true
-    },
-    {
-      "title": "Neode N01 Slate Grey : l’architecture à l’échelle du poignet",
-      "url": "https://www.welovewatches.fr/neode-n01-slate-grey-larchitecture-a-lechelle-du-poignet.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/neode-n01-slate-grey-une-1940x1280-1.jpg",
-      "peek_preview": "Trois mois après la Pure Silver, la jeune marque londonienne Neode lance la première montre de sa collection permanente. La N01 Slate Grey reprend le boîtier en titane et le calibre Chronode à huit jours...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-09T07:21:00.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261209-491322af83da",
       "cluster_main": true
     }
   ]
