@@ -1,6 +1,6 @@
 {
-  "content_hash": "74db61730a91f3dc5de44b0581ec2a25f2f04d28cd7faa729b1802ab99a10483",
-  "last_updated": "2026-12-16T15:46:37.714Z",
+  "content_hash": "dddfc501304f5fadd3468fcc5bd41264cd3f91910862965810c442a49a914f81",
+  "last_updated": "2026-12-16T16:47:11.703Z",
   "premium": {
     "links": []
   },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T08:01:43.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-16T15:00:52.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -601,7 +601,7 @@
       "featured": false,
       "published_at": "2026-12-15T16:00:00.000Z",
       "score_quality": 82,
-      "score_notif": 44,
+      "score_notif": 34,
       "cluster": "20261215-dfb534834bd4",
       "cluster_main": true
     },
@@ -1692,21 +1692,6 @@
       "cluster_main": true
     },
     {
-      "title": "Bring a Loupe: An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-      "url": "https://www.hodinkee.com/articles/an-aquastar-benthos-500-a-corum-buckingham-an-audemars-piguet-meridian-and-more",
-      "image": "https://hodinkee.imgix.net/uploads/articles/7bfcc36c-ddec-4386-b7fb-9490f0960ea1/An-Aquastar-Benthos-500-A-Corum-Buckingham-An-Audemars-Piguet-Meridian-And-More.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-11T16:00:00.000Z",
-      "score_quality": 37,
-      "score_notif": 22,
-      "cluster": "20261211-7810a1ecacd1",
-      "cluster_main": true
-    },
-    {
       "title": "Come un produttore di quadranti comprò Patek Philippe e ne cambiò il destino",
       "url": "https://italianwatchspotter.com/patek-philippe-storia-famiglia-stern/",
       "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/image-56-1024x1024.png",
@@ -2124,25 +2109,6 @@
       "cluster_main": false
     },
     {
-      "title": "New Release: Carl Suchy & Söhne Waltz 39 Watches",
-      "url": "https://www.ablogtowatch.com/new-release-carl-suchy-sohne-waltz-39-watches/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Carl-Suchy-Sohne-Waltz-39-LOR-Crop-1-768x346.jpg",
-      "peek_preview": "Since 2017, the stylish, geometric Waltz collection has been a cornerstone for proudly Austrian watchmaker Carl Suchy & Söhne, evolving into a canvas for a variety of unique artistic expressions. For its latest iteratio...",
-      "categories": [
-        "Watch Releases",
-        "Microrotor Watches",
-        "Watch Releases 2026"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T13:00:07.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": true
-    },
-    {
       "title": "Vacheron Constantin Overseas: il calendario perpetuo ultra-piatto scheletrato in oro rosa e verde",
       "url": "https://www.watchinsanity.it/vacheron-constantin-overseas-perpetual-calendar-skeleton-ultra-thin-green/",
       "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Vacheron_Constantin_Overseas_Perpetual_Calendar_Ultra_Thin_Skeleton_Rose_Gold_Green_Watch_Insanity_01-1024x682.jpg",
@@ -2418,6 +2384,23 @@
       "score_quality": 52,
       "score_notif": 23,
       "cluster": "20261209-fb93d3f18af3",
+      "cluster_main": true
+    },
+    {
+      "title": "Neode N01 Slate Grey : l’architecture à l’échelle du poignet",
+      "url": "https://www.welovewatches.fr/neode-n01-slate-grey-larchitecture-a-lechelle-du-poignet.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/neode-n01-slate-grey-une-1940x1280-1.jpg",
+      "peek_preview": "Trois mois après la Pure Silver, la jeune marque londonienne Neode lance la première montre de sa collection permanente. La N01 Slate Grey reprend le boîtier en titane et le calibre Chronode à huit jours...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-09T07:21:00.000Z",
+      "score_quality": 56,
+      "score_notif": 28,
+      "cluster": "20261209-491322af83da",
       "cluster_main": true
     }
   ]
