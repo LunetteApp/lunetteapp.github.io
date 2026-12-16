@@ -1,6 +1,6 @@
 {
-  "content_hash": "169b9c5f241c004737237d43518e0539e20b743d81f1a2e175427a9e91b88e8a",
-  "last_updated": "2026-12-16T08:46:31.268Z",
+  "content_hash": "3bd1857165638cfee28596f68f96fd8ef39bb9d11fadf817426c1ef22b63102a",
+  "last_updated": "2026-12-16T09:46:35.476Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T08:00:51.000Z"
     },
     {
@@ -24,13 +24,13 @@
       "lang": "en",
       "estimated_articles_per_day": 3.3,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-16T08:00:51.000Z"
+      "latest_article_at": "2026-12-16T09:00:07.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T08:01:43.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T07:00:00.000Z"
     },
     {
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T07:51:43.000Z"
     },
     {
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
+      "url": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8-600x237.jpg",
+      "peek_preview": "The new Seiko Star Time “The Moment” HHM001J is the commercial version of an early-2026 concept watch developed for baseball legend Shohei Ohtani A limited edition of 705 pieces, the Star Time is only available in Japan...",
+      "categories": [
+        "Seiko",
+        "2026",
+        "Novelty",
+        "Other Display"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-16T09:00:07.000Z",
+      "score_quality": 83,
+      "score_notif": 64,
+      "cluster": "20261215-f16936e44320",
+      "cluster_main": true
+    },
     {
       "title": "Putting Together A Watch & Taking It Home At Hampden’s First Hand Watchmaking Workshop In Chicago",
       "url": "https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
@@ -372,7 +392,7 @@
       "score_quality": 76,
       "score_notif": 64,
       "cluster": "20261215-f16936e44320",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "Insider: Daniel Roth Tourbillon Platinum—The Revival in the Metal It Was Always Meant to Wear",
@@ -2095,7 +2115,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261208-86c0cc30a45a",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Vacheron Constantin Overseas: il calendario perpetuo ultra-piatto scheletrato in oro rosa e verde",
@@ -2390,33 +2410,6 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261209-491322af83da",
-      "cluster_main": true
-    },
-    {
-      "title": "Carl Suchy & Söhne Waltz 39: Wiener Moderne im angesagten Format",
-      "url": "https://www.uhrenkosmos.com/carl-suchy-waltz-39-wiener-moderne-in-39-mm/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Carl-Suchy-Vienna-Waltz-39-Night-Aufmacher.jpg",
-      "peek_preview": "Mit der Waltz 39 interpretiert Carl Suchy & Söhne die Wiener Moderne in zeitgemäß kompakten Dimensionen. Fünf Zifferblattvarianten, die charakteristische rotierende Walzerscheibe und ein individuell finissiertes Automat...",
-      "categories": [
-        "Dresswatches",
-        "Carl Suchy",
-        "Carl Suchy & Söhne",
-        "Carl Suchy Belvedere",
-        "Carl Suchy Table Waltz Tourbillon",
-        "Carl Suchy Waltz 1",
-        "Marc Jenni",
-        "Mikrorotor",
-        "Peter Brabeck-Letmathe",
-        "Robert Punkenhofer",
-        "Vaucher Manufacture"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-08T19:00:22.000Z",
-      "score_quality": 71,
-      "score_notif": 34,
-      "cluster": "20261208-86c0cc30a45a",
       "cluster_main": true
     }
   ]
