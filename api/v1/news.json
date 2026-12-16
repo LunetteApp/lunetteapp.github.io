@@ -1,6 +1,6 @@
 {
-  "content_hash": "e5d0ec0e5de9e4752b82d59541adc78e63e408c3a76f4d2f2c72b2eaa2da7ee9",
-  "last_updated": "2026-12-16T19:47:04.942Z",
+  "content_hash": "52b6192f92901bcdc336db33213f076095041a05cf068c4358f3ebbdd356a3ea",
+  "last_updated": "2026-12-16T20:46:45.852Z",
   "premium": {
     "links": []
   },
@@ -15,8 +15,8 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1.5,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T19:00:19.000Z"
     },
     {
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T15:00:52.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-16T20:00:10.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -85,7 +85,7 @@
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
-      "estimated_articles_per_day": 1.1,
+      "estimated_articles_per_day": 1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T17:05:39.000Z"
     },
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "New Release: Palmieri Pfund Verzasca Graphite Watch",
+      "url": "https://www.ablogtowatch.com/new-release-palmieri-pfund-verzasca-graphite-watch/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Palmieri-Pfund-Verzasca-Graphite-Watch-10-768x349.jpg",
+      "peek_preview": "Inspired by polished stones resting below flowing water, the Palmieri Pfund Verzasca holds the distinction of being the Swiss brand’s inaugural timepiece. While the collection originally debuted with a trio of glossy la...",
+      "categories": [
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-16T20:00:10.000Z",
+      "score_quality": 57,
+      "score_notif": 61,
+      "cluster": "20261216-4cb3e65a531c",
+      "cluster_main": true
+    },
     {
       "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Sports Watches",
       "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-sports-watches/",
@@ -1810,7 +1828,7 @@
       "score_quality": 57,
       "score_notif": 34,
       "cluster": "20261210-2883ad022409",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Richard Mille RM 63-01 Dizzy Hands: Zeigen, wo der Zeiger hängt",
@@ -2139,30 +2157,6 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261210-fad73e8f70f6",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On Debut: Circula Kontur Combines Retro Dress Watch Styling With A Tool-Oriented Identity",
-      "url": "https://www.ablogtowatch.com/hands-on-debut-circula-kontur-combines-retro-dress-watch-styling-with-a-tool-oriented-identity/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Circula-Kontur-Integrated-Bracelet-Dress-Watch-17-768x346.jpg",
-      "peek_preview": "Up until now, Circula has largely maintained a fairly utilitarian identity, with an integrated bracelet sports watch being its most refined and dress-oriented model. That said, Circula’s latest release of 2026 is a toug...",
-      "categories": [
-        "Hands-On",
-        "Watch Releases",
-        "Dress Watches",
-        "Integrated Bracelet Watches",
-        "Stone Dials",
-        "Titanium Watches",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T14:00:08.000Z",
-      "score_quality": 79,
-      "score_notif": 34,
-      "cluster": "20261210-2883ad022409",
       "cluster_main": true
     },
     {
