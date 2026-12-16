@@ -1,6 +1,6 @@
 {
-  "content_hash": "52b6192f92901bcdc336db33213f076095041a05cf068c4358f3ebbdd356a3ea",
-  "last_updated": "2026-12-16T20:46:45.852Z",
+  "content_hash": "64a47f512cf32b6a973d997da5ca36b839e02322924b1fc1f4a03be44293f511",
+  "last_updated": "2026-12-16T21:46:51.271Z",
   "premium": {
     "links": []
   },
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T20:00:10.000Z"
     },
     {
@@ -43,9 +43,9 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T17:56:45.000Z"
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-16T21:14:42.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -662,7 +662,7 @@
       "featured": false,
       "published_at": "2026-12-15T20:57:41.000Z",
       "score_quality": 77,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261215-ee9d9f67e4c3",
       "cluster_main": true
     },
@@ -2398,26 +2398,6 @@
       "score_quality": 80,
       "score_notif": 30,
       "cluster": "20261209-297ddaa0f864",
-      "cluster_main": true
-    },
-    {
-      "title": "The Pursuit of Time: Roger W. Smith racconta i suoi primi 200 orologi",
-      "url": "https://www.orologidiclasse.com/roger-w-smith-the-pursuit-of-time/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/roger-w-smith-the-pursuit-of-time-copertina.jpg",
-      "peek_preview": "Quasi due anni fa, un cliente fece notare a Roger W. Smith che doveva essere ormai vicino al suo duecentesimo orologio. Smith, non avendo mai redatto un registro dettagliato dei propri capolavori, decise così di rimette...",
-      "categories": [
-        "Brevi",
-        "Libri",
-        "Orologiai Indipendenti",
-        "Storie"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-09T10:40:07.000Z",
-      "score_quality": 52,
-      "score_notif": 23,
-      "cluster": "20261209-fb93d3f18af3",
       "cluster_main": true
     }
   ]
