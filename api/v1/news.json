@@ -1,6 +1,6 @@
 {
-  "content_hash": "64a47f512cf32b6a973d997da5ca36b839e02322924b1fc1f4a03be44293f511",
-  "last_updated": "2026-12-16T21:46:51.271Z",
+  "content_hash": "86ebbe9339198a877ea379431084991e684a1ca7917c74682f8ab2a353a8fee5",
+  "last_updated": "2026-12-16T22:47:04.287Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T21:14:42.000Z"
     },
     {
@@ -445,7 +445,7 @@
       "featured": false,
       "published_at": "2026-12-16T09:00:07.000Z",
       "score_quality": 83,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261215-f16936e44320",
       "cluster_main": true
     },
@@ -644,7 +644,7 @@
       "featured": false,
       "published_at": "2026-12-15T21:48:44.000Z",
       "score_quality": 76,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261215-f16936e44320",
       "cluster_main": false
     },
@@ -795,7 +795,11 @@
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Formex-Essence-41-And-Essence-Leggera-41-Space-Rock-Watches-21-768x346.jpg",
       "peek_preview": "Six years after creating its first meteorite dial, Formex is returning to its extraterrestrial roots with a duo of Essence Space Rock watches. Unlike previous releases that coated their meteorite dials with finishes ran...",
       "categories": [
-        "Watch Releases"
+        "Watch Releases",
+        "bracel",
+        "Carbon Watches",
+        "Meteorite",
+        "Watch Releases 2026"
       ],
       "source_name": "aBlogtoWatch",
       "lang": "en",
@@ -2398,6 +2402,26 @@
       "score_quality": 80,
       "score_notif": 30,
       "cluster": "20261209-297ddaa0f864",
+      "cluster_main": true
+    },
+    {
+      "title": "The Pursuit of Time: Roger W. Smith racconta i suoi primi 200 orologi",
+      "url": "https://www.orologidiclasse.com/roger-w-smith-the-pursuit-of-time/",
+      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/roger-w-smith-the-pursuit-of-time-copertina.jpg",
+      "peek_preview": "Quasi due anni fa, un cliente fece notare a Roger W. Smith che doveva essere ormai vicino al suo duecentesimo orologio. Smith, non avendo mai redatto un registro dettagliato dei propri capolavori, decise così di rimette...",
+      "categories": [
+        "Brevi",
+        "Libri",
+        "Orologiai Indipendenti",
+        "Storie"
+      ],
+      "source_name": "Orologi di Classe",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-09T10:40:07.000Z",
+      "score_quality": 49,
+      "score_notif": 23,
+      "cluster": "20261209-fb93d3f18af3",
       "cluster_main": true
     }
   ]
