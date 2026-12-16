@@ -1,6 +1,6 @@
 {
-  "content_hash": "7c15d49d8442cc893a6b7a7ff63de4c9c555874575df04acd4c71016c77b454b",
-  "last_updated": "2026-12-16T06:46:43.312Z",
+  "content_hash": "157e8baa30efd471f66d336a61a61da3c5ea2d37887ef1d67354370aa8125eb0",
+  "last_updated": "2026-12-16T07:46:30.412Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T06:00:09.000Z"
     },
     {
@@ -128,8 +128,8 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T15:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-16T07:12:00.000Z"
     },
     {
       "source_name": "Le Calibre",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Grace : une assurance contre le vol de montres et de bijoux",
+      "url": "https://www.welovewatches.fr/grace-une-assurance-contre-le-vol-de-montres-et-de-bijoux.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/grace-private-vols-montres-une-1940x1280-1.jpg",
+      "peek_preview": "Après avoir conçu des protections pour Messika, Rimowa et Doux Joaillier, Grace s’adresse directement aux collectionneurs. Annoncée il y a quelques jours, son offre permet d’assurer une seule montre ou une collection, y...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-16T07:12:00.000Z",
+      "score_quality": 52,
+      "score_notif": 47,
+      "cluster": "20261216-179a65c9a716",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On: The Temple-Roof-Inspired Kiwame Tokyo Yane Kuro And Enji",
       "url": "https://www.fratellowatches.com/hands-on-kiwame-tokyo-yane-kuro-and-enji/",
@@ -2396,21 +2413,6 @@
       "score_quality": 82,
       "score_notif": 34,
       "cluster": "20261208-7e99131e105b",
-      "cluster_main": true
-    },
-    {
-      "title": "Chanel J12: Reviewing The Contemporary Icon",
-      "url": "https://teddybaldassarre.com/blogs/watches/chanel-j12-review",
-      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Chanel-Premiere-1987-original-2.jpg?v=1796675071",
-      "peek_preview": "[toc-section heading=\"Fighting the 'Fashion Watch' Stigma\"] In the 1980s, the Swiss watch industry, suffering the downturn from the quartz revolution, was miraculously resurrected when Swatch essentially created the “fa...",
-      "categories": [],
-      "source_name": "Teddy Baldassarre",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-08T16:43:13.000Z",
-      "score_quality": 70,
-      "score_notif": 28,
-      "cluster": "20261208-6024feab8a29",
       "cluster_main": true
     }
   ]
