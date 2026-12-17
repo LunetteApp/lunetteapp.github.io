@@ -1,6 +1,6 @@
 {
-  "content_hash": "410ce691659740caf7630edb1754315870a565cf486b854a3a58662397e4190c",
-  "last_updated": "2026-12-17T15:46:39.174Z",
+  "content_hash": "2b2d87976aab650e355424d17ebb6314e3848c1dd3895912beb7c3668c3931cf",
+  "last_updated": "2026-12-17T16:46:26.137Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T15:00:37.000Z"
     },
     {
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T15:00:27.000Z"
     },
     {
@@ -43,7 +43,7 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.8,
+      "estimated_articles_per_day": 0.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-16T21:14:42.000Z"
     },
@@ -64,9 +64,9 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T14:00:00.000Z"
+      "estimated_articles_per_day": 2.2,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On: Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1",
+      "url": "https://www.hodinkee.com/articles/ferdinand-berthoud-mesure-du-temps-1787-chronometre",
+      "image": "https://hodinkee.imgix.net/uploads/articles/7b3e6ee0-93af-4855-802b-becdfc9aeb59/20261104_FerdinandBerthoudTour_208.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The new visual direction of Ferdinand Berthoud is exactly what classical watchmaking lovers would want out of a modern brand, with the technical to match.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T16:00:00.000Z",
+      "score_quality": 88,
+      "score_notif": 67,
+      "cluster": "20261217-c3be2a8780db",
+      "cluster_main": true
+    },
     {
       "title": "My Year in Watches: Design Has Real Value",
       "url": "https://wornandwound.com/my-year-in-watches-design-has-real-value/",
