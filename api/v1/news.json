@@ -1,6 +1,6 @@
 {
-  "content_hash": "cae41de147dfb0370443a178966f2080aac3320fedba76bb3ebabc96f8500b0a",
-  "last_updated": "2026-12-17T18:46:34.843Z",
+  "content_hash": "91b88a7db0e2f192779164daa00da999d356e1e5fbe86f8fc07416513b894277",
+  "last_updated": "2026-12-17T19:46:31.570Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T18:00:34.000Z"
     },
     {
@@ -107,8 +107,8 @@
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-15T11:00:06.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T19:01:31.000Z"
     },
     {
       "source_name": "Giornale degli Orologi",
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Basilia 2027: date, espositori e biglietti della nuova fiera di Basilea",
+      "url": "https://www.orologidiclasse.com/basilia-2027-date-espositori-biglietti/",
+      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/basilia-2027-750x422.webp",
+      "peek_preview": "La prima Basilia Jewellery & Watch Fair si terrà dall’8 all’11 aprile 2027 alla Messe Basel. Otto anni dopo l’ultima Baselworld, Basilea torna a ospitare una fiera internazionale di orologi, gioielli e gemme. Basilia na...",
+      "categories": [
+        "Eventi",
+        "Basilia",
+        "Esposizione",
+        "Fiera"
+      ],
+      "source_name": "Orologi di Classe",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-17T19:01:31.000Z",
+      "score_quality": 68,
+      "score_notif": 77,
+      "cluster": "20261217-a0b5e60f8f1c",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On: the Holthinrichs Signature Ornament Heritage Hand Engraved",
       "url": "https://wornandwound.com/review/hands-on-the-holthinrichs-signature-ornament-heritage-hand-engraved/",
@@ -2420,26 +2440,6 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261210-fad73e8f70f6",
-      "cluster_main": true
-    },
-    {
-      "title": "Czapek Antarctique Mount Erebus Aurum: Rose Gold Edition",
-      "url": "https://deployant.com/czapek-antarctique-mount-erebus-aurum-rose-gold-edition/?utm_source=rss&utm_medium=rss&utm_campaign=czapek-antarctique-mount-erebus-aurum-rose-gold-edition",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/Czapek_Foto7_cadran_packshot_v1.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Czapek adds a precious-metal interpretation to its Antarctique collection with the new Mount Erebus Aurum. The watch is presented in 18k 5N rose gold, includi...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "czapek"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T14:00:00.000Z",
-      "score_quality": 58,
-      "score_notif": 28,
-      "cluster": "20261210-938663f3794d",
       "cluster_main": true
     }
   ]
