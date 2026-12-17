@@ -1,6 +1,6 @@
 {
-  "content_hash": "3f301ddd577fc58d7611f5b604c1122704f0af642c099a9ffc7a5c9adf11f5bf",
-  "last_updated": "2026-12-17T14:46:50.193Z",
+  "content_hash": "410ce691659740caf7630edb1754315870a565cf486b854a3a58662397e4190c",
+  "last_updated": "2026-12-17T15:46:39.174Z",
   "premium": {
     "links": []
   },
@@ -16,22 +16,22 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T19:00:19.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T15:00:37.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T14:00:47.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T13:00:55.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T15:00:27.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T14:00:00.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T14:31:07.000Z"
     },
     {
@@ -175,6 +175,25 @@
     }
   ],
   "items": [
+    {
+      "title": "My Year in Watches: Design Has Real Value",
+      "url": "https://wornandwound.com/my-year-in-watches-design-has-real-value/",
+      "image": "https://wornandwound.com/library/uploads/2026/11/SU_Series04_3_WR.jpg",
+      "peek_preview": "Editor’s Note: In this installment of “My Year in Watches,” Brad Homes reflects on the rise of the unconventional, and a market that seems more comfortable with originality. Nothing happens quickly in the watch world. T...",
+      "categories": [
+        "Featured",
+        "Best of 2026",
+        "My Year in Watches"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T15:00:37.000Z",
+      "score_quality": 63,
+      "score_notif": 24,
+      "cluster": "20261217-5add485ca81e",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – The Vanguart Orb now in a Bright White Ceramic and Titanium Edition",
       "url": "https://monochrome-watches.com/vanguart-orb-white-ceramic-titanium-edition-flying-tourbillon-introducing-price/",
@@ -2298,24 +2317,6 @@
       "score_quality": 55,
       "score_notif": 31,
       "cluster": "20261210-e734395aa8cf",
-      "cluster_main": true
-    },
-    {
-      "title": "Brew Celebrates Ten Years with a Limited Edition Metric Automatic",
-      "url": "https://wornandwound.com/brew-celebrates-ten-years-with-a-limited-edition-metric-automatic/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/Brew-10th-Annversary.jpg",
-      "peek_preview": "A confession: I’ve been thinking a lot about Miami recently. More than usual, at least for me. I think it started when David Bader gave me a bit of FOMO during his time at Time to Drive last month. It continued through...",
-      "categories": [
-        "News & Releases",
-        "Brew"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T17:00:50.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261210-2ba94e81d9cd",
       "cluster_main": true
     },
     {
