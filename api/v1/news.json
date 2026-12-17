@@ -1,6 +1,6 @@
 {
-  "content_hash": "91b88a7db0e2f192779164daa00da999d356e1e5fbe86f8fc07416513b894277",
-  "last_updated": "2026-12-17T19:46:31.570Z",
+  "content_hash": "db0837189361df796625ba871ad5c222948c4c9baf598b82d3c7747ec5de8cb8",
+  "last_updated": "2026-12-17T20:46:32.493Z",
   "premium": {
     "links": []
   },
@@ -15,7 +15,7 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.6,
+      "estimated_articles_per_day": 1.5,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T18:00:34.000Z"
     },
@@ -43,9 +43,9 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T21:14:42.000Z"
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T20:40:28.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -107,7 +107,7 @@
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T19:01:31.000Z"
     },
     {
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
+      "new_articles_since_last_update": 1,
       "latest_article_at": "2026-12-17T10:40:52.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "28 Of The Best GMT Watches",
+      "url": "https://teddybaldassarre.com/blogs/watches/best-gmt-watches",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Seiko_SSK023.jpg?v=1797446942",
+      "peek_preview": "Among all the functions offered by today's timepieces (we in the watch trade call them complications, because even the ones that look relatively simple, like a date in a window, involve a lot of complex micro-mechanics)...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T20:40:28.000Z",
+      "score_quality": 23,
+      "score_notif": 15,
+      "cluster": "20261217-496b459fc608",
+      "cluster_main": true
+    },
     {
       "title": "Basilia 2027: date, espositori e biglietti della nuova fiera di Basilea",
       "url": "https://www.orologidiclasse.com/basilia-2027-date-espositori-biglietti/",
@@ -591,6 +606,31 @@
       "cluster_main": true
     },
     {
+      "title": "Rolex Explorer, Tudor Ranger e Casio CMK-100: l’avventura non ha prezzo!",
+      "url": "https://italianwatchspotter.com/rolex-tudor-casio-tool-watch/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/phillips01-1024x576.jpg",
+      "peek_preview": "La bellezza di questa nuova rubrica è avere l’occasione di tornare alle origini. Le origini di questa nostra passione, le origini del nostro gusto per gli orologi e per l’immaginario che ci ha fatto innamorare di un det...",
+      "categories": [
+        "Starting Watches",
+        "casio",
+        "casio cmk-100",
+        "everest",
+        "rolex",
+        "rolex explorer",
+        "tool watch",
+        "tudor",
+        "tudor ranger"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-17T07:56:00.000Z",
+      "score_quality": 30,
+      "score_notif": 18,
+      "cluster": "20261217-8786e41401f5",
+      "cluster_main": true
+    },
+    {
       "title": "Hublot Big Bang Winter 2026: due referenze, un rotore a fiocco di neve",
       "url": "https://www.watchinsanity.it/hublot-big-bang-winter-2026/",
       "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Hublot_Big-Bang_Original_Winter_Ceramic_Sapphire_Watch_Insanity_01-1024x682.jpg",
@@ -736,7 +776,7 @@
       "featured": false,
       "published_at": "2026-12-16T20:00:10.000Z",
       "score_quality": 57,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261216-4cb3e65a531c",
       "cluster_main": true
     },
@@ -1992,7 +2032,8 @@
       "image": "https://wornandwound.com/library/uploads/2026/12/Barchetta-Macro-Yellow-1-web.jpg",
       "peek_preview": "Fifteen years in, and Autodromo, a brand known well to the Worn & Wound audience, has made its first Swiss Made watch. The Barchetta is a 39mm dress watch drawn from the open two-seater race cars of the 1950s, and it’s...",
       "categories": [
-        "Featured"
+        "Featured",
+        "Holiday 2026"
       ],
       "source_name": "Worn & Wound",
       "lang": "en",
@@ -2399,47 +2440,6 @@
       "score_quality": 55,
       "score_notif": 31,
       "cluster": "20261210-e734395aa8cf",
-      "cluster_main": true
-    },
-    {
-      "title": "Romain Gauthier presenta il nuovo C Red Gold Edition",
-      "url": "https://www.perpetualpassion.com/2026/12/10/romain-gauthier-c-red-gold-edition/",
-      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/31.-C-by-Romain-Gauthier-Red-Gold-Edition-scaled.jpg",
-      "peek_preview": "Nel panorama dell’orologeria indipendente contemporanea, Romain Gauthier è uno degli interpreti più interessanti del dialogo tra tradizione orologiera [...] L'articolo Romain Gauthier presenta il nuovo C Red Gold Editio...",
-      "categories": [
-        "Just In",
-        "ROMAIN GAUTHIER",
-        "home",
-        "romain gauthier"
-      ],
-      "source_name": "Perpetual Passion",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-10T16:20:14.000Z",
-      "score_quality": 60,
-      "score_notif": 34,
-      "cluster": "20261210-5d77d7aaef0d",
-      "cluster_main": true
-    },
-    {
-      "title": "Omega: dopo 3 anni tornano gli estratti d’archivio",
-      "url": "https://italianwatchspotter.com/omega-estratti-archivio/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/download-12-edited.png",
-      "peek_preview": "Se nella nostra collezione abbiamo un Omega vintage, questa è probabilmente una delle migliori notizie con cui chiudere il 2026. Dopo oltre tre anni di sospensione, Omega ha riattivato il servizio Extract from the Archi...",
-      "categories": [
-        "News",
-        "Nuovi Orologi 2026",
-        "archivio",
-        "estratti d'archivio",
-        "omega"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-10T16:10:07.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261210-fad73e8f70f6",
       "cluster_main": true
     }
   ]
