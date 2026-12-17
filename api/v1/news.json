@@ -1,6 +1,6 @@
 {
-  "content_hash": "fcc18b481c4ae5c5ad2bd9a8957007be0453cf7576be9875c79a3609d5e810f3",
-  "last_updated": "2026-12-17T13:46:38.033Z",
+  "content_hash": "3f301ddd577fc58d7611f5b604c1122704f0af642c099a9ffc7a5c9adf11f5bf",
+  "last_updated": "2026-12-17T14:46:50.193Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.7,
+      "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T10:00:44.000Z"
     },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T11:00:15.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T14:00:47.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T13:00:55.000Z"
     },
     {
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T12:01:15.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T14:31:07.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T13:45:47.000Z"
     },
     {
@@ -175,6 +175,43 @@
     }
   ],
   "items": [
+    {
+      "title": "Introducing – The Vanguart Orb now in a Bright White Ceramic and Titanium Edition",
+      "url": "https://monochrome-watches.com/vanguart-orb-white-ceramic-titanium-edition-flying-tourbillon-introducing-price/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-9-600x237.jpg",
+      "peek_preview": "After the pink and blue ceramic editions revealed earlier this year, the independent Swiss watchmaking brand Vanguart gives its Orb flying tourbillon a more understated treatment. The new Orb White Ceramic Titanium is t...",
+      "categories": [
+        "Vanguart",
+        "2026",
+        "High-end Watches",
+        "Independent Watchmaking",
+        "Novelty",
+        "Tourbillon"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T14:00:47.000Z",
+      "score_quality": 74,
+      "score_notif": 61,
+      "cluster": "20261217-cad1d42e7e76",
+      "cluster_main": true
+    },
+    {
+      "title": "Found: A Dive Watch From The Bibby Topaz – A Watch, A Ship, And A Dramatic Accident",
+      "url": "https://www.hodinkee.com/articles/bibby-topaz-a-watch-a-ship-and-a-dramatic-accident",
+      "image": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The story behind a dive watch made for the crew of the ship from \"Last Breath\".",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T14:00:00.000Z",
+      "score_quality": 79,
+      "score_notif": 27,
+      "cluster": "20261217-7b5909153046",
+      "cluster_main": true
+    },
     {
       "title": "Design de la Tank : Ice-Watch contre-attaque face à Cartier",
       "url": "https://www.welovewatches.fr/design-de-la-tank-ice-watch-contre-attaque-face-a-cartier.html",
@@ -1345,27 +1382,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing – The Elemantra Harmonisation Instrument No. 1 Nova Lotus Noir, a Flower of Life in Motion",
-      "url": "https://monochrome-watches.com/elemantra-harmonisation-instrument-no-1-nova-lotus-noir-flower-of-life-discs-time-display-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Elemantra-Instrument-Harmonisation-N1-Featured-600x237.jpg",
-      "peek_preview": "Watch brands often introduce themselves with a technical claim or a design approach, and some come with a philosophy, as we’ve recently seen with Algorithme du Temps. Elemantra, founded in Lausanne by watch designer Loï...",
-      "categories": [
-        "Elemantra",
-        "2026",
-        "Independent Watchmaking",
-        "Novelty",
-        "Other Display"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T10:00:05.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261215-ec7352ab2d1b",
-      "cluster_main": true
-    },
-    {
       "title": "Watch Review: Spinnaker Dumas GMT Automatic Inkdial Limited Edition",
       "url": "https://www.ablogtowatch.com/watch-review-spinnaker-dumas-gmt-automatic-inkdial-limited-edition/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Spinnaker-Dumas-GMT-InkDial-2-768x346.jpg",
@@ -1981,21 +1997,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing: Autodromo Barchetta",
-      "url": "https://www.hodinkee.com/articles/autodromo-barchetta",
-      "image": "https://hodinkee.imgix.net/uploads/articles/f347fa7c-d2ae-4bf0-ba1b-075fc5da00cb/P1024783.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Autodromo celebrates 15 years with their first Swiss Made offering, and a healthy dose of color and sparkle.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-11T19:00:00.000Z",
-      "score_quality": 81,
-      "score_notif": 34,
-      "cluster": "20261211-afa90da7f296",
-      "cluster_main": true
-    },
-    {
       "title": "Porsche Design Chronograph 1 Review: The Stealthy Design Trailblazer",
       "url": "https://teddybaldassarre.com/blogs/watches/porsche-design-chronograph-1-review",
       "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Porsche-Design-Chronograph-5.jpg?v=1797010197",
@@ -2109,7 +2110,7 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261211-afa90da7f296",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Arnold & Son DSTB Stop-Seconds: il design del tempo",
@@ -2412,23 +2413,6 @@
       "score_quality": 34,
       "score_notif": 34,
       "cluster": "20261210-3d68522f435e",
-      "cluster_main": true
-    },
-    {
-      "title": "황금빛 양과 함께 시작하는 브레게의 2027년",
-      "url": "https://www.gmtkoreaseoul.com/post/%ED%99%A9%EA%B8%88%EB%B9%9B-%EC%96%91%EA%B3%BC-%ED%95%A8%EA%BB%98-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%EB%B8%8C%EB%A0%88%EA%B2%8C%EC%9D%98-2027%EB%85%84",
-      "image": "https://static.wixstatic.com/media/bd93d4_6b7941737d3e47f9ba7c04afbd3c55cb~mv2.png/v1/fit/w_1000,h_941,al_c,q_80/file.png",
-      "peek_preview": "다른 브랜드의 시계에서도 ‘브레게’라는 이름이 붙은 요소를 자주 마주할 것이다. 브레게 핸즈, 브레게 숫자, 브레게 오버코일 등이 대표적이다. 브레게가 고안한 해법은 정밀했고, 기술과 가독성, 심미성을 모두 아울러 누구라도 따라 하고 싶을 만큼 완성도가 높기 때문이다. 그래서 수많은 워치메이커에게 브레게는 시계 제작의 여러 영역에서 동경의 대상이자 기준으로 자리해 왔다. 그런 브레게가 20...",
-      "categories": [
-        "NEW PRODUCT"
-      ],
-      "source_name": "GMT Korea",
-      "lang": "ko",
-      "featured": false,
-      "published_at": "2026-12-10T03:19:12.000Z",
-      "score_quality": 49,
-      "score_notif": 34,
-      "cluster": "20261210-e52be7740cbc",
       "cluster_main": true
     }
   ]
