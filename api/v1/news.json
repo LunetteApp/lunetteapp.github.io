@@ -1,6 +1,6 @@
 {
-  "content_hash": "cee88fcc8d5029a1dd4df055b7b06d59991b4f0adcdf26150088921ab2493a07",
-  "last_updated": "2026-12-17T05:46:24.120Z",
+  "content_hash": "dd79fd85e1742de6043b217f30d200111bbe4500e71de748fc47f437d99d27fc",
+  "last_updated": "2026-12-17T06:46:34.045Z",
   "premium": {
     "links": []
   },
@@ -10,7 +10,7 @@
       "lang": "en",
       "estimated_articles_per_day": 3.6,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-17T05:00:52.000Z"
+      "latest_article_at": "2026-12-17T06:00:46.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -71,7 +71,7 @@
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 1.4,
+      "estimated_articles_per_day": 1.3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T04:00:08.000Z"
     },
@@ -135,7 +135,7 @@
       "source_name": "Le Calibre",
       "lang": "fr",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 0,
+      "new_articles_since_last_update": 1,
       "latest_article_at": "2026-12-11T16:46:27.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Ben’s Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
+      "url": "https://www.fratellowatches.com/bens-best-watches-of-2026-featuring-fears-orient-star-patek-philippe-and-more/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Fears-Perpetual-Calendar-18.jpg",
+      "peek_preview": "Welcome to my top five watches of 2026. This year delivered a mix of subtle refinements and genuinely surprising new releases. The watches on this list cover both ends of that spectrum. Oddly enough, none are likely to...",
+      "categories": [
+        "Best Of",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T06:00:46.000Z",
+      "score_quality": 34,
+      "score_notif": 24,
+      "cluster": "20261217-62a9c17b93ae",
+      "cluster_main": true
+    },
     {
       "title": "Fratello Talks: Are We Entering A New Era Of Watch Design?",
       "url": "https://www.fratellowatches.com/fratello-talks-are-we-entering-a-new-era-of-watch-design/",
@@ -674,7 +692,7 @@
       "featured": false,
       "published_at": "2026-12-16T06:00:09.000Z",
       "score_quality": 78,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261216-ba3de3ad1bf4",
       "cluster_main": true
     },
@@ -1385,24 +1403,6 @@
       "score_quality": 29,
       "score_notif": 16,
       "cluster": "20261214-5acbf7db0e11",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing The Czapek Antarctique Mount Erebus Aurum — “I Want Me Gold!”",
-      "url": "https://www.fratellowatches.com/introducing-the-czapek-antarctique-mount-erebus-aurum/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Antarctique-Mount-Erebus-Aurum-AMB02.jpeg",
-      "peek_preview": "In the 1993 horror-comedy Leprechaun, the mischievous titular creature loses his stash of gold coins and goes on a relentless hunt to get it back. He goes around saying, “I want me gold!” Well, when I first laid eyes on...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-14T10:00:17.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261210-938663f3794d",
       "cluster_main": true
     },
     {
@@ -2228,7 +2228,7 @@
       "score_quality": 67,
       "score_notif": 34,
       "cluster": "20261210-938663f3794d",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Vacheron Constantin Overseas: il calendario perpetuo ultra-piatto scheletrato in oro rosa e verde",
