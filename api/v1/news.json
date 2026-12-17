@@ -1,6 +1,6 @@
 {
-  "content_hash": "d3bb24b85382cfacfada08a2a1609ce4500303cf77e4fcdff777cfebd9ca21b7",
-  "last_updated": "2026-12-17T11:46:52.770Z",
+  "content_hash": "289520f324c545a0f4b52e45304f5829fe2be624be2b50dd10694bdf99cf7a26",
+  "last_updated": "2026-12-17T12:46:27.174Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T11:00:15.000Z"
     },
     {
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T17:11:40.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-17T12:01:15.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T11:43:46.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and the Museum watch’s next chapter",
+      "url": "https://timeandtidewatches.com/movado-ceo-interview-video/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
+      "peek_preview": "Movado CEO Efraim Grinberg and Brand President Margot Grinberg Ulman talk the past, present, and future of the watch brand. The post Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and t...",
+      "categories": [
+        "Video",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T12:01:15.000Z",
+      "score_quality": 79,
+      "score_notif": 37,
+      "cluster": "20261217-b9505a3a5db8",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – March LA.B Shrinks Its Dress Watch with the Dandy Mansart Small Second",
       "url": "https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
@@ -688,7 +706,7 @@
       "featured": false,
       "published_at": "2026-12-16T12:02:27.000Z",
       "score_quality": 47,
-      "score_notif": 52,
+      "score_notif": 34,
       "cluster": "20261216-ed0ddeadcda7",
       "cluster_main": true
     },
