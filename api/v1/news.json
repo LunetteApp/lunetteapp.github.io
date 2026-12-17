@@ -1,6 +1,6 @@
 {
-  "content_hash": "1987588e8c93c79a30c1486dfb6b886237837c1de48ef86a3b6a1245b209e4e2",
-  "last_updated": "2026-12-17T17:46:48.231Z",
+  "content_hash": "cae41de147dfb0370443a178966f2080aac3320fedba76bb3ebabc96f8500b0a",
+  "last_updated": "2026-12-17T18:46:34.843Z",
   "premium": {
     "links": []
   },
@@ -15,15 +15,15 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.5,
+      "estimated_articles_per_day": 1.6,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-17T17:00:05.000Z"
+      "latest_article_at": "2026-12-17T18:00:34.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T17:00:45.000Z"
     },
     {
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T17:43:29.000Z"
     },
     {
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-17T10:40:52.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On: the Holthinrichs Signature Ornament Heritage Hand Engraved",
+      "url": "https://wornandwound.com/review/hands-on-the-holthinrichs-signature-ornament-heritage-hand-engraved/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/2026_11_HOLTHINRICHS_Engrave-Edition_001.jpg",
+      "peek_preview": "Dials have long been the focal point in watchmaking from both a design and technical perspective – from the finishings to the layout. The executions that often catch the most attention offer bold hues and a lot of visua...",
+      "categories": [
+        "Featured",
+        "Holthinrichs"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-17T18:00:34.000Z",
+      "score_quality": 76,
+      "score_notif": 55,
+      "cluster": "20261217-fd60e69fe763",
+      "cluster_main": true
+    },
     {
       "title": "Insider: Gérald Genta Geneva Time Only Grafite—The Quiet Cushion That Lets the Case Do the Talking",
       "url": "https://www.watchcollectinglifestyle.com/home/gerald-genta-geneva-time-only-grafite-review",
@@ -730,7 +748,7 @@
       "featured": false,
       "published_at": "2026-12-16T18:00:00.000Z",
       "score_quality": 79,
-      "score_notif": 46,
+      "score_notif": 34,
       "cluster": "20261216-ca1825fe2598",
       "cluster_main": true
     },
@@ -1963,7 +1981,7 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261211-afa90da7f296",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Weekend Reads: Phillips' USD 110 Million Auction, Vacheron Constantin's Green Skeleton, and Greubel Forsey’s Titanium Nano Foudroyante",
@@ -2173,24 +2191,6 @@
       "score_quality": 68,
       "score_notif": 31,
       "cluster": "20261211-8341c96743d0",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing the Autodromo Barchetta",
-      "url": "https://wornandwound.com/introducing-the-autodromo-barchetta/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/Autodromo-Barchetta-40.jpg",
-      "peek_preview": "We have reached that point where some of our favorites among the original crop of microbrands are celebrating anniversaries that make us scratch our heads and wonder if we could really have been doing this so long. That...",
-      "categories": [
-        "News & Releases",
-        "Autodromo"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-11T15:00:04.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261211-afa90da7f296",
       "cluster_main": true
     },
     {
@@ -2420,6 +2420,26 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261210-fad73e8f70f6",
+      "cluster_main": true
+    },
+    {
+      "title": "Czapek Antarctique Mount Erebus Aurum: Rose Gold Edition",
+      "url": "https://deployant.com/czapek-antarctique-mount-erebus-aurum-rose-gold-edition/?utm_source=rss&utm_medium=rss&utm_campaign=czapek-antarctique-mount-erebus-aurum-rose-gold-edition",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/Czapek_Foto7_cadran_packshot_v1.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Czapek adds a precious-metal interpretation to its Antarctique collection with the new Mount Erebus Aurum. The watch is presented in 18k 5N rose gold, includi...",
+      "categories": [
+        "Announcements",
+        "News",
+        "Watches",
+        "czapek"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-10T14:00:00.000Z",
+      "score_quality": 58,
+      "score_notif": 28,
+      "cluster": "20261210-938663f3794d",
       "cluster_main": true
     }
   ]
