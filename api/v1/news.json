@@ -1,6 +1,6 @@
 {
-  "content_hash": "578f984c439264a8af0da07c2b45ca76d3ab9b2b38efcca02f0efeec6bc00509",
-  "last_updated": "2026-12-18T17:47:48.890Z",
+  "content_hash": "02852be0f27d64d100d4a1ca1d8921d5d7ee765d618cee62a688718d7f109d67",
+  "last_updated": "2026-12-18T18:46:50.168Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T17:00:49.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T16:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T17:43:29.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T17:58:54.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Insider: Renaud Tixier Monday Organica Burgundy—A Seven-Piece Rose Gold Watch With a Dial You Can Get Lost In",
+      "url": "https://www.watchcollectinglifestyle.com/home/renaud-tixier-monday-organica-burgundy-hands-on-review",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797614694598-2A92IQH5GCLII0HR82KM/Renaud+Tixier+Monday+Organica+Burgundy.jpg?format=1500w",
+      "peek_preview": "Renaud Tixier closes its Monday Organica trilogy with a dial that rewards the patient eye. The Burgundy joins the Blue and the Black as the third and final expression, each limited to seven pieces, and it is the warmest...",
+      "categories": [
+        "Renaud Tixier",
+        "Other Brands"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-18T17:58:54.000Z",
+      "score_quality": 72,
+      "score_notif": 62,
+      "cluster": "20261218-0806a9422657",
+      "cluster_main": true
+    },
     {
       "title": "Hands-on – The Franck Muller Vanguard Revolution 3 Skeleton, The Descendant of a Watch That Once Was Revolutionary",
       "url": "https://monochrome-watches.com/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary/",
@@ -634,7 +652,7 @@
       "featured": false,
       "published_at": "2026-12-17T18:00:34.000Z",
       "score_quality": 76,
-      "score_notif": 55,
+      "score_notif": 34,
       "cluster": "20261217-fd60e69fe763",
       "cluster_main": true
     },
@@ -2425,47 +2443,6 @@
       "score_quality": 57,
       "score_notif": 34,
       "cluster": "20261210-2883ad022409",
-      "cluster_main": true
-    },
-    {
-      "title": "Richard Mille RM 63-01 Dizzy Hands: Zeigen, wo der Zeiger hängt",
-      "url": "https://www.uhrenkosmos.com/richard-mille-rm-63-01-dizzy-hands-hang-loose/",
-      "image": "https://www.youtube.com/embed/q7yaKhs-zbw",
-      "peek_preview": "Silvester ist Hochsaison für die Richard Mille RM 63-01 Dizzy Hands: Auf Knopfdruck kreisen Ziffernscheibe und Stundenzeiger asynchron, während die Uhr im Hintergrund stoisch die richtige Zeit hält. Was die Neuauflage m...",
-      "categories": [
-        "Komplikationen",
-        "Richard Mille",
-        "Dizzy Hands",
-        "Kaliber CRMA3",
-        "Richard Mille RM 63-01",
-        "Richard Mille RM 63-01 Dizzy Hands"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-11T15:42:23.000Z",
-      "score_quality": 68,
-      "score_notif": 31,
-      "cluster": "20261211-8341c96743d0",
-      "cluster_main": true
-    },
-    {
-      "title": "Arnold & Son DSTB Stop-Seconds: il design del tempo",
-      "url": "https://www.watchinsanity.it/arnold-son-dstb-stop-seconds/",
-      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Arnold_Son_DSTB_Stop_Seconds_Watch_Insanity_01-1024x682.jpg",
-      "peek_preview": "Con il nuovo DSTB Stop-Seconds, Arnold & Son torna a interpretare uno dei suoi modelli più riconoscibili, tra classicità, design contemporaneo e innovazione meccanica. The post Arnold & Son DSTB Stop-Seconds: il design...",
-      "categories": [
-        "News",
-        "Timepieces",
-        "Arnold&Son"
-      ],
-      "source_name": "Watch Insanity",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-11T13:23:49.000Z",
-      "score_quality": 55,
-      "score_notif": 34,
-      "cluster": "20261211-12463bde703d",
       "cluster_main": true
     }
   ]
