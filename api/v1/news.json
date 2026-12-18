@@ -1,6 +1,6 @@
 {
-  "content_hash": "da15255e83a07f68832e063e5997cd54e666e92df28fae68fcc9434b5e86f021",
-  "last_updated": "2026-12-18T16:46:34.536Z",
+  "content_hash": "578f984c439264a8af0da07c2b45ca76d3ab9b2b38efcca02f0efeec6bc00509",
+  "last_updated": "2026-12-18T17:47:48.890Z",
   "premium": {
     "links": []
   },
@@ -23,8 +23,8 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T13:00:05.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T17:00:49.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T16:00:00.000Z"
     },
     {
@@ -175,6 +175,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-on – The Franck Muller Vanguard Revolution 3 Skeleton, The Descendant of a Watch That Once Was Revolutionary",
+      "url": "https://monochrome-watches.com/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary/",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-6-600x237.jpg",
+      "peek_preview": "The Vanguard Revolution 3 Skeleton hosts one of Franck Muller‘s most ambitious creations. The original Revolution 3 marked a milestone in multi-axis tourbillons, and this version places the invention in a more contempor...",
+      "categories": [
+        "Franck Muller",
+        "2026",
+        "High-end Watches",
+        "Skeleton Watches",
+        "Tourbillon"
+      ],
+      "source_name": "Monochrome Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-18T17:00:49.000Z",
+      "score_quality": 83,
+      "score_notif": 67,
+      "cluster": "20261218-30b28405d658",
+      "cluster_main": true
+    },
     {
       "title": "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
       "url": "https://www.hodinkee.com/articles/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf",
@@ -631,7 +652,7 @@
       "featured": false,
       "published_at": "2026-12-17T17:43:29.000Z",
       "score_quality": 72,
-      "score_notif": 49,
+      "score_notif": 34,
       "cluster": "20261217-e243611e8f3a",
       "cluster_main": true
     },
@@ -653,7 +674,7 @@
       "featured": false,
       "published_at": "2026-12-17T17:00:45.000Z",
       "score_quality": 84,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261217-92dc066169f2",
       "cluster_main": true
     },
@@ -1431,26 +1452,6 @@
       "cluster_main": true
     },
     {
-      "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
-      "url": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8-600x237.jpg",
-      "peek_preview": "The new Seiko Star Time “The Moment” HHM001J is the commercial version of an early-2026 concept watch developed for baseball legend Shohei Ohtani A limited edition of 705 pieces, the Star Time is only available in Japan...",
-      "categories": [
-        "Seiko",
-        "2026",
-        "Novelty",
-        "Other Display"
-      ],
-      "source_name": "Monochrome Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-16T09:00:07.000Z",
-      "score_quality": 83,
-      "score_notif": 34,
-      "cluster": "20261215-f16936e44320",
-      "cluster_main": true
-    },
-    {
       "title": "Putting Together A Watch & Taking It Home At Hampden’s First Hand Watchmaking Workshop In Chicago",
       "url": "https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
       "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28-768x346.jpg",
@@ -1592,7 +1593,7 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261215-f16936e44320",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Insider: Daniel Roth Tourbillon Platinum—The Revival in the Metal It Was Always Meant to Wear",
