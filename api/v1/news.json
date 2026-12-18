@@ -1,6 +1,6 @@
 {
-  "content_hash": "4ada6077150c3eb724569992f96ed7b51164d35cb0c02b239e50cb0e1a393e4c",
-  "last_updated": "2026-12-18T10:47:00.225Z",
+  "content_hash": "f44c1bc1a7cf4469826b0fb8e64e3b36dc57549189cf454dc7754da5681347e2",
+  "last_updated": "2026-12-18T11:46:42.024Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T10:00:49.000Z"
     },
     {
@@ -51,8 +51,8 @@
       "source_name": "A Timely Perspective",
       "lang": "en",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T10:11:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T11:41:41.000Z"
     },
     {
       "source_name": "Deployant",
@@ -100,8 +100,8 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T07:47:47.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T11:28:30.000Z"
     },
     {
       "source_name": "Orologi di Classe",
@@ -175,6 +175,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Singer Reimagined Heritage SR602: il ritorno di un calibro leggendario",
+      "url": "https://www.watchinsanity.it/singer-reimagined-heritage-sr602/",
+      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Singer_Heritage_SR602_Watch_Insanity_01-1024x682.jpg",
+      "peek_preview": "Un Valjoux 236 del 1974, conservato per decenni e mai utilizzato, torna a battere nell’Heritage SR602. Singer Reimagined lo restaura e lo abbina a una cassa in acciaio da 38,8 mm e a un quadrante laccato Empire Green. T...",
+      "categories": [
+        "Hands-On",
+        "Timepieces",
+        "Weekly Snippets",
+        "Chronograph",
+        "Singer Reimagined"
+      ],
+      "source_name": "Watch Insanity",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-18T11:28:30.000Z",
+      "score_quality": 63,
+      "score_notif": 67,
+      "cluster": "20261218-96f2db4813df",
+      "cluster_main": true
+    },
     {
       "title": "Fratello’s Top 5 GMT Watches Of 2026",
       "url": "https://www.fratellowatches.com/fratellos-top-5-gmt-watches-of-2026/",
@@ -624,7 +645,7 @@
       "featured": false,
       "published_at": "2026-12-17T11:00:15.000Z",
       "score_quality": 77,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261217-55cc233a5c56",
       "cluster_main": true
     },
@@ -2417,51 +2438,6 @@
       "score_quality": 60,
       "score_notif": 34,
       "cluster": "20261211-39c27b88df93",
-      "cluster_main": true
-    },
-    {
-      "title": "Vacheron Constantin’s Evergreen Overseas Perpetual Calendar Opens Up",
-      "url": "https://watchesbysjx.com/2026/12/vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton.html",
-      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Vacheron-Constantin-Overseas-Perpetual-Calendar-Skeleton-3x2-centred-header-300x200.jpg",
-      "peek_preview": "It’s been a busy year for the Overseas with the introduction of the well-received Cardinal Points collection and the return of the time-only Ultra-Thin in platinum. To close the year, Vacheron Constantin has unveiled th...",
-      "categories": [
-        "News",
-        "New Watches 2026",
-        "Vacheron Constantin"
-      ],
-      "source_name": "SJX Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-11T01:00:31.000Z",
-      "score_quality": 80,
-      "score_notif": 34,
-      "cluster": "20261208-929a813ac6d2",
-      "cluster_main": true
-    },
-    {
-      "title": "George Daniels 100: Eine Verneigung vor dem Vater der unabhängigen Uhrmacherei",
-      "url": "https://www.uhrenkosmos.com/george-daniels-100-ausstellung-uhrenliebhaber/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/George-Daniels-Spacetraveller-II-Opener-Phillips.webp",
-      "peek_preview": "Vom 9. bis 14. Februar 2027 zeigt Phillips in London 22 Uhren von George Daniels, darunter die beiden Space Traveller. So viele Werke des Mannes, der die unabhängige Uhrmacherei begründet hat, waren selten an einem Ort...",
-      "categories": [
-        "Historie",
-        "Independent",
-        "Kultur",
-        "Daniels Grand Complication",
-        "F.P. Journe",
-        "George Daniels",
-        "George Daniels Uhren",
-        "Phillips Bacs & Russo",
-        "Space Traveller",
-        "Uhrenausstellung"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-10T23:16:58.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261210-f2e3d436560f",
       "cluster_main": true
     }
   ]
