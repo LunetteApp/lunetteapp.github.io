@@ -1,6 +1,6 @@
 {
-  "content_hash": "141f5c9ec4b7bbb4dd4414b375cd88eef1e81d1e573434b47b56b47bf70ef5dd",
-  "last_updated": "2026-12-18T15:47:56.029Z",
+  "content_hash": "da15255e83a07f68832e063e5997cd54e666e92df28fae68fcc9434b5e86f021",
+  "last_updated": "2026-12-18T16:46:34.536Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T15:00:25.000Z"
     },
     {
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T15:00:46.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T16:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T16:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T14:30:46.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+      "url": "https://www.hodinkee.com/articles/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf",
+      "image": "https://hodinkee.imgix.net/uploads/articles/ffc0dba8-b84b-43ab-b91f-952ec9cf41ec/A-Breitling-Superocean-A-Vetta-Escafandra-A-Mido-Multifort-Extra-Flat-And-A-Zenith-Surf.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "score_quality": 34,
+      "score_notif": 14,
+      "cluster": "20261218-8d15fb63f141",
+      "cluster_main": true
+    },
     {
       "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Dress Watches",
       "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-dress-watches/",
@@ -653,7 +668,7 @@
       "featured": false,
       "published_at": "2026-12-17T16:00:00.000Z",
       "score_quality": 88,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261217-c3be2a8780db",
       "cluster_main": true
     },
