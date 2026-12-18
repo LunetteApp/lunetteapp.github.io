@@ -1,6 +1,6 @@
 {
-  "content_hash": "066dc3d9dc46c3967a711b2761b742cf9359c8139a8f5fff6c95d551e875ea6a",
-  "last_updated": "2026-12-18T08:46:59.777Z",
+  "content_hash": "3f391503fd87a91f8d8423f87b86e6be1b35b836632b2875304a0e0823a97104",
+  "last_updated": "2026-12-18T09:46:18.937Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T08:00:19.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T08:01:38.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-16T17:46:42.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T09:13:41.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Inhorgenta Neuerungen 2027: Vintage, Handwerk und neue Uhrenmarken",
+      "url": "https://www.uhrenkosmos.com/inhorgenta-2027-neuerungen-vintage-handwerk/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/INHORGENTA-2026_Entrance.jpg",
+      "peek_preview": "Die Inhorgenta Neuerungen 2027 können sich sehen lassen: Vom 19. bis 22. Februar öffnet in München erstmals eine eigene Vintage-Halle, auch für Privatbesucher. Dazu kommen neue Uhrenmarken, 100 Jahre Junghans-Armbanduhr...",
+      "categories": [
+        "Uhrenmarkt",
+        "Uhrenmessen",
+        "Vintage Pre-Owned",
+        "Doxa Sub 300",
+        "Fondation Haute Horlogerie",
+        "Gisbert Brunner Watchtalk",
+        "Inhorgenta 2027",
+        "Inhorgenta Award",
+        "Inhorgenta Vintage",
+        "Leica Uhren",
+        "MasterCraft Live",
+        "Vintage Uhren"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-18T09:13:41.000Z",
+      "score_quality": 62,
+      "score_notif": 48,
+      "cluster": "20261218-5ff88e0ac1ec",
+      "cluster_main": true
+    },
     {
       "title": "House of Wunder Amplifier Watch Review: A Fresh Design From Luxury Industry Legacy",
       "url": "https://www.ablogtowatch.com/house-of-wunder-amplifier-watch-review-a-fresh-design-from-luxury-industry-legacy/",
@@ -689,7 +717,7 @@
       "featured": false,
       "published_at": "2026-12-17T09:01:06.000Z",
       "score_quality": 82,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261217-fd4046733a93",
       "cluster_main": true
     },
@@ -709,7 +737,7 @@
       "featured": false,
       "published_at": "2026-12-17T09:00:00.000Z",
       "score_quality": 74,
-      "score_notif": 66,
+      "score_notif": 34,
       "cluster": "20261217-fd4046733a93",
       "cluster_main": false
     },
@@ -2433,21 +2461,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261210-f2e3d436560f",
-      "cluster_main": true
-    },
-    {
-      "title": "11 Of Our Favorite Pulsometer Watches",
-      "url": "https://teddybaldassarre.com/blogs/watches/pulsometer-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Boldr-Field-Medic-2.jpg?v=1796845284",
-      "peek_preview": "Some collectors buy chronographs to feel more connected with the racetrack, or simply because they like a sportier, more technical style of watch. You see a tachymeter bezel, and you immediately think of pit lanes and r...",
-      "categories": [],
-      "source_name": "Teddy Baldassarre",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-10T21:24:51.000Z",
-      "score_quality": 37,
-      "score_notif": 22,
-      "cluster": "20261210-537d952550ff",
       "cluster_main": true
     }
   ]
