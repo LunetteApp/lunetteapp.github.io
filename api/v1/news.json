@@ -1,6 +1,6 @@
 {
-  "content_hash": "345ddf297966b7bf85f2f7ab0598072519ea6a40741ed7a299c051b82674cbca",
-  "last_updated": "2026-12-18T20:46:35.260Z",
+  "content_hash": "d72beffdf67e00843df51a332e3cdbd8256061a860f4aef5227468b686b486a5",
+  "last_updated": "2026-12-18T21:46:56.821Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T20:00:17.000Z"
     },
     {
@@ -44,8 +44,8 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T20:40:28.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T21:18:52.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "25 Marvelous Moon-Phase Watches For All Budgets",
+      "url": "https://teddybaldassarre.com/blogs/watches/moon-phase-watches",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/ALS-Lange-1-Moon-Phase-2_e89de47e-bbef-4d70-ab81-7d760d90c641.jpg?v=1699909976",
+      "peek_preview": "The tracking and recording of time has always been inextricably linked with the mysterious motions of the heavenly bodies, primarily that of the sun around which Earth revolves and of the moon, Earth’s own satellite, wh...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-18T21:18:52.000Z",
+      "score_quality": 50,
+      "score_notif": 24,
+      "cluster": "20261218-62f0822d3f99",
+      "cluster_main": true
+    },
     {
       "title": "Insider: Renaud Tixier Monday Organica Burgundy—A Seven-Piece Rose Gold Watch With a Dial You Can Get Lost In",
       "url": "https://www.watchcollectinglifestyle.com/home/renaud-tixier-monday-organica-burgundy-hands-on-review",
@@ -599,7 +614,7 @@
       "featured": false,
       "published_at": "2026-12-17T21:00:35.000Z",
       "score_quality": 72,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261217-832bfedf1fdd",
       "cluster_main": true
     },
