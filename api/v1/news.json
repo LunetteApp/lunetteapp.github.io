@@ -1,6 +1,6 @@
 {
-  "content_hash": "d72beffdf67e00843df51a332e3cdbd8256061a860f4aef5227468b686b486a5",
-  "last_updated": "2026-12-18T21:46:56.821Z",
+  "content_hash": "4c3b9ad458fa92df5e4599fe5827a036d395539f918cfd7bdda5ec6eec89a3ab",
+  "last_updated": "2026-12-18T22:47:01.622Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T21:18:52.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-18T22:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The #26 Story of '26: A Behind the Scenes Look At the Swatch x AP Royal Pop",
+      "url": "https://www.hodinkee.com/articles/the-26-story-of-26-a-behind-the-scenes-look-at-the-swatch-x-ap-royal-pop",
+      "image": "https://hodinkee.imgix.net/uploads/articles/f9cb93a4-3052-495f-a6a1-8a43d818d2ad/AP-royal-swatch-HERO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The making of Swatch's iconic collaborations, and revisiting the Sistem51 factory in a new light.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-18T22:00:00.000Z",
+      "score_quality": 76,
+      "score_notif": 24,
+      "cluster": "20261218-c190e3ab1908",
+      "cluster_main": true
+    },
     {
       "title": "25 Marvelous Moon-Phase Watches For All Budgets",
       "url": "https://teddybaldassarre.com/blogs/watches/moon-phase-watches",
@@ -1766,21 +1781,6 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261211-e4394aa84127",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: The Berneron Mirage Miroir",
-      "url": "https://www.hodinkee.com/articles/berneron-mirage-miroir",
-      "image": "https://hodinkee.imgix.net/uploads/articles/5fd68756-9253-43db-b772-524ada5de3e1/tan2h-berneron-mirage-miroir-09616-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "A darling of the independent watchmaking space turns its original design up to 11 with a big visual twist and a heavy bracelet.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T14:00:00.000Z",
-      "score_quality": 81,
-      "score_notif": 34,
-      "cluster": "20261215-9bd7e5568146",
       "cluster_main": true
     },
     {
