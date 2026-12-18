@@ -1,6 +1,6 @@
 {
-  "content_hash": "02852be0f27d64d100d4a1ca1d8921d5d7ee765d618cee62a688718d7f109d67",
-  "last_updated": "2026-12-18T18:46:50.168Z",
+  "content_hash": "ef99437a794fdf74432ccb1d4ca35dd623f97d4ef44e2412a2180ca378271c81",
+  "last_updated": "2026-12-18T19:47:04.547Z",
   "premium": {
     "links": []
   },
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T18:00:00.000Z"
     },
     {
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T17:58:54.000Z"
     },
     {
@@ -634,7 +634,7 @@
       "featured": false,
       "published_at": "2026-12-17T19:01:31.000Z",
       "score_quality": 68,
-      "score_notif": 77,
+      "score_notif": 34,
       "cluster": "20261217-a0b5e60f8f1c",
       "cluster_main": true
     },
@@ -2444,6 +2444,28 @@
       "score_notif": 34,
       "cluster": "20261210-2883ad022409",
       "cluster_main": true
+    },
+    {
+      "title": "Richard Mille RM 63-01 Dizzy Hands: Zeigen, wo der Zeiger hängt",
+      "url": "https://www.uhrenkosmos.com/richard-mille-rm-63-01-dizzy-hands-hang-loose/",
+      "image": "https://www.youtube.com/embed/q7yaKhs-zbw",
+      "peek_preview": "Silvester ist Hochsaison für die Richard Mille RM 63-01 Dizzy Hands: Auf Knopfdruck kreisen Ziffernscheibe und Stundenzeiger asynchron, während die Uhr im Hintergrund stoisch die richtige Zeit hält. Was die Neuauflage m...",
+      "categories": [
+        "Komplikationen",
+        "Richard Mille",
+        "Dizzy Hands",
+        "Kaliber CRMA3",
+        "Richard Mille RM 63-01",
+        "Richard Mille RM 63-01 Dizzy Hands"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-11T15:42:23.000Z",
+      "score_quality": 58,
+      "score_notif": 31,
+      "cluster": "20261210-e734395aa8cf",
+      "cluster_main": false
     }
   ]
 }
