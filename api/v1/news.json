@@ -1,6 +1,6 @@
 {
-  "content_hash": "17908a2ab4a47684ebb655c266906579128709cf51f528ebfdc339267c33eda5",
-  "last_updated": "2026-12-19T16:46:40.510Z",
+  "content_hash": "042d69aa1a6ded6e942e00b22151c4596a2774d61381372dd497a4e33a6d6dd7",
+  "last_updated": "2026-12-19T17:46:20.418Z",
   "premium": {
     "links": []
   },
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T15:06:21.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T13:27:45.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T17:09:09.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Unimatic Modello Cinque Super Slim: Schlank ist immer relativ",
+      "url": "https://www.uhrenkosmos.com/unimatic-modello-cinque-super-slim-in-36-mm/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Unimatic-Modelle-in-Braun-und-Pink-Opener.jpg",
+      "peek_preview": "Italienisches Industriedesign, Schweizer Quarztechnik und zwei sehr unterschiedliche Farben: Die Unimatic Modello Cinque Super Slim setzt auf Klarheit. Ein Unikat für TimeForArt zeigt die künstlerische Seite der Marke.",
+      "categories": [
+        "Modelle",
+        "Edelstahl 316L",
+        "limitierte Edition",
+        "Quarzuhr",
+        "Sportuhr",
+        "Uhrendesign",
+        "Unimatic Modello Cinque",
+        "Unimatic Modello Cinque Super Slim"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-19T17:09:09.000Z",
+      "score_quality": 60,
+      "score_notif": 62,
+      "cluster": "20261219-17d6fa03aea2",
+      "cluster_main": true
+    },
     {
       "title": "Rolex punta su Milano: un palazzo da 135 milioni di euro in via Montenapoleone",
       "url": "https://italianwatchspotter.com/rolex-milano-montenapoleone-135-milioni/",
@@ -488,7 +512,7 @@
       "featured": false,
       "published_at": "2026-12-18T17:00:49.000Z",
       "score_quality": 83,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261218-30b28405d658",
       "cluster_main": true
     },
@@ -2441,23 +2465,6 @@
       "score_quality": 75,
       "score_notif": 33,
       "cluster": "20261211-9aa8d74a7d43",
-      "cluster_main": true
-    },
-    {
-      "title": "Frédérique Constant Classic Tourbillon Perpetual Calendar : Une nouvelle pièce exclusive",
-      "url": "https://www.lecalibre.com/frederique-constant-classic-tourbillon-perpetual-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=frederique-constant-classic-tourbillon-perpetual-calendar",
-      "image": "https://www.lecalibre.com/wp-content/uploads/2026/11/frederique-constant-manufacture-classic-tourbillon-perpetual-calendar-review.jpg",
-      "peek_preview": "Frédérique Constant développe encore et toujours sa collection Manufacture, avec une nouvelle pièce qui réunit deux des complications les plus prestigieuses de l’horlogerie, à savoir le tourbillon et le calendrier perpé...",
-      "categories": [
-        "Actualité des montres"
-      ],
-      "source_name": "Le Calibre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-11T16:46:27.000Z",
-      "score_quality": 56,
-      "score_notif": 30,
-      "cluster": "20261211-9dbef74f5e41",
       "cluster_main": true
     }
   ]
