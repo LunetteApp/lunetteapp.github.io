@@ -1,6 +1,6 @@
 {
-  "content_hash": "042d69aa1a6ded6e942e00b22151c4596a2774d61381372dd497a4e33a6d6dd7",
-  "last_updated": "2026-12-19T17:46:20.418Z",
+  "content_hash": "a91fea623f6ab9ffa4a925e2541d65a321e2eb2fe59c1aef4c97315cd9996a6a",
+  "last_updated": "2026-12-19T18:47:00.909Z",
   "premium": {
     "links": []
   },
@@ -64,7 +64,7 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.1,
+      "estimated_articles_per_day": 2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T14:00:00.000Z"
     },
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T17:09:09.000Z"
     },
     {
@@ -491,7 +491,7 @@
       "featured": false,
       "published_at": "2026-12-18T17:58:54.000Z",
       "score_quality": 72,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261218-0806a9422657",
       "cluster_main": true
     },
@@ -1801,21 +1801,6 @@
       "cluster_main": true
     },
     {
-      "title": "Inside The Manufacture: Exploring Modern Établissage With Jacob & Co.",
-      "url": "https://www.hodinkee.com/articles/a-trip-to-switzerland-with-jacob-and-co",
-      "image": "https://hodinkee.imgix.net/uploads/articles/28546cc1-2691-49ac-82b9-00bba0cb4693/Jacob-Header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "A look at the tradition, innovation, and tremendous amount of craft that go into making some of the most audacious watches on Earth.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T22:00:00.000Z",
-      "score_quality": 82,
-      "score_notif": 28,
-      "cluster": "20261215-21d54306f872",
-      "cluster_main": true
-    },
-    {
       "title": "Seiko’s Shohei Ohtani Watch Arrives in Stores",
       "url": "https://watchesbysjx.com/2026/12/seiko-star-time-the-moment-hhm001j.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-2-300x200.jpg",
@@ -2465,6 +2450,23 @@
       "score_quality": 75,
       "score_notif": 33,
       "cluster": "20261211-9aa8d74a7d43",
+      "cluster_main": true
+    },
+    {
+      "title": "Frédérique Constant Classic Tourbillon Perpetual Calendar : Une nouvelle pièce exclusive",
+      "url": "https://www.lecalibre.com/frederique-constant-classic-tourbillon-perpetual-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=frederique-constant-classic-tourbillon-perpetual-calendar",
+      "image": "https://www.lecalibre.com/wp-content/uploads/2026/11/frederique-constant-manufacture-classic-tourbillon-perpetual-calendar-review.jpg",
+      "peek_preview": "Frédérique Constant développe encore et toujours sa collection Manufacture, avec une nouvelle pièce qui réunit deux des complications les plus prestigieuses de l’horlogerie, à savoir le tourbillon et le calendrier perpé...",
+      "categories": [
+        "Actualité des montres"
+      ],
+      "source_name": "Le Calibre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-11T16:46:27.000Z",
+      "score_quality": 56,
+      "score_notif": 28,
+      "cluster": "20261211-9dbef74f5e41",
       "cluster_main": true
     }
   ]
