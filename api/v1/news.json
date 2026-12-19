@@ -1,6 +1,6 @@
 {
-  "content_hash": "b12854ba61af3ed9dd05e160aa5c7c2e1b1b77d4a621921dd786c7139c982e1d",
-  "last_updated": "2026-12-19T11:46:41.405Z",
+  "content_hash": "11071d592348854bf43c1b404ae6b8a903d770c9ef8df94c6eeeed9acd26ee74",
+  "last_updated": "2026-12-19T12:46:24.374Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
+      "estimated_articles_per_day": 3.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T10:00:00.000Z"
     },
@@ -71,16 +71,16 @@
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 1.2,
+      "estimated_articles_per_day": 1.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T01:00:27.000Z"
     },
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T14:30:46.000Z"
+      "estimated_articles_per_day": 2.2,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T12:00:01.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -113,7 +113,7 @@
     {
       "source_name": "Giornale degli Orologi",
       "lang": "it",
-      "estimated_articles_per_day": 0.5,
+      "estimated_articles_per_day": 0.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T12:14:13.000Z"
     },
@@ -135,7 +135,7 @@
       "source_name": "Le Calibre",
       "lang": "fr",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T10:17:27.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Chanel shows how it can do diamonds two ways",
+      "url": "https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
+      "peek_preview": "There is more than one way to do diamonds on a watch and here Chanel is proving it can do it all with high horology underpinning it all. The post Chanel shows how it can do diamonds two ways appeared first on Time+Tide...",
+      "categories": [
+        "Hands On",
+        "Video"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-19T12:00:01.000Z",
+      "score_quality": 42,
+      "score_notif": 44,
+      "cluster": "20261219-1a301a7543b7",
+      "cluster_main": true
+    },
     {
       "title": "Casio G-Shock GDG-B100 : la nouvelle Mudman vise les sportifs",
       "url": "https://www.lecalibre.com/g-shock-mudman-gdg-b100/?utm_source=rss&utm_medium=rss&utm_campaign=g-shock-mudman-gdg-b100",
@@ -502,7 +520,7 @@
       "featured": false,
       "published_at": "2026-12-18T12:14:13.000Z",
       "score_quality": 50,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261218-c5691cf0ee20",
       "cluster_main": true
     },
@@ -519,7 +537,7 @@
       "featured": false,
       "published_at": "2026-12-18T12:00:47.000Z",
       "score_quality": 76,
-      "score_notif": 44,
+      "score_notif": 34,
       "cluster": "20261218-a6c8f0ce1740",
       "cluster_main": true
     },
@@ -2431,28 +2449,6 @@
       "score_notif": 34,
       "cluster": "20261210-2883ad022409",
       "cluster_main": true
-    },
-    {
-      "title": "Richard Mille RM 63-01 Dizzy Hands: Zeigen, wo der Zeiger hängt",
-      "url": "https://www.uhrenkosmos.com/richard-mille-rm-63-01-dizzy-hands-hang-loose/",
-      "image": "https://www.youtube.com/embed/q7yaKhs-zbw",
-      "peek_preview": "Silvester ist Hochsaison für die Richard Mille RM 63-01 Dizzy Hands: Auf Knopfdruck kreisen Ziffernscheibe und Stundenzeiger asynchron, während die Uhr im Hintergrund stoisch die richtige Zeit hält. Was die Neuauflage m...",
-      "categories": [
-        "Komplikationen",
-        "Richard Mille",
-        "Dizzy Hands",
-        "Kaliber CRMA3",
-        "Richard Mille RM 63-01",
-        "Richard Mille RM 63-01 Dizzy Hands"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-11T15:42:23.000Z",
-      "score_quality": 58,
-      "score_notif": 31,
-      "cluster": "20261210-e734395aa8cf",
-      "cluster_main": false
     }
   ]
 }
