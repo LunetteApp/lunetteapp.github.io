@@ -1,6 +1,6 @@
 {
-  "content_hash": "84a51e133a9347e9c0655993ea14c17da0b02ef03c6643264e900bf23c16b103",
-  "last_updated": "2026-12-19T13:46:47.135Z",
+  "content_hash": "666b74a5c504f92f50b1898c899862b99fa0bc69e8e1e7c3a9695542ba0d7863",
+  "last_updated": "2026-12-19T14:46:42.240Z",
   "premium": {
     "links": []
   },
@@ -30,15 +30,15 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T13:00:54.000Z"
     },
     {
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-14T19:36:19.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T14:24:13.000Z"
     },
     {
       "source_name": "Teddy Baldassarre",
@@ -57,16 +57,16 @@
     {
       "source_name": "Deployant",
       "lang": "en",
-      "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T22:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T13:00:00.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Uh oh, rich people like watches (again)",
+      "url": "https://www.unpolishedwatches.com/p/uh-oh-rich-people-like-watches-again",
+      "image": "https://substackcdn.com/image/fetch/$s_!4IL7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6a93487-b391-4e25-83cb-ba279b3c445e_640x625.jpeg",
+      "peek_preview": "2026 in watches: Henry Graves Jr., the Calibre 89, and why this year looks a lot like 1933.",
+      "categories": [],
+      "source_name": "Unpolished Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-19T14:24:13.000Z",
+      "score_quality": 55,
+      "score_notif": 25,
+      "cluster": "20261219-139a48adfd52",
+      "cluster_main": true
+    },
     {
       "title": "Richard Mille RM 63-01 Automatic Dizzy Hands: Carbon TPT® B.4 Editions in Titanium and Red Gold",
       "url": "https://deployant.com/new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4/?utm_source=rss&utm_medium=rss&utm_campaign=new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4",
@@ -478,7 +493,7 @@
       "featured": false,
       "published_at": "2026-12-18T14:30:46.000Z",
       "score_quality": 56,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261218-2e5086645dd6",
       "cluster_main": true
     },
@@ -1824,21 +1839,6 @@
       "cluster_main": true
     },
     {
-      "title": "Hands-On: The Christopher Ward C1 Loco Classic",
-      "url": "https://www.hodinkee.com/articles/the-christopher-ward-c1-loco-classic",
-      "image": "https://hodinkee.imgix.net/uploads/articles/041c7d87-8d43-4eda-a770-4a2a20d7554c/P1022905.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "It’s GPHG-nominated and potentially Christopher Ward’s best watch yet — is that enough?",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T16:00:00.000Z",
-      "score_quality": 82,
-      "score_notif": 34,
-      "cluster": "20261215-dfb534834bd4",
-      "cluster_main": true
-    },
-    {
       "title": "We Love Indies Collection #2 : Ho! WoW! Ho! – The Festive Season Collection débarque chez Ocarat",
       "url": "https://www.welovewatches.fr/we-love-indies-collection-2-ho-wow-ho-the-festive-season-collection-debarque-chez-ocarat.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-we-love-indies-collection-2-montres-independantes.jpg",
@@ -2436,23 +2436,6 @@
       "score_quality": 75,
       "score_notif": 33,
       "cluster": "20261211-9aa8d74a7d43",
-      "cluster_main": true
-    },
-    {
-      "title": "Frédérique Constant Classic Tourbillon Perpetual Calendar : Une nouvelle pièce exclusive",
-      "url": "https://www.lecalibre.com/frederique-constant-classic-tourbillon-perpetual-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=frederique-constant-classic-tourbillon-perpetual-calendar",
-      "image": "https://www.lecalibre.com/wp-content/uploads/2026/11/frederique-constant-manufacture-classic-tourbillon-perpetual-calendar-review.jpg",
-      "peek_preview": "Frédérique Constant développe encore et toujours sa collection Manufacture, avec une nouvelle pièce qui réunit deux des complications les plus prestigieuses de l’horlogerie, à savoir le tourbillon et le calendrier perpé...",
-      "categories": [
-        "Actualité des montres"
-      ],
-      "source_name": "Le Calibre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-11T16:46:27.000Z",
-      "score_quality": 77,
-      "score_notif": 34,
-      "cluster": "20261211-9dbef74f5e41",
       "cluster_main": true
     }
   ]
