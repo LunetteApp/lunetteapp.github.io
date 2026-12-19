@@ -1,6 +1,6 @@
 {
-  "content_hash": "a91fea623f6ab9ffa4a925e2541d65a321e2eb2fe59c1aef4c97315cd9996a6a",
-  "last_updated": "2026-12-19T18:47:00.909Z",
+  "content_hash": "2dca6dcef95ab43b47c0bd6ee50dfb0dc02ca718613fcae58fc7c776d9136da5",
+  "last_updated": "2026-12-19T19:46:37.870Z",
   "premium": {
     "links": []
   },
@@ -43,7 +43,7 @@
     {
       "source_name": "Teddy Baldassarre",
       "lang": "en",
-      "estimated_articles_per_day": 0.8,
+      "estimated_articles_per_day": 0.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T21:18:52.000Z"
     },
@@ -127,9 +127,9 @@
     {
       "source_name": "Mr Montre",
       "lang": "fr",
-      "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T13:45:47.000Z"
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T19:21:38.000Z"
     },
     {
       "source_name": "Le Calibre",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Rolex France alerte ses contacts après un vol de données personnelles",
+      "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/rolex-vol-de-donnees-une-1940x1280-1.jpg",
+      "peek_preview": "Ce samedi 19 décembre 2026 à 19 h 43 (oui, nous sommes précis), la rédaction a reçu un email de Rolex France. Selon la filiale française, les données dérobées pourraient inclure les noms, les prénoms et les...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-19T19:21:38.000Z",
+      "score_quality": 81,
+      "score_notif": 74,
+      "cluster": "20261219-7aa86a50f5b5",
+      "cluster_main": true
+    },
     {
       "title": "Unimatic Modello Cinque Super Slim: Schlank ist immer relativ",
       "url": "https://www.uhrenkosmos.com/unimatic-modello-cinque-super-slim-in-36-mm/",
@@ -2450,23 +2467,6 @@
       "score_quality": 75,
       "score_notif": 33,
       "cluster": "20261211-9aa8d74a7d43",
-      "cluster_main": true
-    },
-    {
-      "title": "Frédérique Constant Classic Tourbillon Perpetual Calendar : Une nouvelle pièce exclusive",
-      "url": "https://www.lecalibre.com/frederique-constant-classic-tourbillon-perpetual-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=frederique-constant-classic-tourbillon-perpetual-calendar",
-      "image": "https://www.lecalibre.com/wp-content/uploads/2026/11/frederique-constant-manufacture-classic-tourbillon-perpetual-calendar-review.jpg",
-      "peek_preview": "Frédérique Constant développe encore et toujours sa collection Manufacture, avec une nouvelle pièce qui réunit deux des complications les plus prestigieuses de l’horlogerie, à savoir le tourbillon et le calendrier perpé...",
-      "categories": [
-        "Actualité des montres"
-      ],
-      "source_name": "Le Calibre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-11T16:46:27.000Z",
-      "score_quality": 56,
-      "score_notif": 28,
-      "cluster": "20261211-9dbef74f5e41",
       "cluster_main": true
     }
   ]
