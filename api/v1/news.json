@@ -1,6 +1,6 @@
 {
-  "content_hash": "02516e2e44a8505355ab7c36d5d230eec7e05dead0ec66e029feea6c12b82e5c",
-  "last_updated": "2026-12-19T10:46:24.423Z",
+  "content_hash": "b12854ba61af3ed9dd05e160aa5c7c2e1b1b77d4a621921dd786c7139c982e1d",
+  "last_updated": "2026-12-19T11:46:41.405Z",
   "premium": {
     "links": []
   },
@@ -8,8 +8,8 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.6,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 3.5,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T10:00:00.000Z"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.3,
+      "estimated_articles_per_day": 3.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T17:00:49.000Z"
     },
@@ -64,7 +64,7 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
+      "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T22:00:00.000Z"
     },
@@ -99,7 +99,7 @@
     {
       "source_name": "Watch Insanity",
       "lang": "it",
-      "estimated_articles_per_day": 0.3,
+      "estimated_articles_per_day": 0.2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T11:28:30.000Z"
     },
@@ -135,13 +135,13 @@
       "source_name": "Le Calibre",
       "lang": "fr",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-11T16:46:27.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-19T10:17:27.000Z"
     },
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.4,
+      "estimated_articles_per_day": 1.3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-18T13:27:45.000Z"
     },
@@ -162,7 +162,7 @@
     {
       "source_name": "webChronos",
       "lang": "ja",
-      "estimated_articles_per_day": 2.1,
+      "estimated_articles_per_day": 2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-19T03:00:07.000Z"
     },
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Casio G-Shock GDG-B100 : la nouvelle Mudman vise les sportifs",
+      "url": "https://www.lecalibre.com/g-shock-mudman-gdg-b100/?utm_source=rss&utm_medium=rss&utm_campaign=g-shock-mudman-gdg-b100",
+      "image": "https://www.lecalibre.com/wp-content/uploads/2026/12/gdg-b100-avis.jpg",
+      "peek_preview": "On ne présente plus la Mudman de chez G-Shock, l’aventurière conçue pour la boue et les terrains hostiles, gravée d’une taupe sur le fond de boîte. Casio lui offre une mise à jour bienvenue et plutôt complète, avec la G...",
+      "categories": [
+        "Actualité des montres"
+      ],
+      "source_name": "Le Calibre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-19T10:17:27.000Z",
+      "score_quality": 57,
+      "score_notif": 62,
+      "cluster": "20261219-02ea09946a80",
+      "cluster_main": true
+    },
     {
       "title": "The Stolen Rolex That Wouldn’t Stay Lost",
       "url": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
@@ -523,7 +540,7 @@
       "featured": false,
       "published_at": "2026-12-18T11:28:30.000Z",
       "score_quality": 63,
-      "score_notif": 67,
+      "score_notif": 34,
       "cluster": "20261218-96f2db4813df",
       "cluster_main": true
     },
@@ -2436,25 +2453,6 @@
       "score_notif": 31,
       "cluster": "20261210-e734395aa8cf",
       "cluster_main": false
-    },
-    {
-      "title": "Arnold & Son DSTB Stop-Seconds: il design del tempo",
-      "url": "https://www.watchinsanity.it/arnold-son-dstb-stop-seconds/",
-      "image": "https://www.watchinsanity.it/wp-content/uploads/2026/12/Arnold_Son_DSTB_Stop_Seconds_Watch_Insanity_01-1024x682.jpg",
-      "peek_preview": "Con il nuovo DSTB Stop-Seconds, Arnold & Son torna a interpretare uno dei suoi modelli più riconoscibili, tra classicità, design contemporaneo e innovazione meccanica. The post Arnold & Son DSTB Stop-Seconds: il design...",
-      "categories": [
-        "News",
-        "Timepieces",
-        "Arnold&Son"
-      ],
-      "source_name": "Watch Insanity",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-11T13:23:49.000Z",
-      "score_quality": 56,
-      "score_notif": 30,
-      "cluster": "20261211-12463bde703d",
-      "cluster_main": true
     }
   ]
 }
