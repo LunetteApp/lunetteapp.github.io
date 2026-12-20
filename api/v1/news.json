@@ -1,6 +1,6 @@
 {
-  "content_hash": "b95ad02177ccd01bffd096e18f3be2c18440586cb78303dca336d52ccc497f8d",
-  "last_updated": "2026-12-20T08:46:44.768Z",
+  "content_hash": "7be785c559ced4dbb967c9fa0435d7d5f5de7cef2540ec35cac12c6170b3bdd2",
+  "last_updated": "2026-12-20T09:46:40.144Z",
   "premium": {
     "links": []
   },
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-20T08:01:40.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-20T07:00:00.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-19T17:09:09.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-20T09:40:35.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,28 @@
     }
   ],
   "items": [
+    {
+      "title": "Tissot PRX Automatic Chronograph Blau: A Touch of Paris",
+      "url": "https://www.uhrenkosmos.com/tissot-prx-automatic-chronograph-blau/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Tissot-PRX-Chronograph-Zifferblatt-mit-French-Touch-Opener.jpg",
+      "peek_preview": "Tissot PRX Automatic Chronograph Blau: Das Waffelmuster trägt jetzt einen blauen Farbverlauf. Darunter bleibt mit Valjoux-Kaliber und 42 mm Stahl alles beim Alten. Wo die Stärken liegen und wo es etwas dick kommt.",
+      "categories": [
+        "Chronographen",
+        "Luxus-Sportuhren",
+        "Tissot",
+        "Automatik Chronograph",
+        "Tissot PRX",
+        "Tissot PRX Chronograph"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-20T09:40:35.000Z",
+      "score_quality": 61,
+      "score_notif": 63,
+      "cluster": "20261220-79d586dd95ae",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On: Nordic Marine Instruments Lunør Watch With An Aurora-Themed Double Moonphase Display",
       "url": "https://www.ablogtowatch.com/hands-on-nordic-marine-instruments-lunor-watch-with-an-aurora-themed-double-moonphase-display/",
@@ -2452,21 +2474,6 @@
       "score_quality": 36,
       "score_notif": 21,
       "cluster": "20261212-09707686878e",
-      "cluster_main": true
-    },
-    {
-      "title": "Porsche Design Chronograph 1 Review: The Stealthy Design Trailblazer",
-      "url": "https://teddybaldassarre.com/blogs/watches/porsche-design-chronograph-1-review",
-      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Porsche-Design-Chronograph-5.jpg?v=1797010197",
-      "peek_preview": "[toc-section heading=\"Foundations in Motorsport: The Porsche Design Studio\"] Many wristwatches claim a design DNA rooted in automobiles and motorsports, but few can trace as direct a connection as the timepieces that ha...",
-      "categories": [],
-      "source_name": "Teddy Baldassarre",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-11T18:22:55.000Z",
-      "score_quality": 66,
-      "score_notif": 24,
-      "cluster": "20261211-9aa8d74a7d43",
       "cluster_main": true
     }
   ]
