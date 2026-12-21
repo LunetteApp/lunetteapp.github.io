@@ -1,6 +1,6 @@
 {
-  "content_hash": "c38d27a371464eb306d7f177a738020826db15bcbda57c0d3d8856890aebe9ba",
-  "last_updated": "2026-12-21T19:47:33.874Z",
+  "content_hash": "6b6cecf5e8cbf0ed985b53182f1604ac4f000bff637d359fd14aca5f204d4469",
+  "last_updated": "2026-12-21T20:47:22.902Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T19:00:09.000Z"
     },
     {
@@ -128,8 +128,8 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-20T06:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T19:07:01.000Z"
     },
     {
       "source_name": "Le Calibre",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Royal Pop : 9 housses de Noël pour certains chanceux",
+      "url": "https://www.welovewatches.fr/royal-pop-9-housses-de-noel-pour-certains-chanceux.html",
+      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/swatch-royal-pop-noel-une-1940x1280-1.jpg",
+      "peek_preview": "Pour les huit Royal Pop conçues avec Audemars Piguet, Swatch lance neuf housses en cuir. Une par renne du Père Noël. Deux modèles peuvent déjà être livrés en France par des vendeurs particuliers (marché parallèle...",
+      "categories": [
+        "Actualités des montres"
+      ],
+      "source_name": "Mr Montre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-21T19:07:01.000Z",
+      "score_quality": 34,
+      "score_notif": 14,
+      "cluster": "20261221-3a7d7d4ff53d",
+      "cluster_main": true
+    },
     {
       "title": "My Year In Watches: How I Learned to Stop Worrying about the Future And Embrace Present Creativity",
       "url": "https://wornandwound.com/my-year-in-watches-how-i-learned-to-stop-worrying-about-the-future-and-embrace-present-creativity/",
@@ -2465,23 +2482,6 @@
       "score_quality": 36,
       "score_notif": 22,
       "cluster": "20261214-1520be945768",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing: Armin Strom Tribute² Palladium—A Hand-Textured Mainplate Where No Two Impressions Match",
-      "url": "https://www.watchcollectinglifestyle.com/home/armin-strom-tribute-2-palladium-review",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797273312776-JWBM1T4Q12J4G0J084XW/Armin-Strom-Tribute2-Palladium-Edition%286%29.jpg?format=1500w",
-      "peek_preview": "Armin Strom has spent the past couple of years treating the compact Tribute line as much a canvas for decoration as for mechanics, and the new Tribute² Palladium may be the most tactile example yet. Following the Copper...",
-      "categories": [
-        "Armin Strom"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-14T18:55:24.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261208-13ba22ca2722",
       "cluster_main": true
     }
   ]
