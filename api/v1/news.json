@@ -1,6 +1,6 @@
 {
-  "content_hash": "032a166cbf298223569d8cab816812e342780f8e455bc68d406efdd46ea1b573",
-  "last_updated": "2026-12-21T00:46:39.248Z",
+  "content_hash": "34da45ff9f0fa891e8c65f8e329eece8bc83a94231a0401974aed984463dbe37",
+  "last_updated": "2026-12-21T01:46:57.819Z",
   "premium": {
     "links": []
   },
@@ -72,8 +72,8 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T01:00:27.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T01:00:15.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T00:00:33.000Z"
     },
     {
@@ -175,6 +175,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Best of 2026: Value Propositions Below US$10,000",
+      "url": "https://watchesbysjx.com/2026/12/best-of-2026-value-propositions.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-Affordable-3x2-header-300x200.jpg",
+      "peek_preview": "This year’s affordable watches were more imaginative than ever, though the number of standouts was limited. The most compelling value buys combined unusual displays and distinctive cases with the quality made possible b...",
+      "categories": [
+        "Opinions",
+        "Albishorn",
+        "Editorials",
+        "Louis Erard",
+        "Seiko",
+        "Tudor",
+        "Vianney Halter",
+        "Year in review"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-21T01:00:15.000Z",
+      "score_quality": 64,
+      "score_notif": 26,
+      "cluster": "20261221-b3cfa98bf169",
+      "cluster_main": true
+    },
     {
       "title": "G-SHOCKが2027年の干支「未」をテーマとしたスペシャルモデル「GBM-2100CXG-9AJR」を発売",
       "url": "https://www.webchronos.net/news/183775/",
@@ -2454,23 +2478,6 @@
       "score_quality": 56,
       "score_notif": 34,
       "cluster": "20261213-9883b61f7424",
-      "cluster_main": true
-    },
-    {
-      "title": "Weekend Reads: Phillips' USD 110 Million Auction, Vacheron Constantin's Green Skeleton, and Greubel Forsey’s Titanium Nano Foudroyante",
-      "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-12",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1774702794192-LS3ATJJL6124AKU9OF9O/Weekend+Reads+WatchCollectingLifestyle.webp?format=1500w",
-      "peek_preview": "Each week at WCL delivers editorial coverage across the spectrum of serious watch collecting—from industry analysis and new-release evaluations to hands-on reviews and first-person experiences. Weekend Reads curates the...",
-      "categories": [
-        "Weekend Reads"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-12T17:14:07.000Z",
-      "score_quality": 24,
-      "score_notif": 12,
-      "cluster": "20261212-1fe3a011e5b7",
       "cluster_main": true
     }
   ]
