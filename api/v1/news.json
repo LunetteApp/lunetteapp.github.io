@@ -1,6 +1,6 @@
 {
-  "content_hash": "1c222eeb301b37bc1d33f27ea74b8a4eaf2c75167513ceb3f9e915da3ef7a477",
-  "last_updated": "2026-12-21T18:46:42.742Z",
+  "content_hash": "c38d27a371464eb306d7f177a738020826db15bcbda57c0d3d8856890aebe9ba",
+  "last_updated": "2026-12-21T19:47:33.874Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T15:00:51.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T19:00:09.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T18:00:00.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "My Year In Watches: How I Learned to Stop Worrying about the Future And Embrace Present Creativity",
+      "url": "https://wornandwound.com/my-year-in-watches-how-i-learned-to-stop-worrying-about-the-future-and-embrace-present-creativity/",
+      "image": "https://wornandwound.com/library/uploads/2026/07/2026_06_Beaucroft_Arc_Hands-On_017_WR.jpg",
+      "peek_preview": "In a previous career, one so long ago it feels like a past life, I was an automotive reviewer. Frankly, it’s the best job one can have when they’re in their early 20s, broke off their ass, and landed in a new part of th...",
+      "categories": [
+        "Editorial",
+        "My Year in Watches"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-21T19:00:09.000Z",
+      "score_quality": 66,
+      "score_notif": 24,
+      "cluster": "20261221-7baa5768a69f",
+      "cluster_main": true
+    },
     {
       "title": "Year In Review: The #20 Story of '26: The 2026 GPHG: Rexhep Rexhepi Wins The Aiguille d'Or For The RRCHF",
       "url": "https://www.hodinkee.com/articles/the-21-story-of-26-the-2026-gphg-rexhep-rexhepi-wins-the-aiguille-dor-for-the-rrchf",
@@ -2464,21 +2482,6 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261208-13ba22ca2722",
-      "cluster_main": true
-    },
-    {
-      "title": "Our Favorite Analog-Digital Watches",
-      "url": "https://teddybaldassarre.com/blogs/watches/analog-digital-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Casio-AQ-230-5.jpg?v=1758128207",
-      "peek_preview": "Analog-digital watches, or \"ana-digi\" watches as they're commonly known among enthusiasts, have been around for much of the history of quartz watchmaking. The appeal of this style is easy to understand, with a pair of a...",
-      "categories": [],
-      "source_name": "Teddy Baldassarre",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-14T18:20:37.000Z",
-      "score_quality": 34,
-      "score_notif": 24,
-      "cluster": "20261214-237d4f4b9245",
       "cluster_main": true
     }
   ]
