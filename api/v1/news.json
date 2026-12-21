@@ -1,6 +1,6 @@
 {
-  "content_hash": "1e26875a67f17f555412839af68804b66b7080d38a23e6bddf56e46293997f85",
-  "last_updated": "2026-12-21T14:46:50.932Z",
+  "content_hash": "a013c886dd641804cd023f51b74b387ae18be5f0fb5b1277a9b56ca2bd12a739",
+  "last_updated": "2026-12-21T15:46:42.303Z",
   "premium": {
     "links": []
   },
@@ -9,20 +9,20 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T12:00:09.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T15:15:03.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-19T15:00:25.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T15:00:51.000Z"
     },
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.1,
+      "estimated_articles_per_day": 3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T13:00:19.000Z"
     },
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T14:00:00.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T14:30:55.000Z"
     },
     {
@@ -175,6 +175,41 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On With The CVSTOS Challenge Purity Khachanov Edition Carbon",
+      "url": "https://www.fratellowatches.com/hands-on-with-the-cvstos-challenge-purity-khachanov-edition-carbon/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-3.jpg",
+      "peek_preview": "Given the types of watches I usually like, CVSTOS is perhaps a brand I should talk about more often. The brand has been on my radar for a while, though some of its older designs were a little much for my taste. More rec...",
+      "categories": [
+        "Hands-On"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-21T15:15:03.000Z",
+      "score_quality": 74,
+      "score_notif": 58,
+      "cluster": "20261221-1b17ebd87275",
+      "cluster_main": true
+    },
+    {
+      "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Independent or Microbrand Watch",
+      "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-independent-or-microbrand-watch/",
+      "image": "https://wornandwound.com/library/uploads/2026/07/OTSUKA_LOTEC_NO8_16.jpg",
+      "peek_preview": "We can’t lie: the indies and microbrands are our favorites around here. For our end of the year poll, we wanted to have one large category celebrating the very best in the world of independent watchmaking at every price...",
+      "categories": [
+        "Featured",
+        "Best of 2026"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-21T15:00:51.000Z",
+      "score_quality": 25,
+      "score_notif": 7,
+      "cluster": "20261221-10b1a9318607",
+      "cluster_main": true
+    },
     {
       "title": "Nezumi sharpens the Aviera Traveler GMT for its fourth generation",
       "url": "https://timeandtidewatches.com/nezumi-aviera-gmt-introducing/",
@@ -2172,24 +2207,6 @@
       "cluster_main": true
     },
     {
-      "title": "Hands On: the New Manually Wound Breitling Navitimer B09 Chronograph",
-      "url": "https://wornandwound.com/review/hands-on-the-new-manually-wound-breitling-navitimer-b09-chronograph/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_001_WR.jpg",
-      "peek_preview": "I can freely admit that I’ve become a bit of a cynic about certain things in the watch world. I’m suspicious of large corporate interests, mass produced watches that masquerade as luxury products, and limited editions o...",
-      "categories": [
-        "Hands-On",
-        "Breitling"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T19:00:34.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261215-616de44066d1",
-      "cluster_main": true
-    },
-    {
       "title": "Our Favorite Green-Dial Watches, From Entry-Level to Luxury",
       "url": "https://teddybaldassarre.com/blogs/watches/green-dial-watches",
       "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Tissot-PRX-Quartz-Mint-2.jpg?v=1669995361",
@@ -2465,25 +2482,6 @@
       "score_quality": 29,
       "score_notif": 16,
       "cluster": "20261214-5acbf7db0e11",
-      "cluster_main": true
-    },
-    {
-      "title": "Baltic won 2026, and here’s why.",
-      "url": "https://timeandtidewatches.com/baltic-won-2026-and-heres-why-opinion/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-baltic-wins-2026-2.jpg",
-      "peek_preview": "A GPHG win with SpaceOne, a US$70k+ charity auction result, and in-house assembly in Paris made 2026 a breakout year for Baltic. The post Baltic won 2026, and here’s why. appeared first on Time+Tide Watches.",
-      "categories": [
-        "Opinion",
-        "baltic",
-        "opinion"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-14T07:00:07.000Z",
-      "score_quality": 56,
-      "score_notif": 28,
-      "cluster": "20261214-be7e94c9742f",
       "cluster_main": true
     }
   ]
