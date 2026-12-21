@@ -1,6 +1,6 @@
 {
-  "content_hash": "6b6cecf5e8cbf0ed985b53182f1604ac4f000bff637d359fd14aca5f204d4469",
-  "last_updated": "2026-12-21T20:47:22.902Z",
+  "content_hash": "1b59baad19d9a20d3c4f2a9a76abb03c582200120781627f81d36c9ea3d5214d",
+  "last_updated": "2026-12-21T21:47:05.644Z",
   "premium": {
     "links": []
   },
@@ -44,8 +44,8 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-18T21:18:52.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T21:39:50.000Z"
     },
     {
       "source_name": "A Timely Perspective",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T19:07:01.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "28 Of The Best Watches Under $1,000",
+      "url": "https://teddybaldassarre.com/blogs/watches/best-watches-under-1-000",
+      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/G-Shock-GW-M5610U-2.jpg?v=1797881292",
+      "peek_preview": "A thousand dollars goes surprisingly far in the watch world these days. It's enough to buy a well-equipped mechanical diver or something a bit more fun or formal, and many excellent watches cost considerably less. Indep...",
+      "categories": [],
+      "source_name": "Teddy Baldassarre",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-21T21:39:50.000Z",
+      "score_quality": 33,
+      "score_notif": 18,
+      "cluster": "20261221-f724dfd2c643",
+      "cluster_main": true
+    },
     {
       "title": "Royal Pop : 9 housses de Noël pour certains chanceux",
       "url": "https://www.welovewatches.fr/royal-pop-9-housses-de-noel-pour-certains-chanceux.html",
@@ -2468,21 +2483,6 @@
       "score_notif": 34,
       "cluster": "20261214-4e54dbee0300",
       "cluster_main": false
-    },
-    {
-      "title": "26 Watches That Defined 2026",
-      "url": "https://www.unpolishedwatches.com/p/26-watches-that-defined-2026",
-      "image": "https://substackcdn.com/image/fetch/$s_!E5L4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f6fdb7d-014d-4ff6-b254-1c702d7685b9_2200x1440.png",
-      "peek_preview": "New, vintage, and everything in between—a totally subjective and probably incomplete look at some of the best and worst watches of the year.",
-      "categories": [],
-      "source_name": "Unpolished Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-14T19:36:19.000Z",
-      "score_quality": 36,
-      "score_notif": 22,
-      "cluster": "20261214-1520be945768",
-      "cluster_main": true
     }
   ]
 }
