@@ -1,6 +1,6 @@
 {
-  "content_hash": "9dd5e5aac517487276e384d4c555e36e3e04246c791001aa75379d03beddfc57",
-  "last_updated": "2026-12-21T08:46:41.714Z",
+  "content_hash": "8a683a6cbe260aec5e4536f8968d667d59cdf82613de89d177283b316af51e2a",
+  "last_updated": "2026-12-21T09:46:45.673Z",
   "premium": {
     "links": []
   },
@@ -23,14 +23,14 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T08:00:11.000Z"
     },
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-21T08:01:49.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-20T11:21:54.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-21T09:37:25.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Zenith Strategiewechsel: Der zweite Griff nach den Sternen",
+      "url": "https://www.uhrenkosmos.com/zenith-strategiewechsel-griff-nach-den-sternen/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Aufmacher-Zenith-quo-vadis.jpg",
+      "peek_preview": "Zenith will künftig ausschließlich in der Haute Horlogerie reüssieren, kündigt dem Fachhandel und baut in Le Locle Stellen ab. Doch diesen Weg ging die Manufaktur schon einmal. Eine Analyse mit Stimmen von Thierry Nataf...",
+      "categories": [
+        "Bulgari",
+        "Handel & Auktionen",
+        "Uhrenindustrie",
+        "Uhrenmarkt",
+        "Zenith",
+        "Bulgari Octo Finissimo Ultra",
+        "Jean-Claude Biver",
+        "LVMH",
+        "Zenith Calibre 135-O",
+        "Zenith Defy",
+        "Zenith El Primero",
+        "Zenith Kaliber 135",
+        "Zenith Manufaktur",
+        "Zenith Strategiewechsel"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-21T09:37:25.000Z",
+      "score_quality": 78,
+      "score_notif": 76,
+      "cluster": "20261221-aeab564e659a",
+      "cluster_main": true
+    },
     {
       "title": "Actually Affordable: Praesidus Montar Ana-Digi Tool Watch",
       "url": "https://www.ablogtowatch.com/actually-affordable-praesidus-montar-ana-digi-tool-watch/",
@@ -403,7 +433,7 @@
       "featured": false,
       "published_at": "2026-12-20T09:40:35.000Z",
       "score_quality": 61,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261220-79d586dd95ae",
       "cluster_main": true
     },
@@ -2403,7 +2433,7 @@
       "score_quality": 62,
       "score_notif": 34,
       "cluster": "20261213-9883b61f7424",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Angelier Brings Breguet Numerals to Its Automatic BRG collection",
@@ -2462,23 +2492,6 @@
       "score_quality": 48,
       "score_notif": 24,
       "cluster": "20261213-32db5401e315",
-      "cluster_main": true
-    },
-    {
-      "title": "Seiko 5 Sports City Pop : le turquoise s’invite en version automatique et compacte !",
-      "url": "https://www.welovewatches.fr/seiko-5-sports-city-pop-le-turquoise-sinvite-en-version-automatique-et-compacte.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-montres-seiko-5-sports-city-pop-hda001k1-et-hdb014k1.jpg",
-      "peek_preview": "Le bleu turquoise n'en finit plus de séduire l'horlogerie ! Popularisée par une teinte que beaucoup associent au célèbre bleu Tiffany, cette couleur s'est imposée comme l'une des grandes tendances chromatiques de ces de...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-13T06:30:00.000Z",
-      "score_quality": 56,
-      "score_notif": 34,
-      "cluster": "20261213-9883b61f7424",
       "cluster_main": true
     }
   ]
