@@ -1,6 +1,6 @@
 {
-  "content_hash": "0109e39de1df6ccf270427784e34cd8de10dc7394ffcef68a0e37e3259bea06c",
-  "last_updated": "2026-12-22T09:46:30.821Z",
+  "content_hash": "024b81a2b607cbe2ccde4ef4d49bdf30493e061756cd7b268c3ccbfef12062f9",
+  "last_updated": "2026-12-22T10:47:19.585Z",
   "premium": {
     "links": []
   },
@@ -51,14 +51,14 @@
       "source_name": "A Timely Perspective",
       "lang": "en",
       "estimated_articles_per_day": 0.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T11:18:56.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T10:45:41.000Z"
     },
     {
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T08:00:00.000Z"
     },
     {
@@ -114,15 +114,15 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T10:59:17.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T10:27:52.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
       "lang": "it",
-      "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-19T15:06:21.000Z"
+      "estimated_articles_per_day": 0.8,
+      "new_articles_since_last_update": 2,
+      "latest_article_at": "2026-12-22T08:00:00.000Z"
     },
     {
       "source_name": "Mr Montre",
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T09:37:25.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T09:50:35.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Inside Citizen: A Journey Into The Heart Of Japanese Culture",
+      "url": "https://www.atimelyperspective.com/inside-citizen-a-journey-into-the-heart-of-japanese-culture/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/Citizen-Watch-Group.-The-Kawaguchiko-Manufacturing-Hub-is-located-with-a-stunning-view-of-Mt.-Fuji-and-immediately-behind-a-huge-amusement-park-1024x709.jpg",
+      "peek_preview": "Sometimes, to truly understand a watch brand, you need to step outside its manufactures and workshops and immerse yourself in the culture from which it emerged. Earlier this year, in celebration of its 50th anniversary...",
+      "categories": [
+        "2026 Watch Shows, Events",
+        "Artistic watches",
+        "Citizen",
+        "Timepieces News, Reviews and Articles",
+        "Watch Education",
+        "Watch Shows, Exhibitions, Events",
+        "Weekend Sojourns",
+        "Women's watches",
+        "Wristwatch Education",
+        "Citizen Watch Company in Japan",
+        "Citizen Watch Group",
+        "Traveling Japan with Citizen"
+      ],
+      "source_name": "A Timely Perspective",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-22T10:45:41.000Z",
+      "score_quality": 64,
+      "score_notif": 27,
+      "cluster": "20261222-531ca0c7618a",
+      "cluster_main": true
+    },
+    {
+      "title": "Patek Philippe 7129J: l’audacia di un classico",
+      "url": "https://giornaleorologi.it/2026/12/22/patek-philippe-7129j/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/Patek_7129J_apertura_1200x800-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - Patek Philippe 7129J: l’audacia di un classico Fino a che punto si può cambiare l’aspetto di un classico senza alterarne l’identità? Il nuovo Ore del Mondo Patek Philippe 7129J-001 è un caso em...",
+      "categories": [
+        "Attualità",
+        "Calibro 240 HU",
+        "Louis Cottier",
+        "Ore del Mondo",
+        "Patek Philippe"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-22T10:27:52.000Z",
+      "score_quality": 48,
+      "score_notif": 60,
+      "cluster": "20261222-edb0736abed5",
+      "cluster_main": true
+    },
+    {
+      "title": "Laurent Ferrier Square Auto Jubilé: Eine runde Sache",
+      "url": "https://www.uhrenkosmos.com/laurent-ferrier-square-auto-jubile-in-rotgold/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Laurent-Ferrier-Square-Auto-Jubile-Aufmacher.jpg",
+      "peek_preview": "Laurent Ferrier feiert seinen 80. Geburtstag, und die Marke lanciert zu diesem Anlass eine Uhr: Die Square Auto Jubilé kommt in Rotgold, mit bronzegrünem Zifferblatt, neuen Zeigern und dem ersten Datum der Square-Kollek...",
+      "categories": [
+        "Dresswatches",
+        "Laurent Ferrier",
+        "Golduhr",
+        "Independent",
+        "Laurent Ferrier Square Auto Jubilé",
+        "Mikrorotor",
+        "Rotgold"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-22T09:50:35.000Z",
+      "score_quality": 67,
+      "score_notif": 68,
+      "cluster": "20261222-8f60379dbfd2",
+      "cluster_main": false
+    },
     {
       "title": "Hands-On: Bravur Grand Tour Chronograph Gets A New Bracelet With The Grimpeur Edition",
       "url": "https://www.ablogtowatch.com/hands-on-bravur-grand-tour-chronograph-gets-a-new-bracelet-with-the-grimpeur-edition/",
@@ -270,6 +342,33 @@
       "score_notif": 68,
       "cluster": "20261222-8f60379dbfd2",
       "cluster_main": false
+    },
+    {
+      "title": "Grand Seiko è reale: un viaggio Hi-Beat!",
+      "url": "https://italianwatchspotter.com/grand-seiko-viaggio-manifatture-giappone/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/IMG_3452-edited-1024x768.jpeg",
+      "peek_preview": "Nel 2010 Grand Seiko si presenta ufficialmente al pubblico internazionale, dopo essere stato per decenni un brand riservato esclusivamente al mercato nipponico. Sono sempre stato vicino al brand giapponese e sono cresci...",
+      "categories": [
+        "Interviste",
+        "Evolution 9",
+        "Giappone",
+        "grand seiko",
+        "Grand Seiko Kodo",
+        "Hi-Beat",
+        "Manifatture Orologiere",
+        "Orologeria Giapponese",
+        "Reportage",
+        "seiko",
+        "Spring Drive"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "score_quality": 47,
+      "score_notif": 22,
+      "cluster": "20261222-7269d53fdb9b",
+      "cluster_main": true
     },
     {
       "title": "The teal deal: 11 new Aqua Splash watches for 2027",
@@ -677,7 +776,7 @@
       "featured": false,
       "published_at": "2026-12-21T10:00:38.000Z",
       "score_quality": 73,
-      "score_notif": 63,
+      "score_notif": 34,
       "cluster": "20261221-9591c8489e3e",
       "cluster_main": true
     },
@@ -1282,7 +1381,7 @@
       "score_quality": 66,
       "score_notif": 34,
       "cluster": "20261215-b26a9b8ef028",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "吉高由里子が神戸初のオメガ路面店「オメガブティック神戸」に来店",
@@ -1546,6 +1645,33 @@
       "score_notif": 34,
       "cluster": "20261218-96f2db4813df",
       "cluster_main": true
+    },
+    {
+      "title": "Richard Mille RM 63-01 Dizzy Hands: torna l’orologio che manda in tilt le ore",
+      "url": "https://italianwatchspotter.com/richard-mille-rm-63-01-dizzy-hands/",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/image-108-1024x683.png",
+      "peek_preview": "Immaginate di premere un pulsante del vostro orologio e vedere improvvisamente le cifre del quadrante ruotare in senso antiorario, mentre la lancetta delle ore accelera nella direzione opposta. Probabilmente pensereste...",
+      "categories": [
+        "Nuovi Orologi 2026",
+        "Alta Orologeria",
+        "Carbon TPT",
+        "Complicazioni Orologiere",
+        "Dizzy Hands",
+        "Edizioni Limitate",
+        "Novità 2026",
+        "Orologi Indipendenti",
+        "Richard Mille",
+        "Richard Mille 2026",
+        "RM 63-01"
+      ],
+      "source_name": "Italian Watch Spotter",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-18T10:09:19.000Z",
+      "score_quality": 57,
+      "score_notif": 31,
+      "cluster": "20261210-e734395aa8cf",
+      "cluster_main": false
     },
     {
       "title": "Inhorgenta Neuerungen 2027: Vintage, Handwerk und neue Uhrenmarken",
@@ -2381,104 +2507,6 @@
       "score_quality": 45,
       "score_notif": 34,
       "cluster": "20261215-1109ab70bdd0",
-      "cluster_main": true
-    },
-    {
-      "title": "Dear Santa: Daryll makes his wishlist for the year",
-      "url": "https://deployant.com/dear-santa-daryll-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-daryll-makes-his-wishlist-for-the-year",
-      "image": "https://deployant.com/wp-content/uploads/2025/12/beautiful-detail-santa-letter-preparations.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors If Chester, Robin and Frank have not yet bankrupted Santa, I intend to do so. I also wonder how Santa gets allocation. Can he get a Voutilainen? Or even Rexhe...",
-      "categories": [
-        "Opinion",
-        "Watches",
-        "chronograph",
-        "Parmigiani Fleurier",
-        "Petermann bedat",
-        "Urban Jürgensen"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T13:30:00.000Z",
-      "score_quality": 22,
-      "score_notif": 8,
-      "cluster": "20261215-ae5437001c91",
-      "cluster_main": true
-    },
-    {
-      "title": "Omega Seamaster Diver 300M: le due novità lanciate in silenzio",
-      "url": "https://www.orologidiclasse.com/omega-seamaster-diver-300m-ceramica-blu-marrone/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/omega-seamaster-diver-300m-ceramica-blu-marrone-750x500.webp",
-      "peek_preview": "Ai primi di novembre 2026 Omega ha aggiunto al catalogo due Seamaster Diver 300M Co-Axial Master Chronometer 43,5 mm, il primo in ceramica blu e titanio, il secondo in ceramica marrone e oro Sedna. A circa un mese dalla...",
-      "categories": [
-        "Recensioni Orologi",
-        "Orologi Subacquei",
-        "Sportivo"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-15T11:00:06.000Z",
-      "score_quality": 48,
-      "score_notif": 23,
-      "cluster": "20261215-a6133960e13c",
-      "cluster_main": true
-    },
-    {
-      "title": "Longines Conquest Chrono Ski Edition 2027: Wer die Zeit misst, darf sie auch tragen",
-      "url": "https://www.uhrenkosmos.com/longines-conquest-chrono-ski-edition-2027/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Longines-Conquest-Chrono-Ski-Edition-2027-Chronograph-Opener.jpg",
-      "peek_preview": "Longines bleibt Zeitnehmer der FIS und legt passend dazu die Conquest Chrono Ski Edition 2027 auf: 104 Gramm in Titan und Carbon, limitiert auf 2.027 Exemplare. Ein Souvenir zur Ski-WM? Auch. Vor allem aber steht die ge...",
-      "categories": [
-        "Chronographen",
-        "Longines",
-        "FIS",
-        "Longines Chronograph",
-        "Longines Conquest Chrono Ski Edition 2027",
-        "Longines Zeitmessung",
-        "Swiss Timing"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-15T10:56:29.000Z",
-      "score_quality": 72,
-      "score_notif": 34,
-      "cluster": "20261215-b26a9b8ef028",
-      "cluster_main": true
-    },
-    {
-      "title": "The 5 best releases from Omega in 2026",
-      "url": "https://timeandtidewatches.com/the-5-best-releases-from-omega-in-2026-list/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-omega-watches-2026.webp",
-      "peek_preview": "It's been a bumper year for Omega and these are the five releases from the Swiss brand that moved me the most. The post The 5 best releases from Omega in 2026 appeared first on Time+Tide Watches.",
-      "categories": [
-        "Lists"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T07:00:55.000Z",
-      "score_quality": 32,
-      "score_notif": 22,
-      "cluster": "20261215-be354296466d",
-      "cluster_main": true
-    },
-    {
-      "title": "Mido Commander 1959 : un cadran saumon tout en relief",
-      "url": "https://www.welovewatches.fr/mido-commander-1959-un-cadran-saumon-tout-en-relief.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/mido-commander-1959-saumon-une-1940x1280-1.jpg",
-      "peek_preview": "Mido donne un cadran saumon texturé à sa Commander 1959. Le motif concentrique change la façon dont la montre prend la lumière, tandis que le boîtier sans cornes de 37 mm et la maille milanaise...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-15T06:30:00.000Z",
-      "score_quality": 61,
-      "score_notif": 34,
-      "cluster": "20261215-895964beb84d",
       "cluster_main": true
     }
   ]
