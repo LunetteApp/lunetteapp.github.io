@@ -1,6 +1,6 @@
 {
-  "content_hash": "cb951e57109c14384311a09bf17327c106f82bf6a41d034249b4959fee0452ff",
-  "last_updated": "2026-12-22T15:46:49.578Z",
+  "content_hash": "a3a78ae70bdd15cac552749d1969a6a044bbcc2385c8d14b81c1b72c648a50f8",
+  "last_updated": "2026-12-22T16:46:34.231Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T15:00:16.000Z"
     },
     {
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T17:02:06.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T15:52:42.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T08:00:00.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Insider: Louis Moinet Stellarium—A Tourbillon With the Solar System on Its Back",
+      "url": "https://www.watchcollectinglifestyle.com/home/louis-moinet-stellarium-tourbillon",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797881973979-4PLQIQUH2PZOKFR4YQEA/Louis+Moinet+Stellarium.jpg?format=1500w",
+      "peek_preview": "Most watches ask to be read. The new Louis Moinet Stellarium invites exploration. Launched at Geneva Watch Days 2026, it marks 210 years since Louis Moinet created his compteur de tierces, the first chronograph, an inst...",
+      "categories": [
+        "Louis Moinet"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-22T15:52:42.000Z",
+      "score_quality": 65,
+      "score_notif": 24,
+      "cluster": "20261222-3f7378513cb0",
+      "cluster_main": true
+    },
     {
       "title": "My Year in Watches: Heralding in the Heritage Models for Both Modern and Vintage Collectors",
       "url": "https://wornandwound.com/my-year-in-watches-heralding-in-the-heritage-models-for-both-modern-and-vintage-collectors/",
@@ -560,7 +577,7 @@
     {
       "title": "Possiamo ancora permetterci di essere collezionisti di orologi?",
       "url": "https://italianwatchspotter.com/futuro-collezionismo-orologi-prezzi/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/IWS_cover_collezionismo.jpg",
+      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/image-123-1024x576.png",
       "peek_preview": "Quanto costa davvero un orologio? Una domanda apparentemente banale, alla quale siamo abituati a rispondere con una cifra, una valuta e, sempre più spesso, un sospiro. Eppure, in un momento storico in cui il costo della...",
       "categories": [
         "Guide ed Approfondimenti",
@@ -1915,7 +1932,7 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261215-f16936e44320",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Airain Introduces the Type 20 70 ANS in Horizon Blue",
@@ -2509,25 +2526,6 @@
       "score_quality": 60,
       "score_notif": 26,
       "cluster": "20261216-69a6a442b034",
-      "cluster_main": true
-    },
-    {
-      "title": "Seiko’s Shohei Ohtani Watch Arrives in Stores",
-      "url": "https://watchesbysjx.com/2026/12/seiko-star-time-the-moment-hhm001j.html",
-      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-2-300x200.jpg",
-      "peek_preview": "Unveiled earlier this year, the original Star Time is a quirky, one-off watch made for Shohei Ohtani. Now it’s the basis for a limited edition that arrives in stores in early 2027, Star Time “The Moment”. The production...",
-      "categories": [
-        "News",
-        "New Watches 2026",
-        "Seiko"
-      ],
-      "source_name": "SJX Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-15T21:48:44.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261215-f16936e44320",
       "cluster_main": true
     }
   ]
