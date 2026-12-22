@@ -1,6 +1,6 @@
 {
-  "content_hash": "01a146550b082703b24a2029f1442fc60aa976d73e7ff6f9c2743fe0d13815fc",
-  "last_updated": "2026-12-22T17:47:00.854Z",
+  "content_hash": "0592832e678beb4d882d17adf23ad65d881135f3348fba7994700db94a168283",
+  "last_updated": "2026-12-22T18:46:56.229Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T17:00:45.000Z"
     },
     {
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T17:26:03.000Z"
     },
     {
@@ -64,9 +64,9 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-22T14:00:00.000Z"
+      "estimated_articles_per_day": 2.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -107,8 +107,8 @@
       "source_name": "Orologi di Classe",
       "lang": "it",
       "estimated_articles_per_day": 0.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-17T19:01:31.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T17:50:09.000Z"
     },
     {
       "source_name": "Giornale degli Orologi",
@@ -175,6 +175,39 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The #18 Story of '26: The 2026 Concorso d'Eleganza Villa d'Este With A. Lange & Söhne",
+      "url": "https://www.hodinkee.com/articles/the-18-story-of-26-the-2026-concorso-deleganza-villa-deste-with-a-lange-and-sohne",
+      "image": "https://hodinkee.imgix.net/uploads/articles/8e8bdbda-910e-4bca-bffb-fca732bb288e/Tim-Vaux-PR-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Wrist (and car) spotting may have peaked.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-22T18:00:00.000Z",
+      "score_quality": 46,
+      "score_notif": 16,
+      "cluster": "20261222-54ce6e740194",
+      "cluster_main": true
+    },
+    {
+      "title": "Gli orologi del 2026 di cui parleremo ancora tra dieci anni",
+      "url": "https://www.orologidiclasse.com/orologi-2026-da-ricordare/",
+      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/orologi-2026-da-ricordare-750x422.webp",
+      "peek_preview": "A dicembre, assegnati i premi del GPHG e passate le ultime novità, viene naturale fare un bilancio. Stavolta mi sono posto una domanda diversa: se nel dicembre del 2036 dovessi raccontare che cosa accadde di notabile ne...",
+      "categories": [
+        "Orologi e Passioni",
+        "Migliori"
+      ],
+      "source_name": "Orologi di Classe",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-22T17:50:09.000Z",
+      "score_quality": 35,
+      "score_notif": 14,
+      "cluster": "20261222-903c8533a455",
+      "cluster_main": true
+    },
     {
       "title": "Watch Complications: A Comprehensive Guide",
       "url": "https://teddybaldassarre.com/blogs/watches/watch-complications",
@@ -2479,51 +2512,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261216-622b288252c6",
-      "cluster_main": true
-    },
-    {
-      "title": "Cartier Panthère Manchette & Co.: Die Kunst, eine Damenuhr auszuwählen",
-      "url": "https://www.uhrenkosmos.com/cartier-panthere-manchette-damenuhren-ratgeber/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Anschnitt-Piaget-Manchette-Modelle-Bild-Piaget-Opener.jpg",
-      "peek_preview": "Zu klein, zu teuer oder mit Quarzwerk: Die richtige Damenuhr zu finden, ist überraschend schwierig. Audrey Humbert stellt fünf Uhren mit Charakter vor, aktuelle Modelle und Klassiker vom Sekundärmarkt, von der Cartier P...",
-      "categories": [
-        "Cartier",
-        "Chanel",
-        "Damenuhren",
-        "Kaufberatung",
-        "Patek Philippe",
-        "Piaget",
-        "Vacheron Constantin",
-        "Van Cleef & Arpels",
-        "Chanel J12",
-        "Manchette-Uhr",
-        "Patek Philippe Calatrava",
-        "Schmuckuhr"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-16T07:51:43.000Z",
-      "score_quality": 53,
-      "score_notif": 24,
-      "cluster": "20261216-5b00544b3910",
-      "cluster_main": true
-    },
-    {
-      "title": "Grace : une assurance contre le vol de montres et de bijoux",
-      "url": "https://www.welovewatches.fr/grace-une-assurance-contre-le-vol-de-montres-et-de-bijoux.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/grace-private-vols-montres-une-1940x1280-1.jpg",
-      "peek_preview": "Après avoir conçu des protections pour Messika, Rimowa et Doux Joaillier, Grace s’adresse directement aux collectionneurs. Annoncée il y a quelques jours, son offre permet d’assurer une seule montre ou une collection, y...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-16T07:12:00.000Z",
-      "score_quality": 52,
-      "score_notif": 34,
-      "cluster": "20261216-179a65c9a716",
       "cluster_main": true
     }
   ]
