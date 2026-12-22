@@ -45828,8 +45828,8 @@
       "first_seen_at": "2026-11-04T15:45:45.000Z",
       "categories": [
         "Just In",
-        "news",
         "News",
+        "news",
         "Rolex"
       ],
       "event_cluster_id": "20261104-adc93fc58c68",
@@ -45845,8 +45845,8 @@
       "published_at": "2026-11-11T12:48:19.000Z",
       "first_seen_at": "2026-11-11T13:45:55.000Z",
       "categories": [
-        "News",
         "news",
+        "News",
         "Vacheron Constantin"
       ],
       "event_cluster_id": "20261111-1f837d791e04",
@@ -45985,6 +45985,26 @@
       ],
       "event_cluster_id": "20261221-1e0e6398784c",
       "event_first_published_at": "2026-12-21T16:16:30.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "topic_reviewed": true
+    },
+    "https://www.perpetualpassion.com/2026/12/22/rolex-omega-fp-journe-mbf-attacchi-hacker/": {
+      "url": "https://www.perpetualpassion.com/2026/12/22/rolex-omega-fp-journe-mbf-attacchi-hacker/",
+      "title": "L’alta orologeria nel mirino degli hacker",
+      "lang": "it",
+      "published_at": "2026-12-22T12:13:37.000Z",
+      "first_seen_at": "2026-12-22T12:46:04.000Z",
+      "categories": [
+        "F.P. Journe",
+        "MB&F",
+        "News",
+        "news",
+        "Omega",
+        "Rolex"
+      ],
+      "event_cluster_id": "20261222-05322c44fc73",
+      "event_first_published_at": "2026-12-22T12:13:37.000Z",
       "scoring_pending": false,
       "clustering_pending": false,
       "topic_reviewed": true
@@ -47134,7 +47154,6 @@
       "first_seen_at": "2026-12-04T08:45:46.000Z",
       "categories": [
         "F.P. Journe",
-        "Mechanik",
         "Uhrenmarkt",
         "F. P. Journe Auktionen",
         "F.P. Journe FFC",

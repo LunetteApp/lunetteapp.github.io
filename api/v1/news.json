@@ -1,6 +1,6 @@
 {
-  "content_hash": "ae1a79f8d05b265998259befaf4df6342b70651c79d31f7eb6c274a21a433346",
-  "last_updated": "2026-12-22T11:46:37.685Z",
+  "content_hash": "21e831939b16dddf0cb4b1cebf91948715ca77ed77a2efd8f1dccbdbfb74445f",
+  "last_updated": "2026-12-22T12:46:34.482Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T11:00:03.000Z"
     },
     {
@@ -92,9 +92,9 @@
     {
       "source_name": "Perpetual Passion",
       "lang": "it",
-      "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-21T16:16:30.000Z"
+      "estimated_articles_per_day": 0.3,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-22T12:13:37.000Z"
     },
     {
       "source_name": "Watch Insanity",
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-22T08:00:00.000Z"
     },
     {
@@ -175,6 +175,28 @@
     }
   ],
   "items": [
+    {
+      "title": "L’alta orologeria nel mirino degli hacker",
+      "url": "https://www.perpetualpassion.com/2026/12/22/rolex-omega-fp-journe-mbf-attacchi-hacker/",
+      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/01-Rolex-and-Architecture.jpg",
+      "peek_preview": "Una serie di incidenti informatici ha interessato alcune delle più importanti realtà dell’orologeria svizzera, riportando al centro del [...] L'articolo L’alta orologeria nel mirino degli hacker proviene da PERPETUAL PA...",
+      "categories": [
+        "F.P. Journe",
+        "MB&F",
+        "News",
+        "news",
+        "Omega",
+        "Rolex"
+      ],
+      "source_name": "Perpetual Passion",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-22T12:13:37.000Z",
+      "score_quality": 58,
+      "score_notif": 67,
+      "cluster": "20261222-05322c44fc73",
+      "cluster_main": true
+    },
     {
       "title": "Introducing – Arnold & Son Perpetual Moon 41.5 Red Gold “Year of the Goat”",
       "url": "https://monochrome-watches.com/arnold-son-perpetual-moon-41-5-red-gold-year-of-the-goat-2027-introducing-price/",
@@ -775,7 +797,7 @@
       "featured": false,
       "published_at": "2026-12-21T12:00:09.000Z",
       "score_quality": 76,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261221-d2ea394b7b8a",
       "cluster_main": true
     },
@@ -2491,23 +2513,6 @@
       "score_quality": 34,
       "score_notif": 22,
       "cluster": "20261215-466d9d6a03ff",
-      "cluster_main": true
-    },
-    {
-      "title": "We Love Indies Collection #2 : Ho! WoW! Ho! – The Festive Season Collection débarque chez Ocarat",
-      "url": "https://www.welovewatches.fr/we-love-indies-collection-2-ho-wow-ho-the-festive-season-collection-debarque-chez-ocarat.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-we-love-indies-collection-2-montres-independantes.jpg",
-      "peek_preview": "Il y a quelques mois, nous vous présentions le projet We Love Indies, imaginé par Blyne pour mettre en lumière la scène horlogère indépendante chez Ocarat. Après une première collection remarquée, place à la Collection....",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-15T15:30:00.000Z",
-      "score_quality": 28,
-      "score_notif": 26,
-      "cluster": "20261215-355ae2a303aa",
       "cluster_main": true
     }
   ]
