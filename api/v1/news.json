@@ -1,6 +1,6 @@
 {
-  "content_hash": "a9278b19a2143d46e1793c0752eaf05688cbc8f1da5e88f50b8247bf65cf3d00",
-  "last_updated": "2026-12-24T16:47:23.001Z",
+  "content_hash": "cb5d5dba8dda8bd41b618057ed50c18d9fb3d08b4cac6b3ec1832bf83f26c7df",
+  "last_updated": "2026-12-24T17:46:36.396Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T16:00:23.000Z"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T16:00:00.000Z"
     },
     {
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-23T15:38:07.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-24T16:56:03.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -121,7 +121,7 @@
       "source_name": "Italian Watch Spotter",
       "lang": "it",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T15:53:32.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "From the Editor: 2026 in Review—Vacheron Takes the Year, Cuts at the Bench, and Records at the Auctions",
+      "url": "https://www.watchcollectinglifestyle.com/home/2026-watch-industry-year-in-review",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1798130898282-Y0CLTAOYMJTOZA9Z7587/Vacheron%2BConstantin%2BOverseas%2BPerpetual%2BSkeleton%2BGreen%2BWristshot.webp?format=1500w",
+      "peek_preview": "Some years in watchmaking are remembered for a single release. 2026 was not one of them. Records were set at the hammer on over-the-top prices while a storied manufacture cut deep into its workforce, and a Geneva fair w...",
+      "categories": [
+        "From the Editor"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-24T16:56:03.000Z",
+      "score_quality": 58,
+      "score_notif": 27,
+      "cluster": "20261224-724efbb4a6a4",
+      "cluster_main": true
+    },
     {
       "title": "Recap – The Best Chronograph Watches of 2026",
       "url": "https://monochrome-watches.com/recap-the-best-chronograph-watches-of-2026-omega-rexhep-rexhepi-tag-heuer-parmigiani-fleurier-tudor-a-lange-sohne-petermann-bedat/",
@@ -2463,23 +2480,6 @@
       "score_quality": 66,
       "score_notif": 34,
       "cluster": "20261218-be965a7e0649",
-      "cluster_main": true
-    },
-    {
-      "title": "Bringing some perspective to the auction market",
-      "url": "https://timeandtidewatches.com/bringing-some-perspective-to-the-auction-market-friday-wind-down/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/phillips-auction-journe-patek-2.jpg",
-      "peek_preview": "After seeing more records get set on the auction market, there is talk that this growth is now unsustainable, but that view might be a little short sighted. The post Bringing some perspective to the auction market appea...",
-      "categories": [
-        "Friday Wind Down"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-18T06:00:55.000Z",
-      "score_quality": 32,
-      "score_notif": 24,
-      "cluster": "20261218-f0ffaa4a580d",
       "cluster_main": true
     }
   ]
