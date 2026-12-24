@@ -1,6 +1,6 @@
 {
-  "content_hash": "d0ca866c0ff6209871ec4bd07aad20d3da210c513b2ea0b83351b18f56c35de8",
-  "last_updated": "2026-12-24T18:46:42.486Z",
+  "content_hash": "580d389d4839245df1de94b69e11cdb5cac46fbe4fcd6cf022e3ae145276265d",
+  "last_updated": "2026-12-24T19:46:29.234Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T18:12:57.000Z"
     },
     {
@@ -52,7 +52,7 @@
       "lang": "en",
       "estimated_articles_per_day": 0.4,
       "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-22T10:45:41.000Z"
+      "latest_article_at": "2026-12-24T19:00:00.000Z"
     },
     {
       "source_name": "Deployant",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T18:00:00.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "The Night Before Christmas",
+      "url": "https://www.atimelyperspective.com/the-night-before-christmas/",
+      "image": "https://www.atimelyperspective.com/wp-content/uploads/image-hand-painted-by-R.-Naas-768x1024-1.jpg",
+      "peek_preview": "It was the night before Christmas, and all through the watch world, Not a watchmaker was stirring; No Machines whirled The tools were all placed on the benches with care, In hopes that St. Nicholas soon would be there....",
+      "categories": [
+        "Timepieces News, Reviews and Articles"
+      ],
+      "source_name": "A Timely Perspective",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "score_quality": 12,
+      "score_notif": 5,
+      "cluster": "20261224-7933ed4df991",
+      "cluster_main": true
+    },
     {
       "title": "Editors' Picks: Our Favorite Microbrand Watches of 2026",
       "url": "https://teddybaldassarre.com/blogs/watches/our-favorite-microbrand-watches-of-2026",
@@ -2450,34 +2467,6 @@
       "score_notif": 31,
       "cluster": "20261210-e734395aa8cf",
       "cluster_main": false
-    },
-    {
-      "title": "Inhorgenta Neuerungen 2027: Vintage, Handwerk und neue Uhrenmarken",
-      "url": "https://www.uhrenkosmos.com/inhorgenta-2027-neuerungen-vintage-handwerk/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/INHORGENTA-2026_Entrance.jpg",
-      "peek_preview": "Die Inhorgenta Neuerungen 2027 können sich sehen lassen: Vom 19. bis 22. Februar öffnet in München erstmals eine eigene Vintage-Halle, auch für Privatbesucher. Dazu kommen neue Uhrenmarken, 100 Jahre Junghans-Armbanduhr...",
-      "categories": [
-        "Uhrenmarkt",
-        "Uhrenmessen",
-        "Vintage Pre-Owned",
-        "Doxa Sub 300",
-        "Fondation Haute Horlogerie",
-        "Gisbert Brunner Watchtalk",
-        "Inhorgenta 2027",
-        "Inhorgenta Award",
-        "Inhorgenta Vintage",
-        "Leica Uhren",
-        "MasterCraft Live",
-        "Vintage Uhren"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-18T09:13:41.000Z",
-      "score_quality": 62,
-      "score_notif": 34,
-      "cluster": "20261218-5ff88e0ac1ec",
-      "cluster_main": true
     }
   ]
 }
