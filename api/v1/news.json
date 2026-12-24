@@ -1,6 +1,6 @@
 {
-  "content_hash": "d5b280b44f2c233537bae80924c35e92597ea71741e3f95d2cfbed36e079fb1b",
-  "last_updated": "2026-12-24T14:46:33.203Z",
+  "content_hash": "efa292195c10a81ea5427ac82dbeb4b561e466725e69a4ea4ff1dedb5267f82a",
+  "last_updated": "2026-12-24T15:46:57.022Z",
   "premium": {
     "links": []
   },
@@ -8,16 +8,16 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.5,
+      "estimated_articles_per_day": 3.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T12:00:34.000Z"
     },
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-23T19:00:47.000Z"
+      "estimated_articles_per_day": 1.6,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-24T15:00:17.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -64,8 +64,8 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1.9,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T14:00:00.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Hands-On: the Red 5 Watch Works “Project Butters”",
+      "url": "https://wornandwound.com/review/hands-on-the-red-5-watch-works-project-butters/",
+      "image": "https://wornandwound.com/library/uploads/2026/12/2026_11_Red5WatchWorks_Butters-Night-Blue_006_WR.jpg",
+      "peek_preview": "The Red 5 Watch Works Project Butters is one of the most impressive watches from a microbrand I’ve had in for review all year. While it would seem to be capitalizing on a trend (jump hours are everywhere right now) the...",
+      "categories": [
+        "Hands-On",
+        "Red 5 Watch Works"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-24T15:00:17.000Z",
+      "score_quality": 78,
+      "score_notif": 44,
+      "cluster": "20261224-6c977f47cb97",
+      "cluster_main": true
+    },
     {
       "title": "The 3 watches Russell wore most in 2026 are…",
       "url": "https://timeandtidewatches.com/the-3-watches-russell-wore-most-in-2026-are-lists/",
@@ -2452,21 +2470,6 @@
       "score_notif": 34,
       "cluster": "20261217-832bfedf1fdd",
       "cluster_main": false
-    },
-    {
-      "title": "28 Of The Best GMT Watches",
-      "url": "https://teddybaldassarre.com/blogs/watches/best-gmt-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Seiko_SSK023.jpg?v=1797446942",
-      "peek_preview": "Among all the functions offered by today's timepieces (we in the watch trade call them complications, because even the ones that look relatively simple, like a date in a window, involve a lot of complex micro-mechanics)...",
-      "categories": [],
-      "source_name": "Teddy Baldassarre",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-17T20:40:28.000Z",
-      "score_quality": 23,
-      "score_notif": 15,
-      "cluster": "20261217-496b459fc608",
-      "cluster_main": true
     }
   ]
 }
