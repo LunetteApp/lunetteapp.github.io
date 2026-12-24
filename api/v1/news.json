@@ -1,6 +1,6 @@
 {
-  "content_hash": "45f271f03d4ebaf361766d1e169614ec3732328e9f86c292a45892a97b0a6419",
-  "last_updated": "2026-12-24T12:47:00.516Z",
+  "content_hash": "66a2f764e924b79aa84f8eb6311d8d0216dd15a73f9c2b4ab92fdc56b74e691d",
+  "last_updated": "2026-12-24T13:46:47.072Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T12:00:34.000Z"
     },
     {
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-23T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-24T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T12:01:17.000Z"
     },
     {
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Arnold & Son Perpetual Moon Year of the Goat: 2027",
+      "url": "https://deployant.com/arnold-son-perpetual-moon-year-of-the-goat-2027/?utm_source=rss&utm_medium=rss&utm_campaign=arnold-son-perpetual-moon-year-of-the-goat-2027",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/AS-PM-41.5-RG-Year-of-the-Goat_3-4-for-deployant.jpeg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Arnold & Son celebrates the Year of the Fire Goat with an eight-piece Perpetual Moon featuring a hand-engraved gold goat, painted aventurine dial and luminous...",
+      "categories": [
+        "Announcements",
+        "News",
+        "Watches",
+        "arnold & son"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-24T13:30:00.000Z",
+      "score_quality": 50,
+      "score_notif": 34,
+      "cluster": "20261222-703a9a1d7b0a",
+      "cluster_main": false
+    },
     {
       "title": "Saat&Saat va s’offrir Maurice Lacroix",
       "url": "https://www.welovewatches.fr/saatsaat-va-soffrir-maurice-lacroix.html",
@@ -624,7 +644,7 @@
       "featured": false,
       "published_at": "2026-12-23T13:00:38.000Z",
       "score_quality": 74,
-      "score_notif": 42,
+      "score_notif": 34,
       "cluster": "20261223-c4ec055f8196",
       "cluster_main": true
     },
@@ -2449,24 +2469,6 @@
       "score_quality": 68,
       "score_notif": 34,
       "cluster": "20261217-a0b5e60f8f1c",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: the Holthinrichs Signature Ornament Heritage Hand Engraved",
-      "url": "https://wornandwound.com/review/hands-on-the-holthinrichs-signature-ornament-heritage-hand-engraved/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/2026_11_HOLTHINRICHS_Engrave-Edition_001.jpg",
-      "peek_preview": "Dials have long been the focal point in watchmaking from both a design and technical perspective – from the finishings to the layout. The executions that often catch the most attention offer bold hues and a lot of visua...",
-      "categories": [
-        "Featured",
-        "Holthinrichs"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-17T18:00:34.000Z",
-      "score_quality": 76,
-      "score_notif": 34,
-      "cluster": "20261217-fd60e69fe763",
       "cluster_main": true
     }
   ]
