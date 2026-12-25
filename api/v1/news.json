@@ -1,6 +1,6 @@
 {
-  "content_hash": "1b07ff5c3cfe4d45e547c8f3688fd26532b77e108442517d2e8c6bbe1b956649",
-  "last_updated": "2026-12-25T18:46:37.776Z",
+  "content_hash": "61aabe01d503b285901e96d191df0a06768de3d5b63fbb4073498ebaede88744",
+  "last_updated": "2026-12-25T19:46:33.968Z",
   "premium": {
     "links": []
   },
@@ -16,8 +16,8 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-24T15:00:17.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-25T19:00:37.000Z"
     },
     {
       "source_name": "Monochrome Watches",
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-25T18:00:00.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Debut Watch From a New Brand",
+      "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-debut-watch-from-a-new-brand/",
+      "image": "https://wornandwound.com/library/uploads/2026/04/UG-Polerouter-2026-79.jpg",
+      "peek_preview": "This year saw the debut of several new brands, and the reemergence of a few very well known brands from the past. In our end of year readers’ poll, we’re highlighting the new kids on the block and asking about your favo...",
+      "categories": [
+        "Featured",
+        "Best of 2026"
+      ],
+      "source_name": "Worn & Wound",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-25T19:00:37.000Z",
+      "score_quality": 15,
+      "score_notif": 6,
+      "cluster": "20261225-b9ed1ae480cb",
+      "cluster_main": true
+    },
     {
       "title": "Year In Review: The #12 Story of '26: A Deep Dive Into The Longines Heritage Workshop",
       "url": "https://www.hodinkee.com/articles/the-12-story-of-26-a-deep-dive-into-the-longines-heritage-workshop",
@@ -2439,27 +2457,6 @@
       "score_quality": 56,
       "score_notif": 34,
       "cluster": "20261218-2e5086645dd6",
-      "cluster_main": true
-    },
-    {
-      "title": "Dear Santa 2026: Peter makes his wishlist for the year",
-      "url": "https://deployant.com/dear-santa-2026-peter-chong-watch-wishlist/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-2026-peter-chong-watch-wishlist",
-      "image": "https://deployant.com/wp-content/uploads/2025/12/dearsanta-4.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Three watches I have handled, reviewed and would love to find under the Christmas tree: an unusual minute repeater, a shaped perpetual calendar and a beautifu...",
-      "categories": [
-        "Opinion",
-        "Watches",
-        "gerald charles",
-        "leroy",
-        "Rexhep Rexhepi"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-18T13:30:00.000Z",
-      "score_quality": 26,
-      "score_notif": 12,
-      "cluster": "20261218-5d2a0a9689ac",
       "cluster_main": true
     }
   ]
