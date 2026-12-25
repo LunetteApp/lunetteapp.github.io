@@ -1,6 +1,6 @@
 {
-  "content_hash": "4baf70f25b4284505ec392c242709023af6eb0cdc0eddb80f439443d1d838837",
-  "last_updated": "2026-12-25T06:46:33.661Z",
+  "content_hash": "e742ae4bb0787d1ef2191c9f5fc19901a5174c7cf354adfb7ddf3e62133eb3b1",
+  "last_updated": "2026-12-25T08:46:30.212Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-25T06:00:43.000Z"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.1,
+      "estimated_articles_per_day": 3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-24T16:00:23.000Z"
     },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-24T08:01:10.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-25T08:01:02.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-25T06:00:33.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Team aBlogtoWatch’s Picks: Our Favorite New Watch Releases of 2026",
+      "url": "https://www.ablogtowatch.com/team-ablogtowatchs-picks-our-favorite-new-watch-releases-of-2026/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/04/TAG-Heuer-Monaco-Evergraph-LOR-Crop-768x346.jpg",
+      "peek_preview": "It’s been a weird, wild year of watch releases in 2026, and as the year draws to a close, it’s only natural to reflect on what has been a fascinating crop of timepieces from around the globe. We’ve each selected some of...",
+      "categories": [
+        "ABTW Editors' Lists",
+        "Watch Releases 2026"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-25T08:01:02.000Z",
+      "score_quality": 52,
+      "score_notif": 26,
+      "cluster": "20261225-afe0ba9dda4f",
+      "cluster_main": true
+    },
     {
       "title": "Introducing The Laurent Ferrier Square Auto Jubilé: Mixing And Matching",
       "url": "https://www.fratellowatches.com/laurent-ferrier-square-auto-jubile/",
@@ -2444,33 +2462,6 @@
       "score_notif": 34,
       "cluster": "20261218-96f2db4813df",
       "cluster_main": true
-    },
-    {
-      "title": "Richard Mille RM 63-01 Dizzy Hands: torna l’orologio che manda in tilt le ore",
-      "url": "https://italianwatchspotter.com/richard-mille-rm-63-01-dizzy-hands/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/image-108-1024x683.png",
-      "peek_preview": "Immaginate di premere un pulsante del vostro orologio e vedere improvvisamente le cifre del quadrante ruotare in senso antiorario, mentre la lancetta delle ore accelera nella direzione opposta. Probabilmente pensereste...",
-      "categories": [
-        "Nuovi Orologi 2026",
-        "Alta Orologeria",
-        "Carbon TPT",
-        "Complicazioni Orologiere",
-        "Dizzy Hands",
-        "Edizioni Limitate",
-        "Novità 2026",
-        "Orologi Indipendenti",
-        "Richard Mille",
-        "Richard Mille 2026",
-        "RM 63-01"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-18T10:09:19.000Z",
-      "score_quality": 57,
-      "score_notif": 31,
-      "cluster": "20261210-e734395aa8cf",
-      "cluster_main": false
     }
   ]
 }
