@@ -1,6 +1,6 @@
 {
-  "content_hash": "03a8d87be86eec523485b604ca85f775d1af5552d2557dd02067abd04fffc70b",
-  "last_updated": "2026-12-25T17:46:44.379Z",
+  "content_hash": "1b07ff5c3cfe4d45e547c8f3688fd26532b77e108442517d2e8c6bbe1b956649",
+  "last_updated": "2026-12-25T18:46:37.776Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-25T16:50:29.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-25T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-25T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The #12 Story of '26: A Deep Dive Into The Longines Heritage Workshop",
+      "url": "https://www.hodinkee.com/articles/the-12-story-of-26-a-deep-dive-into-the-longines-heritage-workshop",
+      "image": "https://hodinkee.imgix.net/uploads/articles/021ab573-761c-4dcb-84ad-645cb7ee9e47/Longines-Heritage.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Stepping inside the crown jewel of Longines headquarters in Saint-Imier, where a small team of watchmakers and jewelers works amid a treasure trove of historic watch parts.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-25T18:00:00.000Z",
+      "score_quality": 84,
+      "score_notif": 24,
+      "cluster": "20261225-6d7170dca636",
+      "cluster_main": true
+    },
     {
       "title": "Editors' Picks: Our Favorite \"Money Is No Object\" Watches of 2026",
       "url": "https://teddybaldassarre.com/blogs/watches/money-is-no-object-2026",
@@ -1453,21 +1468,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261222-285ff77d5f8b",
-      "cluster_main": true
-    },
-    {
-      "title": "Year In Review: The #19 Story of '26: The Longines Hydroconquest 39mm",
-      "url": "https://www.hodinkee.com/articles/the-20-story-of-26-the-longines-hydroconquest-39mm",
-      "image": "https://hodinkee.imgix.net/uploads/articles/a1f54f55-7645-41bc-b572-fa4d3673f848/Longines-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The latest evolution of the Hydroconquest leans into strong enthusiast appeal and value.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T14:00:00.000Z",
-      "score_quality": 37,
-      "score_notif": 16,
-      "cluster": "20261222-dfb6bd266156",
       "cluster_main": true
     },
     {
