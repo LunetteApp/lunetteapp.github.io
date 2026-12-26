@@ -1,6 +1,6 @@
 {
-  "content_hash": "15a07719d4effd92bd4decc04298cec86ccfb06a6ec7f69e5e33f010c044d570",
-  "last_updated": "2026-12-26T11:46:24.471Z",
+  "content_hash": "95c26eae4723406799068bcf1c58e5cd2a7e547537df9a87a09a942e3b80cb83",
+  "last_updated": "2026-12-26T13:46:51.431Z",
   "premium": {
     "links": []
   },
@@ -57,9 +57,9 @@
     {
       "source_name": "Deployant",
       "lang": "en",
-      "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-25T01:30:00.000Z"
+      "estimated_articles_per_day": 1.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-26T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -141,8 +141,8 @@
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1.2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T10:53:56.000Z"
     },
     {
@@ -175,6 +175,31 @@
     }
   ],
   "items": [
+    {
+      "title": "New: Blancpain Villeret Traditional Chinese Calendar 2027, Year of the Fire Goat",
+      "url": "https://deployant.com/blancpain-villeret-traditional-chinese-calendar-2027-fire-goat/?utm_source=rss&utm_medium=rss&utm_campaign=blancpain-villeret-traditional-chinese-calendar-2027-fire-goat",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/blancpain-villeret-traditional-chinese-calendar-2027-fire-goat-hero-front-deployant.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Blancpain Villeret Traditional Chinese Calendar 2027 (Ref. 0888-3446B-55B): 45.2 mm platinum case, 7-day Calibre 3638, 50 pieces, CHF 81,000. The post New: Bl...",
+      "categories": [
+        "Announcements",
+        "News",
+        "Watches",
+        "blancpain",
+        "chinese calendar",
+        "grand complication",
+        "limited edition",
+        "platinum",
+        "Villeret"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-26T13:30:00.000Z",
+      "score_quality": 76,
+      "score_notif": 34,
+      "cluster": "20261218-1f7be7e8efaa",
+      "cluster_main": true
+    },
     {
       "title": "200 Jahre Moritz Grossmann: Von Glashütte bis zur Jade",
       "url": "https://www.uhrenkosmos.com/200-jahre-moritz-grossmann-uhrenmanufaktur/",
@@ -1859,7 +1884,7 @@
       "score_quality": 64,
       "score_notif": 34,
       "cluster": "20261218-1f7be7e8efaa",
-      "cluster_main": true
+      "cluster_main": false
     },
     {
       "title": "ブライトリング「アベンジャー」に、伝統のエンブレムが復活したカプセルコレクションが登場",
@@ -2447,24 +2472,6 @@
       "score_quality": 50,
       "score_notif": 24,
       "cluster": "20261218-62f0822d3f99",
-      "cluster_main": true
-    },
-    {
-      "title": "Insider: Renaud Tixier Monday Organica Burgundy—A Seven-Piece Rose Gold Watch With a Dial You Can Get Lost In",
-      "url": "https://www.watchcollectinglifestyle.com/home/renaud-tixier-monday-organica-burgundy-hands-on-review",
-      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1797614694598-2A92IQH5GCLII0HR82KM/Renaud+Tixier+Monday+Organica+Burgundy.jpg?format=1500w",
-      "peek_preview": "Renaud Tixier closes its Monday Organica trilogy with a dial that rewards the patient eye. The Burgundy joins the Blue and the Black as the third and final expression, each limited to seven pieces, and it is the warmest...",
-      "categories": [
-        "Renaud Tixier",
-        "Other Brands"
-      ],
-      "source_name": "Watch Collecting Lifestyle",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-18T17:58:54.000Z",
-      "score_quality": 77,
-      "score_notif": 34,
-      "cluster": "20261218-0806a9422657",
       "cluster_main": true
     }
   ]
