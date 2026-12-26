@@ -1,6 +1,6 @@
 {
-  "content_hash": "91beb81d4222e9f4664f91990609faf9a6ceb11728cfe95b14f531fad390a484",
-  "last_updated": "2026-12-26T15:46:51.855Z",
+  "content_hash": "b9dc505a17f2b5d6f609385a3cc786610488d9c18e63f226f121a22f0fe6cef9",
+  "last_updated": "2026-12-26T16:46:40.828Z",
   "premium": {
     "links": []
   },
@@ -16,7 +16,7 @@
       "source_name": "Worn & Wound",
       "lang": "en",
       "estimated_articles_per_day": 1.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T15:00:25.000Z"
     },
     {
@@ -30,7 +30,7 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T15:00:39.000Z"
     },
     {
@@ -86,8 +86,8 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-25T16:22:58.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-26T15:50:30.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -100,13 +100,13 @@
       "source_name": "Watch Insanity",
       "lang": "it",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T15:14:34.000Z"
     },
     {
       "source_name": "Orologi di Classe",
       "lang": "it",
-      "estimated_articles_per_day": 0.4,
+      "estimated_articles_per_day": 0.3,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-23T20:05:14.000Z"
     },
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Weekend Reads: A Christmas Morning on the Wrist, 2026 in Review, and Artisans de Genève’s Warm Burgundy Daytona",
+      "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-26",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1774702794192-LS3ATJJL6124AKU9OF9O/Weekend+Reads+WatchCollectingLifestyle.webp?format=1500w",
+      "peek_preview": "Each week at WCL delivers editorial coverage across the spectrum of serious watch collecting—from industry analysis and new-release evaluations to hands-on reviews and first-person experiences. Weekend Reads curates the...",
+      "categories": [
+        "Weekend Reads"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-26T15:50:30.000Z",
+      "score_quality": 22,
+      "score_notif": 10,
+      "cluster": "20261226-90d6a78b2e2d",
+      "cluster_main": true
+    },
     {
       "title": "La gabbia del tempo: F.P.Journe e il tourbillon",
       "url": "https://www.watchinsanity.it/fp-journe-tourbillon-1983-souverain-vertical/",
@@ -2437,6 +2454,23 @@
       "score_quality": 42,
       "score_notif": 34,
       "cluster": "20261219-1a301a7543b7",
+      "cluster_main": true
+    },
+    {
+      "title": "Casio G-Shock GDG-B100 : la nouvelle Mudman vise les sportifs",
+      "url": "https://www.lecalibre.com/g-shock-mudman-gdg-b100/?utm_source=rss&utm_medium=rss&utm_campaign=g-shock-mudman-gdg-b100",
+      "image": "https://www.lecalibre.com/wp-content/uploads/2026/12/gdg-b100-avis.jpg",
+      "peek_preview": "On ne présente plus la Mudman de chez G-Shock, l’aventurière conçue pour la boue et les terrains hostiles, gravée d’une taupe sur le fond de boîte. Casio lui offre une mise à jour bienvenue et plutôt complète, avec la G...",
+      "categories": [
+        "Actualité des montres"
+      ],
+      "source_name": "Le Calibre",
+      "lang": "fr",
+      "featured": false,
+      "published_at": "2026-12-19T10:17:27.000Z",
+      "score_quality": 52,
+      "score_notif": 34,
+      "cluster": "20261219-02ea09946a80",
       "cluster_main": true
     }
   ]
