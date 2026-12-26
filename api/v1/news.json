@@ -1,6 +1,6 @@
 {
-  "content_hash": "f2d4e95ce9af81e76ef5f7fd72c18d3ef74a6044803c04ddbde5874a1481776f",
-  "last_updated": "2026-12-26T18:46:56.009Z",
+  "content_hash": "8a8d944e7e3d077e8cc1e5cebf9f8e1e3ebd02eb65316f983315769161369d85",
+  "last_updated": "2026-12-26T19:47:08.213Z",
   "premium": {
     "links": []
   },
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -169,12 +169,29 @@
     {
       "source_name": "GMT Korea",
       "lang": "ko",
-      "estimated_articles_per_day": 0.1,
+      "estimated_articles_per_day": 0.2,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-26T18:15:47.000Z"
+      "latest_article_at": "2026-12-26T18:58:31.000Z"
     }
   ],
   "items": [
+    {
+      "title": "[인터뷰] 일본의 시계 컬렉터 이케다 다케시와의 제브뎃 레제피 시계 관련 인터뷰",
+      "url": "https://www.gmtkoreaseoul.com/post/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EC%9D%BC%EB%B3%B8%EC%9D%98-%EC%8B%9C%EA%B3%84-%EC%BB%AC%EB%A0%89%ED%84%B0-%EC%9D%B4%EC%BC%80%EB%8B%A4-%EB%8B%A4%EC%BC%80%EC%8B%9C%EC%99%80%EC%9D%98-%EC%A0%9C%EB%B8%8C%EB%8E%83-%EB%A0%88%EC%A0%9C%ED%94%BC-%EC%8B%9C%EA%B3%84-%EA%B4%80%EB%A0%A8-%EC%9D%B8%ED%84%B0%EB%B7%B0",
+      "image": "https://static.wixstatic.com/media/bd93d4_8f311a062dd6430e928a667d2973c087~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+      "peek_preview": "현재 인기 있는 제품을 두고 사람들과 대화를 나누려면 시장의 흐름을 부지런히 살피면 되지만, 한 사람의 재능을 일찌감치 알아보고 그가 나아갈 방향을 가늠해 투자로까지 이어가는 것은 다른 영역의 일이다. 이런 일을 해내는 이들은 대개 예민한 감수성과 강단 있는 대담함을 함께 지녔고, 남들이 미처 발견하지 못한 가치를 알아보는 심미안을 갖추고 있다. 가 오사카에서 발견한 오랜 수집가, 이케다...",
+      "categories": [
+        "COLUMN"
+      ],
+      "source_name": "GMT Korea",
+      "lang": "ko",
+      "featured": false,
+      "published_at": "2026-12-26T18:58:31.000Z",
+      "score_quality": 58,
+      "score_notif": 26,
+      "cluster": "20261226-016a1a2eb16a",
+      "cluster_main": true
+    },
     {
       "title": "[English] Interview with Anil Menon, Dean of the Crummer Graduate School of Business at Rollins College",
       "url": "https://www.gmtkoreaseoul.com/post/english-interview-with-anil-menon-dean-of-the-crummer-graduate-school-of-business-at-rollins-coll",
@@ -2453,24 +2470,6 @@
       "score_quality": 76,
       "score_notif": 34,
       "cluster": "20261219-ab9d0e95064f",
-      "cluster_main": true
-    },
-    {
-      "title": "Chanel shows how it can do diamonds two ways",
-      "url": "https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
-      "peek_preview": "There is more than one way to do diamonds on a watch and here Chanel is proving it can do it all with high horology underpinning it all. The post Chanel shows how it can do diamonds two ways appeared first on Time+Tide...",
-      "categories": [
-        "Hands On",
-        "Video"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-19T12:00:01.000Z",
-      "score_quality": 42,
-      "score_notif": 34,
-      "cluster": "20261219-1a301a7543b7",
       "cluster_main": true
     }
   ]
