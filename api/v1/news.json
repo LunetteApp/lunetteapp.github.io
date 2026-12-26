@@ -1,6 +1,6 @@
 {
-  "content_hash": "cbfd8dd82d9d50aae64d1f9b0df8d68a033723d779b4452780f0fb5763c432b7",
-  "last_updated": "2026-12-26T03:46:44.197Z",
+  "content_hash": "15a38784d49c1311917a7d168a1a3ad9c22cfef9dec1569e9ca4d9a79d4939e0",
+  "last_updated": "2026-12-26T06:46:26.411Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-25T10:00:22.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-26T06:00:26.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -163,18 +163,36 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T03:00:28.000Z"
     },
     {
       "source_name": "GMT Korea",
       "lang": "ko",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T02:48:08.000Z"
     }
   ],
   "items": [
+    {
+      "title": "The Watch And The Wearer: The GI’s Cigarette-Ration Patek",
+      "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-the-gis-cigarette-ration-patek/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-12.57.38-pm.jpg",
+      "peek_preview": "Most Patek Philippe stories are about the people who could afford one. Today’s story is about a young American soldier who couldn’t but found a way to acquire one anyway. His currency was a suitcase full of cigarettes....",
+      "categories": [
+        "People",
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-26T06:00:26.000Z",
+      "score_quality": 73,
+      "score_notif": 27,
+      "cluster": "20261226-b29f270c5e25",
+      "cluster_main": true
+    },
     {
       "title": "コルムCEOが振り返る2026年。全面刷新された「アドミラル」などについて語る",
       "url": "https://www.webchronos.net/news/184647/",
@@ -1495,24 +1513,6 @@
       "score_quality": 28,
       "score_notif": 17,
       "cluster": "20261222-5b6e4e3e834d",
-      "cluster_main": true
-    },
-    {
-      "title": "Photo Report: Watch Spotting At The Recent Fratello × Omega Event",
-      "url": "https://www.fratellowatches.com/photo-report-recent-fratello-x-omega-event/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/OMEGA-%C3%97-Fratello-Off-catalog-62.jpg",
-      "peek_preview": "Last week, we hosted our Fratello × Omega event in Amsterdam, giving guests the chance to see and handle several off-catalog Speedmaster models, as well as a platinum Constellation Observatory with a special dial and ca...",
-      "categories": [
-        "Events & Auctions",
-        "Speedy Tuesday"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T14:00:47.000Z",
-      "score_quality": 64,
-      "score_notif": 34,
-      "cluster": "20261222-fb3e11435585",
       "cluster_main": true
     },
     {
