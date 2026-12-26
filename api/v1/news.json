@@ -1,6 +1,6 @@
 {
-  "content_hash": "b9dc505a17f2b5d6f609385a3cc786610488d9c18e63f226f121a22f0fe6cef9",
-  "last_updated": "2026-12-26T16:46:40.828Z",
+  "content_hash": "f2d4e95ce9af81e76ef5f7fd72c18d3ef74a6044803c04ddbde5874a1481776f",
+  "last_updated": "2026-12-26T18:46:56.009Z",
   "premium": {
     "links": []
   },
@@ -15,7 +15,7 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.5,
+      "estimated_articles_per_day": 1.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T15:00:25.000Z"
     },
@@ -64,9 +64,9 @@
     {
       "source_name": "HODINKEE",
       "lang": "en",
-      "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-26T14:00:00.000Z"
+      "estimated_articles_per_day": 2.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-26T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -78,7 +78,7 @@
     {
       "source_name": "Time+Tide",
       "lang": "en",
-      "estimated_articles_per_day": 2.2,
+      "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T14:30:35.000Z"
     },
@@ -86,7 +86,7 @@
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-26T15:50:30.000Z"
     },
     {
@@ -170,11 +170,43 @@
       "source_name": "GMT Korea",
       "lang": "ko",
       "estimated_articles_per_day": 0.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-26T02:48:08.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-26T18:15:47.000Z"
     }
   ],
   "items": [
+    {
+      "title": "[English] Interview with Anil Menon, Dean of the Crummer Graduate School of Business at Rollins College",
+      "url": "https://www.gmtkoreaseoul.com/post/english-interview-with-anil-menon-dean-of-the-crummer-graduate-school-of-business-at-rollins-coll",
+      "image": "https://static.wixstatic.com/media/bd93d4_d04f642d17b84adb91d3a5404ead3714~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+      "peek_preview": "Discovering the joy of intellectual exploration in timepieces that embody human ingenuity. Anil Menon reflects on the deeper meaning of watch collecting. Celebrity endorsements, the prestige of a brand, and the notion t...",
+      "categories": [
+        "COLUMN"
+      ],
+      "source_name": "GMT Korea",
+      "lang": "ko",
+      "featured": false,
+      "published_at": "2026-12-26T18:15:47.000Z",
+      "score_quality": 63,
+      "score_notif": 23,
+      "cluster": "20261226-c020dd5e497b",
+      "cluster_main": false
+    },
+    {
+      "title": "Year In Review: The #10 Story of '26: A Visit to Philippe Dufour's Workshop, Thirteen Years Since Our Last",
+      "url": "https://www.hodinkee.com/articles/the-10-story-of-26-a-visit-to-philippe-dufours-workshop-thirteen-years-since-our-last",
+      "image": "https://hodinkee.imgix.net/uploads/articles/f9084fc4-675d-4c51-9183-4dce2994d05b/Dufours-Workshop.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "It's been 59 years since Dufour finished his school watch, and he's still going strong.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-26T18:00:00.000Z",
+      "score_quality": 74,
+      "score_notif": 27,
+      "cluster": "20261226-7bd64a8ed317",
+      "cluster_main": true
+    },
     {
       "title": "Weekend Reads: A Christmas Morning on the Wrist, 2026 in Review, and Artisans de Genève’s Warm Burgundy Daytona",
       "url": "https://www.watchcollectinglifestyle.com/home/weekend-reads/2026-12-26",
@@ -1226,21 +1258,6 @@
       "score_quality": 33,
       "score_notif": 22,
       "cluster": "20261223-445294182bd5",
-      "cluster_main": true
-    },
-    {
-      "title": "Year In Review: The #17 Story of '26: A Truly Wild Tudor Collector Meet Up In Geneva",
-      "url": "https://www.hodinkee.com/articles/the-17-story-of-26-a-truly-wild-tudor-collector-meet-up-in-geneva",
-      "image": "https://hodinkee.imgix.net/uploads/articles/0eeea97f-f151-4810-973b-168ac2796e38/Tudor-Geneva-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Some of the rarest and most special vintage watches from Tudor's past were recently brought together for an incredible event in Geneva.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-23T14:00:00.000Z",
-      "score_quality": 44,
-      "score_notif": 18,
-      "cluster": "20261223-8997c7784247",
       "cluster_main": true
     },
     {
@@ -2454,23 +2471,6 @@
       "score_quality": 42,
       "score_notif": 34,
       "cluster": "20261219-1a301a7543b7",
-      "cluster_main": true
-    },
-    {
-      "title": "Casio G-Shock GDG-B100 : la nouvelle Mudman vise les sportifs",
-      "url": "https://www.lecalibre.com/g-shock-mudman-gdg-b100/?utm_source=rss&utm_medium=rss&utm_campaign=g-shock-mudman-gdg-b100",
-      "image": "https://www.lecalibre.com/wp-content/uploads/2026/12/gdg-b100-avis.jpg",
-      "peek_preview": "On ne présente plus la Mudman de chez G-Shock, l’aventurière conçue pour la boue et les terrains hostiles, gravée d’une taupe sur le fond de boîte. Casio lui offre une mise à jour bienvenue et plutôt complète, avec la G...",
-      "categories": [
-        "Actualité des montres"
-      ],
-      "source_name": "Le Calibre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-19T10:17:27.000Z",
-      "score_quality": 52,
-      "score_notif": 34,
-      "cluster": "20261219-02ea09946a80",
       "cluster_main": true
     }
   ]
