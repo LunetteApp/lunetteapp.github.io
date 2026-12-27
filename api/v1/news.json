@@ -1,6 +1,6 @@
 {
-  "content_hash": "3740cfeb617d77663cd485c7f2a856462452e42e82f3163d10d2becc8d13f4fc",
-  "last_updated": "2026-12-27T12:46:26.723Z",
+  "content_hash": "d548f09c872469f24531bd9da681f581e1adaed57d55b25daa9b7a7cf3098d9d",
+  "last_updated": "2026-12-27T13:46:34.794Z",
   "premium": {
     "links": []
   },
@@ -57,9 +57,9 @@
     {
       "source_name": "Deployant",
       "lang": "en",
-      "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-26T13:30:00.000Z"
+      "estimated_articles_per_day": 1.1,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-27T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T12:01:41.000Z"
     },
     {
@@ -175,6 +175,29 @@
     }
   ],
   "items": [
+    {
+      "title": "Five Watches That Got the Details Right | Deployant",
+      "url": "https://deployant.com/five-watches-that-got-the-details-right/?utm_source=rss&utm_medium=rss&utm_campaign=five-watches-that-got-the-details-right",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/greubelforsey-nanofoudroyante-wrist.jpg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Some watches stand out for their complications or finishing. These five caught Peter Chong's attention for particular details in their mechanical construction...",
+      "categories": [
+        "Opinion",
+        "Watches",
+        "breva",
+        "gerald charles",
+        "greubel forsey",
+        "nouvelle chronometrie",
+        "renaud tixier"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-27T13:30:00.000Z",
+      "score_quality": 46,
+      "score_notif": 23,
+      "cluster": "20261227-3903e70590c2",
+      "cluster_main": true
+    },
     {
       "title": "Why do we still need tool watches?",
       "url": "https://timeandtidewatches.com/why-do-we-still-need-tool-watches-video/",
@@ -2443,34 +2466,6 @@
       "score_quality": 55,
       "score_notif": 25,
       "cluster": "20261219-139a48adfd52",
-      "cluster_main": true
-    },
-    {
-      "title": "Richard Mille RM 63-01 Automatic Dizzy Hands: Carbon TPT® B.4 Editions in Titanium and Red Gold",
-      "url": "https://deployant.com/new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4/?utm_source=rss&utm_medium=rss&utm_campaign=new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/richard-mille-rm-63-01-dizzy-hands-red-gold-hero-deployant.jpg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Richard Mille revisits its most poetic mechanical complication with two new limited editions of the RM 63-01 Automatic Dizzy Hands, capped at 50 pieces each i...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "10 Days GMT Automatic Oro Rosso",
-        "AOPA. Limited Edition",
-        "cartier skeleton",
-        "Double Balancier in 5N red gold",
-        "limited edition",
-        "red gold",
-        "Richard Mille",
-        "super titanium",
-        "titanium"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-19T13:30:00.000Z",
-      "score_quality": 71,
-      "score_notif": 31,
-      "cluster": "20261210-e734395aa8cf",
       "cluster_main": true
     }
   ]
