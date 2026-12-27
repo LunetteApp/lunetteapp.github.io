@@ -1,6 +1,6 @@
 {
-  "content_hash": "d548f09c872469f24531bd9da681f581e1adaed57d55b25daa9b7a7cf3098d9d",
-  "last_updated": "2026-12-27T13:46:34.794Z",
+  "content_hash": "1aced9bcc8d07ce0e9be85315c792d08ed84e9a368df9c0ed9a604bfebf34766",
+  "last_updated": "2026-12-27T14:51:58.702Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.3,
+      "estimated_articles_per_day": 3.2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T10:00:05.000Z"
     },
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 2.8,
+      "estimated_articles_per_day": 2.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T10:30:17.000Z"
     },
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-26T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-27T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The #9 Story of '26: Volume 17 Feature — Panerai, The Art of Less",
+      "url": "https://www.hodinkee.com/articles/the-9-story-of-26-volume-17-feature-panerai-the-art-of-less",
+      "image": "https://hodinkee.imgix.net/uploads/articles/94d62b3f-1db9-47de-a0b4-cf5041c2ed07/Panerai-Feature.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "On Panerai, Italian industrial design, and the strange perfection of an object stripped to its essentials.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-27T14:00:00.000Z",
+      "score_quality": 68,
+      "score_notif": 24,
+      "cluster": "20261227-ea51df9896d1",
+      "cluster_main": true
+    },
     {
       "title": "Five Watches That Got the Details Right | Deployant",
       "url": "https://deployant.com/five-watches-that-got-the-details-right/?utm_source=rss&utm_medium=rss&utm_campaign=five-watches-that-got-the-details-right",
@@ -2451,21 +2466,6 @@
       "score_quality": 27,
       "score_notif": 15,
       "cluster": "20261219-ef31754ecd4c",
-      "cluster_main": true
-    },
-    {
-      "title": "Uh oh, rich people like watches (again)",
-      "url": "https://www.unpolishedwatches.com/p/uh-oh-rich-people-like-watches-again",
-      "image": "https://substackcdn.com/image/fetch/$s_!4IL7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6a93487-b391-4e25-83cb-ba279b3c445e_640x625.jpeg",
-      "peek_preview": "2026 in watches: Henry Graves Jr., the Calibre 89, and why this year looks a lot like 1933.",
-      "categories": [],
-      "source_name": "Unpolished Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-19T14:24:13.000Z",
-      "score_quality": 55,
-      "score_notif": 25,
-      "cluster": "20261219-139a48adfd52",
       "cluster_main": true
     }
   ]
