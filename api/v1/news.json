@@ -1,6 +1,6 @@
 {
-  "content_hash": "09abbb857015b96b222fa8189af443865a4b5fc33892c197fe4146acca8451f5",
-  "last_updated": "2026-12-27T15:46:55.294Z",
+  "content_hash": "90081f366e2ae712aab6272976b52d6590acfe53e3497ba3230c9c46f3d68ce0",
+  "last_updated": "2026-12-27T18:46:33.929Z",
   "premium": {
     "links": []
   },
@@ -29,7 +29,7 @@
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
-      "estimated_articles_per_day": 2.1,
+      "estimated_articles_per_day": 2,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T08:01:30.000Z"
     },
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-27T14:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-27T18:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T14:30:02.000Z"
     },
     {
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-27T15:27:50.000Z"
     },
     {
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The #8 Story of '26: Making A Tudor — A Behind-The-Scenes Look, From Raw Material To Finished Product [Video]",
+      "url": "https://www.hodinkee.com/articles/the-8-story-of-26-making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-vide",
+      "image": "https://hodinkee.imgix.net/uploads/articles/998a7cb4-8b2f-47a8-9147-020ccc6f7b7c/Making-Tudor.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "In this video, we spend multiple days inside Tudor's Swiss manufacturing network, watching the case, dial, and movement of a single watch come together.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-27T18:00:00.000Z",
+      "score_quality": 78,
+      "score_notif": 31,
+      "cluster": "20261227-1b7a53608ecf",
+      "cluster_main": true
+    },
     {
       "title": "Panerai und Sylvester Stallone: Dieser Zufall hatte ein Drehbuch",
       "url": "https://www.uhrenkosmos.com/panerai-und-sylvester-stallone-kein-zufall/",
@@ -1378,21 +1393,6 @@
       "score_quality": 28,
       "score_notif": 14,
       "cluster": "20261223-d775ec6544e1",
-      "cluster_main": true
-    },
-    {
-      "title": "Year In Review: The #16 Story of '26: The Sylvain Pinaud Tourbillon",
-      "url": "https://www.hodinkee.com/articles/the-16-story-of-26-hands-on-with-the-sylvain-pinaud-tourbillon",
-      "image": "https://hodinkee.imgix.net/uploads/articles/22834906-8290-4b21-af09-1a5738210170/HO-Sylvain.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The independent watchmaker combines the design language of the Origine with a 30-second tourbillon and zero-reset system for a limited run of watches.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-23T18:00:00.000Z",
-      "score_quality": 57,
-      "score_notif": 22,
-      "cluster": "20261223-de0a04b84a4a",
       "cluster_main": true
     },
     {
