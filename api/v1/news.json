@@ -1,6 +1,6 @@
 {
-  "content_hash": "6947bfe9f51670aa29b7989e11b2e5132658987a9d27edf98066bebb2217f8e1",
-  "last_updated": "2026-12-28T12:47:43.486Z",
+  "content_hash": "081e15fd37c4d4b1453e9b9bb1c2194520981661dab7c5dc07c401ce8c5c3726",
+  "last_updated": "2026-12-28T14:47:13.571Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-28T12:00:25.000Z"
     },
     {
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-27T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-27T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T14:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,15 +79,15 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T07:00:58.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T14:30:49.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-26T15:50:30.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T14:09:59.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T06:56:37.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T14:46:24.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,100 @@
     }
   ],
   "items": [
+    {
+      "title": "Löbner Zeitmessung: 432,7 km/h und der Zeitzeuge aus Berlin",
+      "url": "https://www.uhrenkosmos.com/loebner-zeitmessung-zeitnehmer-der-weltrekorde/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Auto-Union-Stromlinienwagen-Startnummer-31-Avus-1937.jpg",
+      "peek_preview": "Raketenwagen, Silberpfeile, Kompressor-BMW: Bei den spektakulärsten Rekordfahrten der Zwischenkriegszeit lief die Löbner Zeitmessung mit. Gelernt hatte das Berliner Haus sein Handwerk beim Militär.",
+      "categories": [
+        "Historie",
+        "Franz Ludwig Löbner",
+        "Fritz von Opel",
+        "Johannes Fritz",
+        "Löbner Berlin",
+        "Opel RAK",
+        "Stoppuhr",
+        "Tertienzähler"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-28T14:46:24.000Z",
+      "score_quality": 66,
+      "score_notif": 24,
+      "cluster": "20261228-15611df7f9df",
+      "cluster_main": true
+    },
+    {
+      "title": "The 3 watches Andrew wore most in 2026 are…",
+      "url": "https://timeandtidewatches.com/andrews-most-worn-watches-2026/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-andrew-mc-top-wears-2026-2.webp",
+      "peek_preview": "Andrew McUtchen shares his three most-worn watches of 2026, from titanium sports watches by Tudor and Rolex to a very special Furlan Marri The post The 3 watches Andrew wore most in 2026 are… appeared first on Time+Tide...",
+      "categories": [
+        "Lists"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T14:30:49.000Z",
+      "score_quality": 31,
+      "score_notif": 22,
+      "cluster": "20261228-f63394bfd250",
+      "cluster_main": true
+    },
+    {
+      "title": "Insider: Artime ART02 Titanium—Where the Case Becomes the Movement",
+      "url": "https://www.watchcollectinglifestyle.com/home/artime-art02-titanium-remontoir-watch",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1798465404976-PH9ILZPYT7QB9YU0TMRC/Artime+ART02+Titanium.jpg?format=1500w",
+      "peek_preview": "When we covered Artime’s first creation, the ART01 Tourbillon in 5N rose gold, it was clear this young independent had no interest in conventional architecture. With the ART02 Titanium, the brand from Les Brenets trades...",
+      "categories": [
+        "Artime",
+        "Other Brands"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T14:09:59.000Z",
+      "score_quality": 71,
+      "score_notif": 63,
+      "cluster": "20261228-f4bddbf3508a",
+      "cluster_main": true
+    },
+    {
+      "title": "Year In Review: The #7 Story of '26: Talking Watches With Pusha T – On Rolex, Rap, And The Luxury Of Time",
+      "url": "https://www.hodinkee.com/articles/the-7-story-of-26-talking-watches-with-pusha-t-on-rolex-rap-and-the-luxury-of-time",
+      "image": "https://hodinkee.imgix.net/uploads/articles/69e164f1-6d4d-4a25-89f2-f40b903e2d73/TW-Pusha-T.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "The Clipse rapper has spent more than two decades putting watches into his lyrics. Now he sits down to explain the factory-set Rolexes, hard-earned grails, and collecting rules behind the references.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T14:00:00.000Z",
+      "score_quality": 60,
+      "score_notif": 26,
+      "cluster": "20261228-7c3d33ff63a6",
+      "cluster_main": true
+    },
+    {
+      "title": "Seiko Astron GPS Solar “Starry Sky” 2027 Limited Editions",
+      "url": "https://deployant.com/seiko-astron-starry-sky-2027-limited-editions/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-astron-starry-sky-2027-limited-editions",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/Key-Visual-for-deployant.jpeg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Seiko's Astron GPS Solar \"Starry Sky\" 2027 limited editions pair dark brown glittering dials with black titanium cases. The HAB013 uses Caliber 5X83, while th...",
+      "categories": [
+        "Announcements",
+        "News",
+        "Watches",
+        "seiko astron"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T13:30:00.000Z",
+      "score_quality": 60,
+      "score_notif": 65,
+      "cluster": "20261228-d265f67ae5ad",
+      "cluster_main": false
+    },
     {
       "title": "Omega Adds Two Bronze Gold Bracelets To The Seamaster 300 And Speedmaster Chronoscope Collections",
       "url": "https://www.fratellowatches.com/omega-adds-two-bronze-gold-bracelets-to-the-seamaster-300-and-speedmaster-chronoscope-collections/",
@@ -1321,21 +1415,6 @@
       "cluster_main": true
     },
     {
-      "title": "Year In Review: The #15 Story of '26: La Pierrette – Where The Jewels In Watch Movements Are Made",
-      "url": "https://www.hodinkee.com/articles/the-15-story-of-26-la-pierrette-where-the-jewels-in-watch-movements-are-made",
-      "image": "https://hodinkee.imgix.net/uploads/articles/fe2143da-0eb6-4b47-8d6a-5074f4fe20f9/La-Pierrette-Where-The-Jewels-In-Watch-Movements-Are-Made.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "Inside the Le Brassus manufacture, where 60 million jewels are made each year for Rolex, Patek Philippe, and more.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-24T14:00:00.000Z",
-      "score_quality": 72,
-      "score_notif": 24,
-      "cluster": "20261224-0d7675b86d3c",
-      "cluster_main": true
-    },
-    {
       "title": "Arnold & Son Perpetual Moon Year of the Goat: 2027",
       "url": "https://deployant.com/arnold-son-perpetual-moon-year-of-the-goat-2027/?utm_source=rss&utm_medium=rss&utm_campaign=arnold-son-perpetual-moon-year-of-the-goat-2027",
       "image": "https://deployant.com/wp-content/uploads/2026/12/AS-PM-41.5-RG-Year-of-the-Goat_3-4-for-deployant.jpeg",
@@ -2347,24 +2426,6 @@
       "cluster_main": true
     },
     {
-      "title": "7 of the best watches under US$1,000 launched in 2026",
-      "url": "https://timeandtidewatches.com/7-of-the-best-2026-watches-under-1000-lists/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/LOOKING-BACK_-THE-ZENITH-X-TIMETIDE-SURFER-TRILOGY-10.jpg",
-      "peek_preview": "Zach, I don’t have a massive budget. What were some of the best watches under $1,000 that were launched in 2026? The post 7 of the best watches under US$1,000 launched in 2026 appeared first on Time+Tide Watches.",
-      "categories": [
-        "Lists",
-        "Video"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-21T12:01:36.000Z",
-      "score_quality": 31,
-      "score_notif": 23,
-      "cluster": "20261221-24ee1985ab05",
-      "cluster_main": true
-    },
-    {
       "title": "Parmigiani Fleurier Celebrates Founder With L’Ondine Minute Repeater Pocket Watch",
       "url": "https://www.atimelyperspective.com/parmigiani-fleurier-celebrates-founder-with-londine-minute-repeater-pocket-watch/",
       "image": "https://www.atimelyperspective.com/wp-content/uploads/Parmigaini-Fleurier-LOndine-01-682x1024.webp",
@@ -2414,74 +2475,6 @@
       "score_quality": 78,
       "score_notif": 34,
       "cluster": "20261221-aeab564e659a",
-      "cluster_main": true
-    },
-    {
-      "title": "Actually Affordable: Praesidus Montar Ana-Digi Tool Watch",
-      "url": "https://www.ablogtowatch.com/actually-affordable-praesidus-montar-ana-digi-tool-watch/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Praesidus-Ana-Digi-Tool-Watch-13-768x346.jpg",
-      "peek_preview": "For the most part, Praesidus focuses on producing vintage-style watches that celebrate various aspects of military heritage. That said, among the brand’s most unexpected releases for 2026 is the Montar collection, which...",
-      "categories": [
-        "Featured Articles",
-        "Actually Affordable",
-        "Military Watches",
-        "Quartz Watches",
-        "Watch Releases 2026",
-        "Watch Reviews Under $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-21T08:01:49.000Z",
-      "score_quality": 58,
-      "score_notif": 34,
-      "cluster": "20261221-e250142be380",
-      "cluster_main": true
-    },
-    {
-      "title": "Best of 2026: Value Propositions Below US$10,000",
-      "url": "https://watchesbysjx.com/2026/12/best-of-2026-value-propositions.html",
-      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-Affordable-3x2-header-300x200.jpg",
-      "peek_preview": "This year’s affordable watches were more imaginative than ever, though the number of standouts was limited. The most compelling value buys combined unusual displays and distinctive cases with the quality made possible b...",
-      "categories": [
-        "Opinions",
-        "Albishorn",
-        "Editorials",
-        "Louis Erard",
-        "Seiko",
-        "Tudor",
-        "Vianney Halter",
-        "Year in review"
-      ],
-      "source_name": "SJX Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-21T01:00:15.000Z",
-      "score_quality": 64,
-      "score_notif": 26,
-      "cluster": "20261221-b3cfa98bf169",
-      "cluster_main": true
-    },
-    {
-      "title": "Tissot PRX Automatic Chronograph Blau: A Touch of Paris",
-      "url": "https://www.uhrenkosmos.com/tissot-prx-automatic-chronograph-blau/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Tissot-PRX-Chronograph-Zifferblatt-mit-French-Touch-Opener.jpg",
-      "peek_preview": "Tissot PRX Automatic Chronograph Blau: Das Waffelmuster trägt jetzt einen blauen Farbverlauf. Darunter bleibt mit Valjoux-Kaliber und 42 mm Stahl alles beim Alten. Wo die Stärken liegen und wo es etwas dick kommt.",
-      "categories": [
-        "Chronographen",
-        "Luxus-Sportuhren",
-        "Tissot",
-        "Automatik Chronograph",
-        "Tissot PRX",
-        "Tissot PRX Chronograph"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-20T09:40:35.000Z",
-      "score_quality": 61,
-      "score_notif": 23,
-      "cluster": "20261220-79d586dd95ae",
       "cluster_main": true
     }
   ]
