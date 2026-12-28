@@ -137,7 +137,7 @@ function analysisFixture(t, fail) {
   fs.writeFileSync(path.join(root, ".news-candidates.json"), serializedNews(news));
   fs.writeFileSync(path.join(root, "api/v1/news.json"), serializedNews(publishableNews(news, history)));
   fs.writeFileSync(path.join(root, "data/article_history.json"), JSON.stringify(history));
-  const response = { scores: [[75, 65]], marketing: [], off_topic: [1], clusters: [] };
+  const response = { scores: [[0, 0], [75, 65]], marketing: [], off_topic: [1], clusters: [] };
   fs.writeFileSync(path.join(root, "provider-stub.js"), `
     require('./scripts/llm-provider').createLLMProvider = () => ({
       model: 'test-model',
@@ -145,9 +145,13 @@ function analysisFixture(t, fail) {
       totalSpend: () => ({ formatted: '$0', calls: 0, input: 0, output: 0 })
     });
   `);
-  // These fixtures exercise incremental runs, independent of the workflow's
-  // manual force-rescoring setting.
-  const fixtureEnv = { ...process.env, NEWS_FORCE_RESCORING: "false", NEWS_USAGE_PATH: path.join(root, "usage.json") };
+  // Both the unreviewed car and the new watch need scores in incremental mode.
+  const fixtureEnv = {
+    ...process.env,
+    NEWS_INCREMENTAL_ANALYSIS: "true",
+    NEWS_FORCE_RESCORING: "false",
+    NEWS_USAGE_PATH: path.join(root, "usage.json")
+  };
   const result = spawnSync(process.execPath, ["--require", "./provider-stub.js", "scripts/analyze-news.js"], { cwd: root, encoding: "utf8", env: fixtureEnv });
   assert.equal(result.status, fail ? 1 : 0, result.stdout + result.stderr);
   return {
