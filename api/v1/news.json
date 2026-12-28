@@ -1,6 +1,6 @@
 {
-  "content_hash": "d0c02b55af96400ee0c14c92cd45b08f924550b92fe1089943aabd4098bd0970",
-  "last_updated": "2026-12-28T00:46:33.462Z",
+  "content_hash": "851b16847431d70559a16427a2a9b5633311a0c5a07c3625b66da380a83e43ba",
+  "last_updated": "2026-12-28T01:46:31.626Z",
   "premium": {
     "links": []
   },
@@ -72,8 +72,8 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.9,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-23T13:56:03.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T01:00:25.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -163,7 +163,7 @@
       "source_name": "webChronos",
       "lang": "ja",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-28T00:00:56.000Z"
     },
     {
@@ -175,6 +175,25 @@
     }
   ],
   "items": [
+    {
+      "title": "Year in Review: Our Best Stories of 2026",
+      "url": "https://watchesbysjx.com/2026/12/year-in-review-best-stories-2026.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-header-v2-3-300x200.jpg",
+      "peek_preview": "Our 2026 coverage included original research, technical analysis, manufacture visits, and interviews with the people shaping the watch industry. Some of our best stories of the year challenged accepted narratives with n...",
+      "categories": [
+        "Opinions",
+        "Editorials",
+        "Year in review"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T01:00:25.000Z",
+      "score_quality": 52,
+      "score_notif": 22,
+      "cluster": "20261228-1e8bad180f10",
+      "cluster_main": true
+    },
     {
       "title": "ブライトリングが池袋エリア初のブティック「ブライトリング ブティック 西武池袋本店」をオープン",
       "url": "https://www.webchronos.net/news/184710/",
@@ -2445,30 +2464,6 @@
       "score_quality": 81,
       "score_notif": 34,
       "cluster": "20261219-7aa86a50f5b5",
-      "cluster_main": true
-    },
-    {
-      "title": "Unimatic Modello Cinque Super Slim: Schlank ist immer relativ",
-      "url": "https://www.uhrenkosmos.com/unimatic-modello-cinque-super-slim-in-36-mm/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/11/Unimatic-Modelle-in-Braun-und-Pink-Opener.jpg",
-      "peek_preview": "Italienisches Industriedesign, Schweizer Quarztechnik und zwei sehr unterschiedliche Farben: Die Unimatic Modello Cinque Super Slim setzt auf Klarheit. Ein Unikat für TimeForArt zeigt die künstlerische Seite der Marke.",
-      "categories": [
-        "Taucheruhren",
-        "Edelstahl 316L",
-        "limitierte Edition",
-        "Quarzuhr",
-        "Sportuhr",
-        "Uhrendesign",
-        "Unimatic Modello Cinque",
-        "Unimatic Modello Cinque Super Slim"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-19T17:09:09.000Z",
-      "score_quality": 60,
-      "score_notif": 34,
-      "cluster": "20261219-17d6fa03aea2",
       "cluster_main": true
     }
   ]
