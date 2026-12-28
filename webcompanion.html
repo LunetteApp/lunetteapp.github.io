@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10275B">
+    <meta name="theme-color" content="#101318">
+    <script src="theme.js"></script>
     <meta id="page-description" name="description" content="Connect this browser directly to Lunette Web Companion on your local network.">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="light dark">
     <meta name="robots" content="noindex, follow">
     <title>Connect to Lunette Web Companion</title>
     <link rel="icon" type="image/png" href="assets/icon.png">
@@ -13,20 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="style.css">
     <style>
-        :root {
-            color-scheme: dark;
-            --background: #10275B;
-            --surface: #1B3972;
-            --border: rgba(82, 115, 166, 0.72);
-            --accent: #E7EDF6;
-            --accent-soft: rgba(231, 237, 246, 0.12);
-            --text: #F8FAFD;
-            --secondary: #CED9E9;
-        }
-
-        * { box-sizing: border-box; }
-
         body {
             min-height: 100vh;
             margin: 0;
@@ -37,9 +26,9 @@
             font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
             color: var(--text);
             background:
-                radial-gradient(circle at 70% 15%, rgba(74, 134, 212, 0.28), transparent 36rem),
-                radial-gradient(circle at 15% 85%, rgba(27, 57, 114, 0.2), transparent 30rem),
-                var(--background);
+                radial-gradient(circle at 70% 15%, var(--accent-muted), transparent 36rem),
+                radial-gradient(circle at 15% 85%, var(--accent-muted), transparent 30rem),
+                var(--bg);
         }
 
         .shell {
@@ -66,10 +55,10 @@
         .card {
             padding: clamp(34px, 7vw, 58px);
             text-align: center;
-            background: rgba(27, 57, 114, 0.92);
+            background: var(--surface);
             border: 1px solid var(--border);
             border-radius: 28px;
-            box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
+            box-shadow: 0 28px 90px var(--shadow);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
         }
@@ -81,7 +70,7 @@
             display: grid;
             place-items: center;
             color: var(--accent);
-            background: var(--accent-soft);
+            background: var(--accent-muted);
             border: 1px solid var(--border);
             border-radius: 22px;
         }
@@ -106,7 +95,7 @@
         .message {
             min-height: 52px;
             margin: 18px auto 0;
-            color: var(--secondary);
+            color: var(--text-2);
             font-size: 16px;
             line-height: 1.65;
         }
@@ -136,7 +125,7 @@
         }
 
         .button-primary {
-            color: #10275B;
+            color: var(--text-on-accent);
             background: var(--accent);
         }
 
@@ -148,7 +137,7 @@
 
         .hint {
             margin: 24px 0 0;
-            color: #A9BBD4;
+            color: var(--text-3);
             font-size: 13px;
             line-height: 1.55;
         }

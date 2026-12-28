@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10275B">
+    <meta name="theme-color" content="#101318">
+    <script src="../theme.js"></script>
     <title>Lunette | Privacy Policy</title>
     <meta name="description" content="How Lunette handles local app data, optional backups, session usage statistics, opt-out and contact requests.">
     <link rel="canonical" href="https://lunetteapp.com/privacy/">
@@ -23,32 +24,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="../style.css">
     <style>
-        :root {
-            --bg: #10275B;
-            --surface: #1B3972;
-            --text: #F8FAFD;
-            --text-secondary: #CED9E9;
-            --accent: #E7EDF6;
-            --border: rgba(82, 115, 166, 0.72);
-            --display: 'Space Grotesk', -apple-system, sans-serif;
-            --font: 'Inter', -apple-system, sans-serif;
-            --mono: 'Geist Mono', 'SF Mono', monospace;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
-            font-family: var(--font);
-            background: var(--bg);
-            color: var(--text);
             line-height: 1.7;
             min-height: 100vh;
-            -webkit-font-smoothing: antialiased;
         }
 
         .container {
@@ -75,6 +55,7 @@
 
         .lang-selector {
             display: flex;
+            flex-wrap: wrap;
             gap: 3px;
             background: var(--surface);
             border: 1px solid var(--border);
@@ -101,7 +82,7 @@
 
         .lang-btn.active {
             background: var(--accent);
-            color: var(--bg);
+            color: var(--text-on-accent);
         }
 
         #content h1 {

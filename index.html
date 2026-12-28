@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10275B">
-    <title>Lunette | Your watches deserve this app</title>
-    <meta name="description" content="Keep your watch collection, timekeeping checks and wear journal together in a private iOS app. No account or subscription required.">
+    <meta name="theme-color" content="#101318">
+    <script src="theme.js"></script>
+    <title>Lunette | Watch collection, journal and timegrapher for iPhone</title>
+    <meta name="description" content="Catalog your watches, log what you wear with Wrist Check and measure accuracy with your iPhone. No account or subscription required.">
     <meta name="keywords" content="watch collection app, watch collection tracker, watch inventory, wristwatch journal, watch accuracy, timegrapher, watch service history, iOS">
     <meta name="author" content="Michael Siddi">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -23,16 +24,16 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lunette">
     <meta property="og:url" content="https://lunetteapp.com/">
-    <meta property="og:title" content="Lunette | Your watches deserve this app">
-    <meta property="og:description" content="Document your watches, check how they keep time and remember what you wore.">
+    <meta property="og:title" content="Lunette | Your watches, day by day">
+    <meta property="og:description" content="Catalog your watches, keep a wrist journal and check how well each watch keeps time.">
     <meta property="og:image" content="https://lunetteapp.com/assets/og-image.jpg">
     <meta property="og:image:width" content="2400">
     <meta property="og:image:height" content="1260">
     <meta property="og:image:alt" content="Lunette app on three iPhones showing the watch collection, home and journal">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Lunette | Your watches deserve this app">
-    <meta name="twitter:description" content="Document your watches, check how they keep time and remember what you wore.">
+    <meta name="twitter:title" content="Lunette | Your watches, day by day">
+    <meta name="twitter:description" content="Catalog your watches, keep a wrist journal and check how well each watch keeps time.">
     <meta name="twitter:image" content="https://lunetteapp.com/assets/og-image.jpg">
     <link rel="icon" type="image/png" href="assets/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,26 +69,31 @@
           "@type": "MobileApplication",
           "@id": "https://lunetteapp.com/#app",
           "name": "Lunette",
-          "alternateName": "Lunette - Watch Collection Tracker",
+          "alternateName": "Lunette: Watch Box & Diary",
           "operatingSystem": "iOS 17.0 or later",
           "applicationCategory": "LifestyleApplication",
           "description": "Keep your watch collection, timekeeping checks and wear journal together in a private iOS app. No account or subscription required.",
           "url": "https://lunetteapp.com/",
           "image": "https://lunetteapp.com/assets/icon.png",
           "screenshot": [
-            "https://lunetteapp.com/assets/screenshots/modern-01.webp",
-            "https://lunetteapp.com/assets/screenshots/modern-02.webp",
-            "https://lunetteapp.com/assets/screenshots/modern-03.webp",
-            "https://lunetteapp.com/assets/screenshots/modern-04.webp"
+            "https://lunetteapp.com/assets/screenshots/en/home.webp",
+            "https://lunetteapp.com/assets/screenshots/en/watches.webp",
+            "https://lunetteapp.com/assets/screenshots/en/detail.webp",
+            "https://lunetteapp.com/assets/screenshots/en/journal.webp",
+            "https://lunetteapp.com/assets/screenshots/en/tools.webp",
+            "https://lunetteapp.com/assets/screenshots/en/price-tracker.webp"
           ],
           "downloadUrl": "https://apps.apple.com/app/lunette/id6773048433",
           "installUrl": "https://apps.apple.com/app/lunette/id6773048433",
           "inLanguage": ["en", "it", "es", "fr", "de", "pt", "ko", "ja", "zh"],
           "featureList": [
             "Watch collection with references, serial numbers, movement details, photos, documents and purchase records",
-            "Wear journal with wrist photos and optional locations",
-            "Timekeeping accuracy checks against a reference time",
-            "Watch of the Day shareable stories",
+            "Wrist Check journal with photos, text entries and optional locations",
+            "Reference time checks and acoustic timegrapher readings",
+            "Stories for new watches, Watch of the Day and weekly rotations",
+            "Watch Care reminders for warranties and accuracy checks",
+            "Price Tracker with listing history and optional Pro alerts",
+            "Watch news with saved articles",
             "Service history with dates, costs and watchmaker contacts",
             "Tried On and Shops log for try-ons, waiting lists and boutique notes",
             "Offline-first with optional iCloud backup",
@@ -120,8 +126,17 @@
                 <img src="assets/icon.webp" alt="Lunette" width="1024" height="1024">
                 <span>Lunette</span>
             </a>
-            <a href="#get" class="nav-cta" data-i18n="nav.cta">Get the app</a>
+            <a href="https://apps.apple.com/app/lunette/id6773048433?pt=128951203&amp;ct=website_mobile&amp;mt=8" class="nav-cta" data-download data-i18n="nav.cta">Get the app</a>
         </nav>
+        <button type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Dark mode" title="Mist / Charcoal" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"></path>
+            </svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.8 13.6A9 9 0 0 1 10.4 3.2a9 9 0 1 0 10.4 10.4Z"></path>
+            </svg>
+        </button>
         <div class="lang-dropdown">
             <button class="lang-current" aria-expanded="false">EN</button>
             <div class="lang-menu">
@@ -130,7 +145,7 @@
                 <button class="lang-option" data-lang="es">ES</button>
                 <button class="lang-option" data-lang="fr">FR</button>
                 <button class="lang-option" data-lang="de">DE</button>
-<button class="lang-option" data-lang="pt">PT</button>
+                <button class="lang-option" data-lang="pt">PT</button>
                 <button class="lang-option" data-lang="ko">KO</button>
                 <button class="lang-option" data-lang="ja">JA</button>
                 <button class="lang-option" data-lang="zh">ZH</button>
@@ -144,16 +159,17 @@
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="hero-layout">
             <div class="hero-content" data-reveal>
-                <h1 data-i18n="hero.title">Your watches<br>deserve this app.</h1>
-                <p class="hero-body" data-i18n="hero.body">Document your watches. Check how they keep time. Remember what you wore. No account or subscription required.</p>
+                <h1 data-i18n="hero.title">Your watches,<br><em>day by day.</em></h1>
+                <p class="hero-body" data-i18n="hero.body">Keep your collection on your iPhone. Log what you wear and see how well each watch keeps time. No account or subscription required.</p>
                 <div class="hero-actions">
-                    <a href="#get" class="btn-primary" data-i18n="hero.cta">Get Lunette free</a>
-                    <span class="hero-aside" data-i18n="hero.aside">5 watches free. One-time Pro upgrade.</span>
+                    <a href="https://apps.apple.com/app/lunette/id6773048433?pt=128951203&amp;ct=website_mobile&amp;mt=8" class="btn-primary" data-download data-i18n="hero.cta">Get Lunette free</a>
+                    <span class="hero-aside" data-i18n="hero.aside">Free for up to 5 watches.</span>
                 </div>
             </div>
             <div class="hero-device" data-reveal-device>
                 <div class="device-frame">
-                    <img class="device-screen" src="assets/screenshots/modern-01.webp" alt="Lunette home showing Watch of the Day and watch news" width="1206" height="2622">
+                    <img class="device-screen" data-screen="home" alt="" width="1206" height="2622" fetchpriority="high">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/home.webp" alt="Watch of the Day and the latest watch news" width="1206" height="2622" loading="lazy" fetchpriority="high"></noscript>
                 </div>
             </div>
         </div>
@@ -164,26 +180,28 @@
 
         <div class="feature-section" data-reveal>
             <div class="feature-text">
-                <span class="feature-tag" data-i18n="features.collection.tag">Collection</span>
-                <h2 data-i18n="features.collection.title">Every timepiece, one place.</h2>
-                <p data-i18n="features.collection.body">Keep references, serial numbers, movement details, photos, documents and purchase records together.</p>
+                <span class="feature-tag" data-i18n="features.collection.tag">Watches</span>
+                <h2 data-i18n="features.collection.title">Inside your watch box.</h2>
+                <p data-i18n="features.collection.body">Browse your collection by photo or switch to a list. A tap takes you from the watches you own to your wishlist or the ones you've tried on.</p>
             </div>
             <div class="feature-device">
                 <div class="device-frame">
-                    <img class="device-screen" src="assets/screenshots/modern-02.webp" alt="Collection grid with watches and collection statistics" width="1206" height="2622" loading="lazy">
+                    <img class="device-screen" data-screen="watches" alt="" width="1206" height="2622" loading="lazy">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/watches.webp" alt="Watch grid with filters for owned watches, wishlist and try-ons" width="1206" height="2622" loading="lazy"></noscript>
                 </div>
             </div>
         </div>
 
         <div class="feature-section feature-section--flip" data-reveal>
             <div class="feature-text">
-                <span class="feature-tag" data-i18n="features.detail.tag">Detail</span>
-                <h2 data-i18n="features.detail.title">One card per watch.</h2>
-                <p data-i18n="features.detail.body">Movement specs, case diameter, purchase records, service history and high-resolution photos. Everything you'd want if you sold it tomorrow or kept it forever.</p>
+                <span class="feature-tag" data-i18n="features.detail.tag">Watch details</span>
+                <h2 data-i18n="features.detail.title">From the first receipt to the last service.</h2>
+                <p data-i18n="features.detail.body">Keep the reference, serial number and movement specs with each watch. Add photos, scan the warranty card and save invoices from your watchmaker.</p>
             </div>
             <div class="feature-device">
                 <div class="device-frame">
-                    <img class="device-screen" src="assets/screenshots/modern-03.webp" alt="Watch detail with photos and specifications" width="1206" height="2622" loading="lazy">
+                    <img class="device-screen" data-screen="detail" alt="" width="1206" height="2622" loading="lazy">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/detail.webp" alt="A wrist photo above the watch reference and specifications" width="1206" height="2622" loading="lazy"></noscript>
                 </div>
             </div>
         </div>
@@ -191,12 +209,13 @@
         <div class="feature-section" data-reveal>
             <div class="feature-text">
                 <span class="feature-tag" data-i18n="features.journal.tag">Journal</span>
-                <h2 data-i18n="features.journal.title">A diary of what you wore.</h2>
-                <p data-i18n="features.journal.body">Save wrist photos and optional locations in a calendar of what you wore.</p>
+                <h2 data-i18n="features.journal.title">What did you wear today?</h2>
+                <p data-i18n="features.journal.body">Open Wrist Check to take a photo or swipe to write a note. Look back through the calendar to see which watches you keep reaching for.</p>
             </div>
             <div class="feature-device">
                 <div class="device-frame">
-                    <img class="device-screen" src="assets/screenshots/modern-04.webp" alt="Journal calendar with wear history" width="1206" height="2622" loading="lazy">
+                    <img class="device-screen" data-screen="journal" alt="" width="1206" height="2622" loading="lazy">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/journal.webp" alt="Journal calendar with wrist photos and a three-day streak" width="1206" height="2622" loading="lazy"></noscript>
                 </div>
             </div>
         </div>
@@ -204,22 +223,37 @@
         <div class="feature-section feature-section--flip" data-reveal>
             <div class="feature-text">
                 <span class="feature-tag" data-i18n="features.tools.tag">Tools</span>
-                <h2 data-i18n="features.tools.title">One place for your tools.</h2>
-                <p data-i18n="features.tools.body">Check timekeeping, explore collection stats, read watch news and export your records.</p>
+                <h2 data-i18n="features.tools.title">How many seconds a day?</h2>
+                <p data-i18n="features.tools.body">Compare your watch with a reference clock or use your iPhone's microphone as a timegrapher. Measure rate, amplitude and beat error, then save the readings with the watch.</p>
             </div>
             <div class="feature-device">
                 <div class="device-frame">
-                    <img class="device-screen" src="assets/screenshots/modern-tools.webp" alt="Tools screen with accuracy, collection and news options" width="1206" height="2622" loading="lazy">
+                    <img class="device-screen" data-screen="tools" alt="" width="1206" height="2622" loading="lazy">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/tools.webp" alt="Timegrapher showing rate, amplitude and beat error" width="1206" height="2622" loading="lazy"></noscript>
                 </div>
             </div>
         </div>
 
         <div class="feature-section" data-reveal>
             <div class="feature-text">
-                <span class="feature-tag" data-i18n="features.tryon.tag">Tried On and Shops</span>
+                <span class="feature-tag" data-i18n="features.price.tag">Price Tracker</span>
+                <h2 data-i18n="features.price.title">Waiting for the right price?</h2>
+                <p data-i18n="features.price.body">Save a listing and follow its price history. Lunette Pro can alert you when the price drops or the watch sells on supported marketplaces.</p>
+            </div>
+            <div class="feature-device">
+                <div class="device-frame">
+                    <img class="device-screen" data-screen="price-tracker" alt="" width="1206" height="2622" loading="lazy">
+                    <noscript><img class="device-screen" src="assets/screenshots/en/price-tracker.webp" alt="Three saved listings with prices and recent changes" width="1206" height="2622" loading="lazy"></noscript>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-section feature-section--flip" data-reveal>
+            <div class="feature-text">
+                <span class="feature-tag" data-i18n="features.tryon.tag">Try-ons and shops</span>
                 <h2 data-i18n="features.tryon.title">Remember every watch you try.</h2>
-                <p data-i18n="features.tryon.body">Save wrist photos and your impressions, then keep notes from the shops you visit.</p>
-                <p class="feature-note" data-i18n="features.tryon.detail">Try-ons stay separate from the watches you own, so Lunette is useful before you have a collection. Compare two or three side by side. For each boutique, dealer or watchmaker, log try-ons, registered interest, waiting lists and notes. Try-ons are free. They don't count toward your 5 free watches and their photos aren't limited.</p>
+                <p data-i18n="features.tryon.body">Save a wrist shot and your first impressions at the boutique. Compare up to three watches side by side and see where you registered interest or made a purchase.</p>
+                <p class="feature-note" data-i18n="features.tryon.detail">Try-ons are free and don't count toward your five watches.</p>
             </div>
             <div class="feature-device">
                 <div class="tryon-photos">
@@ -243,7 +277,7 @@
 
     <section class="principles">
         <div class="principles-inner">
-            <h2 class="principles-heading" data-reveal data-i18n="principles.heading">How it's built.</h2>
+            <h2 class="principles-heading" data-reveal data-i18n="principles.heading">More about Lunette.</h2>
             <div class="principles-grid" data-reveal>
                 <div class="principle-card">
                     <h3 data-i18n="principles.offline.title">Offline-first</h3>
@@ -258,16 +292,16 @@
                     <p data-i18n="principles.purchase.body">Add up to five watches for free. Lunette Pro raises limits and unlocks extras. Timegrapher Pro is sold separately. Both are one-time purchases.</p>
                 </div>
                 <div class="principle-card">
-                    <h3 data-i18n="principles.wotd.title">Watch of the Day</h3>
-                    <p data-i18n="principles.wotd.body">Pick what you wore and make a shareable story with included gradients. Extra backgrounds are available with Lunette Pro.</p>
+                    <h3 data-i18n="principles.stories.title">Stories</h3>
+                    <p data-i18n="principles.stories.body">Share your Watch of the Day, a new arrival or your weekly rotation. Choose a layout and background before you share.</p>
                 </div>
                 <div class="principle-card">
-                    <h3 data-i18n="principles.service.title">Service history</h3>
-                    <p data-i18n="principles.service.body">Keep service dates, costs and watchmaker contacts with each watch.</p>
+                    <h3 data-i18n="principles.care.title">Watch Care</h3>
+                    <p data-i18n="principles.care.body">Get a reminder before a warranty expires or when it's time to check a watch's accuracy.</p>
                 </div>
                 <div class="principle-card">
-                    <h3 data-i18n="principles.palettes.title">Crafted palettes</h3>
-                    <p data-i18n="principles.palettes.body">Choose from light and dark palettes to make the app feel like yours.</p>
+                    <h3 data-i18n="principles.palettes.title">Mist and Charcoal</h3>
+                    <p data-i18n="principles.palettes.body">Choose Mist for a light background or Charcoal for a dark one. Switch anytime in Settings.</p>
                 </div>
             </div>
         </div>
@@ -277,14 +311,24 @@
         <div class="closing-bg" aria-hidden="true"></div>
         <div class="closing-content" data-reveal>
             <img src="assets/icon.webp" alt="Lunette" class="closing-icon" width="1024" height="1024" loading="lazy">
-            <h2 data-i18n="closing.title">Start documenting.</h2>
-            <p data-i18n="closing.body">Give your watches a proper archive.<br>Start with the ones that matter most.</p>
-            <a href="https://apps.apple.com/app/lunette/id6773048433" class="btn-primary" data-i18n="closing.cta">Download on the App Store</a>
+            <h2 data-i18n="closing.title">Start with the watch on your wrist.</h2>
+            <p data-i18n="closing.body">Add your first watch and make today's Wrist Check.</p>
+            <a href="https://apps.apple.com/app/lunette/id6773048433?pt=128951203&amp;ct=website_mobile&amp;mt=8" class="btn-primary" data-download data-i18n="closing.cta">Download on the App Store</a>
             <span class="closing-price" data-i18n="closing.price">Free to start. Optional one-time upgrades.</span>
         </div>
     </section>
 
     </main>
+
+    <dialog class="download-dialog" aria-labelledby="download-title" closedby="any">
+        <form method="dialog">
+            <button type="submit" aria-label="Close" autofocus>×</button>
+        </form>
+        <img class="closing-icon" src="assets/icon.webp" alt="Lunette" width="56" height="56">
+        <h2 id="download-title" data-i18n="download.scan">Scan with your iPhone camera</h2>
+        <img class="download-qr" src="assets/app-store-qr.svg" alt="" width="225" height="225">
+        <a href="https://apps.apple.com/app/lunette/id6773048433?pt=128951203&amp;ct=website_desktop&amp;mt=8" class="btn-primary" data-i18n="closing.cta">Download on the App Store</a>
+    </dialog>
 
     <footer class="footer">
         <div class="footer-inner">
@@ -303,21 +347,38 @@
 
 
     const urlParams = new URLSearchParams(window.location.search);
-    const appStoreLink = document.querySelector('a[href*="apps.apple.com/app/lunette"]');
-    const shouldOpenStore = urlParams.get('openStore') === 'true' && appStoreLink;
+    const downloadDialog = document.querySelector('.download-dialog');
+    const downloadLinks = document.querySelectorAll('[data-download]');
+    const platform = navigator.userAgentData?.platform || navigator.platform;
+    const isMobile = /iPhone|iPad|iPod|Android|Mobi/i.test(navigator.userAgent)
+        || (/Mac/i.test(platform) && navigator.maxTouchPoints > 1);
 
-    if (shouldOpenStore) {
+    if (!isMobile) {
+        const desktopLink = downloadDialog.querySelector('a');
+        downloadLinks.forEach(link => {
+            link.href = desktopLink.href;
+            if (!downloadDialog.showModal) return;
+            link.setAttribute('aria-haspopup', 'dialog');
+            link.addEventListener('click', event => {
+                if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                downloadDialog.showModal();
+            });
+        });
+    }
+
+    if (urlParams.get('openStore') === 'true') {
         window.setTimeout(() => {
-            window.location.replace(appStoreLink.href);
+            window.location.replace(downloadLinks[0].href);
         }, 1000);
     }
 
     function detectLanguage() {
         const urlLang = urlParams.get('lang');
-        if (urlLang && translations[urlLang]) return urlLang;
+        if (urlLang && Object.hasOwn(translations, urlLang)) return urlLang;
 
         const browserLang = (navigator.language || '').slice(0, 2).toLowerCase();
-        if (translations[browserLang]) return browserLang;
+        if (Object.hasOwn(translations, browserLang)) return browserLang;
 
         return 'en';
     }
@@ -331,6 +392,14 @@
             }
         });
 
+        document.querySelectorAll('[data-screen]').forEach(img => {
+            const screen = img.dataset.screen;
+            img.src = `assets/screenshots/${lang}/${screen}.webp`;
+            img.alt = translations[lang][`screens.${screen}`];
+        });
+
+        document.querySelector('.theme-switch').setAttribute('aria-label', translations[lang]['nav.darkMode']);
+        downloadDialog.querySelector('button').setAttribute('aria-label', translations[lang]['download.close']);
         document.querySelector('.lang-current').textContent = lang.toUpperCase();
         document.querySelectorAll('.lang-option').forEach(btn => {
             btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -342,7 +411,7 @@
             link.href = destination.pathname + destination.search;
         });
 
-        history.replaceState(null, '', '?lang=' + lang);
+        history.replaceState(null, '', '?lang=' + lang + location.hash);
     }
 
     const dropdown = document.querySelector('.lang-dropdown');

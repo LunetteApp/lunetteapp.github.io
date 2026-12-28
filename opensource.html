@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10275B">
+    <meta name="theme-color" content="#101318">
+    <script src="theme.js"></script>
     <title>Lunette - Open Source &amp; Data Attribution</title>
-    <meta name="description" content="Open-source libraries and watch data sources used by Lunette.">
+    <meta name="description" content="Open-source libraries, watch data sources and photo credits for Lunette.">
     <link rel="canonical" href="https://lunetteapp.com/opensource.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lunette">
     <meta property="og:url" content="https://lunetteapp.com/opensource.html">
     <meta property="og:title" content="Lunette - Open Source &amp; Data Attribution">
-    <meta property="og:description" content="Open-source libraries and watch data sources used by Lunette.">
+    <meta property="og:description" content="Open-source libraries, watch data sources and photo credits for Lunette.">
     <meta property="og:image" content="https://lunetteapp.com/assets/og-image.jpg">
     <meta property="og:image:width" content="2400">
     <meta property="og:image:height" content="1260">
@@ -22,32 +23,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="style.css">
     <style>
-        :root {
-            --bg: #10275B;
-            --surface: #1B3972;
-            --text: #F8FAFD;
-            --text-secondary: #CED9E9;
-            --accent: #E7EDF6;
-            --border: rgba(82, 115, 166, 0.72);
-            --display: 'Space Grotesk', -apple-system, sans-serif;
-            --font: 'Inter', -apple-system, sans-serif;
-            --mono: 'Geist Mono', 'SF Mono', monospace;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
-            font-family: var(--font);
-            background: var(--bg);
-            color: var(--text);
             line-height: 1.7;
             min-height: 100vh;
-            -webkit-font-smoothing: antialiased;
         }
 
         .container {
@@ -176,11 +156,11 @@
     <div class="container">
         <header>
             <div class="logo">Lunette</div>
-            <div class="updated">Last updated: 2026-08-13</div>
+            <div class="updated">Last updated: 2026-12-28</div>
         </header>
         <main>
             <h1>Open Source &amp; Data Attribution</h1>
-            <p>Lunette is built with open-source software and openly licensed datasets. We are grateful to the authors and maintainers of these projects. Each component is used in accordance with its license.</p>
+            <p>Thank you to the developers, data contributors and photographers whose work is part of Lunette.</p>
 
             <h2>Open source libraries</h2>
             <ul class="sources">
@@ -217,6 +197,23 @@
                     <div class="source-name">Wikidata - watch manufacturer names &amp; aliases</div>
                     <a class="source-link" href="https://www.wikidata.org/" target="_blank" rel="noopener">wikidata.org</a>
                     <div><span class="license">CC0 1.0 (Public Domain)</span></div>
+                </li>
+            </ul>
+
+            <h2 id="image-credits">Image credits</h2>
+            <p>These photos appear in Lunette's onboarding screens and are available under the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>.</p>
+            <ul class="sources">
+                <li class="source">
+                    <div class="source-name">Welcome · Three watches on a desk</div>
+                    <a href="https://www.pexels.com/photo/stylish-watches-and-tech-gadgets-on-grid-surface-38797597/" target="_blank" rel="noopener">Photo by Huy Phan on Pexels</a>
+                </li>
+                <li class="source">
+                    <div class="source-name">Wrist Check · Photographing a watch</div>
+                    <a href="https://www.pexels.com/photo/a-person-taking-photo-of-a-wristwatch-with-a-smartphone-11814565/" target="_blank" rel="noopener">Photo by Yuliia Tretynychenko on Pexels</a>
+                </li>
+                <li class="source">
+                    <div class="source-name">First action · Omega Speedmaster Moonwatch</div>
+                    <a href="https://www.pexels.com/photo/omega-speedmaster-professional-watch-close-up-35163502/" target="_blank" rel="noopener">Photo by Ian Gabaraev on Pexels</a>
                 </li>
             </ul>
         </main>
