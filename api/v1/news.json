@@ -1,6 +1,6 @@
 {
-  "content_hash": "1c16bbe515c45226df7daef391fd771fae5927e78588f39720283c6027c97857",
-  "last_updated": "2026-12-28T16:47:08.902Z",
+  "content_hash": "d2a18e3d59bf3bc8393d22d0ead2dcb2223cab9abe48f0f2e8a7286b1e78158f",
+  "last_updated": "2026-12-28T17:47:14.790Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 2.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-28T16:00:32.000Z"
     },
     {
@@ -37,8 +37,8 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-23T17:40:52.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T17:14:24.000Z"
     },
     {
       "source_name": "Teddy Baldassarre",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Whose ‘Hell Yes’ Is It, Anyway? | 2026 Year in Review",
+      "url": "https://www.unpolishedwatches.com/p/whose-hell-yes-is-it-anyway-2026",
+      "image": "https://substackcdn.com/image/fetch/$s_!G8So!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe971c9cd-444c-4a0b-b26e-3e51bd7db801_2048x1365.jpeg",
+      "peek_preview": "On fitting in, standing out, and the watches we talked ourselves into. Plus, the best of Unpolished and the numbers behind the YouTube channel.",
+      "categories": [],
+      "source_name": "Unpolished Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-28T17:14:24.000Z",
+      "score_quality": 48,
+      "score_notif": 24,
+      "cluster": "20261228-ef3b71b336a4",
+      "cluster_main": true
+    },
     {
       "title": "Recap – The Best Integrated-Bracelet Sports Watches of 2026",
       "url": "https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
@@ -2451,36 +2466,6 @@
       "score_quality": 72,
       "score_notif": 34,
       "cluster": "20261221-63fcf0902061",
-      "cluster_main": true
-    },
-    {
-      "title": "Zenith Strategiewechsel: Der zweite Griff nach den Sternen",
-      "url": "https://www.uhrenkosmos.com/zenith-strategiewechsel-griff-nach-den-sternen/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Aufmacher-Zenith-quo-vadis.jpg",
-      "peek_preview": "Zenith will künftig ausschließlich in der Haute Horlogerie reüssieren, kündigt dem Fachhandel und baut in Le Locle Stellen ab. Doch diesen Weg ging die Manufaktur schon einmal. Eine Analyse mit Stimmen von Thierry Nataf...",
-      "categories": [
-        "Bulgari",
-        "Handel & Auktionen",
-        "Uhrenindustrie",
-        "Uhrenmarkt",
-        "Zenith",
-        "Bulgari Octo Finissimo Ultra",
-        "Jean-Claude Biver",
-        "LVMH",
-        "Zenith Calibre 135-O",
-        "Zenith Defy",
-        "Zenith El Primero",
-        "Zenith Kaliber 135",
-        "Zenith Manufaktur",
-        "Zenith Strategiewechsel"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-21T09:37:25.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261221-aeab564e659a",
       "cluster_main": true
     }
   ]
