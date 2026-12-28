@@ -15,8 +15,11 @@ function resolveLLMConfig(env = process.env) {
   }
 
   const model = env.LLM_MODEL?.trim() || DEFAULT_MODEL;
+  const remaining = env.NEWS_TOKENS_REMAINING;
+  if (remaining && !/^(0|[1-9]\d*)$/.test(remaining)) throw new Error("Invalid remaining news token budget");
   return {
     model,
+    remaining: remaining ? Number(remaining) : Infinity,
     baseURL: resolveBaseURL(env.LLM_URL?.trim() || env.OPENAI_BASE_URL?.trim()),
     cliPath: env.LLM_CLI_PATH?.trim() || "openai",
     apiKey,
@@ -192,6 +195,9 @@ async function requestWithRetry(
 ) {
   let lastError;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
+    if (Number.isFinite(config.remaining) && (spend.usageUnknown || spend.input + spend.output >= config.remaining)) {
+      throw new Error("Daily news token budget reached or usage unavailable before the next request");
+    }
     const attemptStartedAt = Date.now();
     const reportedCallsBeforeAttempt = spend.calls;
     logger("openai", `Attempt ${attempt}/${MAX_ATTEMPTS} started`);

@@ -83,6 +83,7 @@ test("incremental input includes every pending article and one main per existing
   const { requests } = await analyse(data);
   const request = requests[0];
   assert.equal(requests.length, 1);
+  assert.equal(request.maxOutputTokens, undefined);
   assert.match(request.messages[1].content, /Score lines: 3, 4/);
   assert.match(request.messages[1].content, /0,2026-11-19 08:00,2026-11-13 09:00,61/);
   assert.match(request.messages[1].content, /Update using 5 CSV articles/);
