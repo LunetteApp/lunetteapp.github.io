@@ -532,7 +532,11 @@ function normalizeAnalysis(result, ids, articles = [], scoreIndices = ids.map((_
 }
 
 function normalizeScores(value, ids, articles, scoreIndices) {
-  if (!Array.isArray(value)) return value;
+  if (!Array.isArray(value) || value.length !== scoreIndices.length
+      || value.some(pair => !Array.isArray(pair) || pair.length !== 2
+        || !pair.every(isEvaluatedScore))) {
+    throw new Error(`Expected exactly ${scoreIndices.length} score pairs of integers from 0 to 100`);
+  }
   const scores = Object.fromEntries(ids.flatMap((id, index) => {
     const article = articles[index];
     return isEvaluatedScore(article?.score_quality) && isEvaluatedScore(article?.score_notif)
@@ -544,10 +548,9 @@ function normalizeScores(value, ids, articles, scoreIndices) {
   }));
   for (const [responseIndex, articleIndex] of scoreIndices.entries()) {
     const pair = value[responseIndex];
-    if (pair === undefined) continue;
     scores[ids[articleIndex]] = {
-      quality: numericInteger(Array.isArray(pair) ? pair[0] : pair?.quality),
-      notification: numericInteger(Array.isArray(pair) ? pair[1] : pair?.notification)
+      quality: pair[0],
+      notification: pair[1]
     };
   }
   return scores;

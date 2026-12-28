@@ -6,6 +6,7 @@ const {
   analyseArticles,
   analysisPrompt,
   applyClusterGroups,
+  normalizeAnalysis,
   resolveClusters,
   resolveMarketing,
   withoutArticles
@@ -281,6 +282,47 @@ test("forced rescoring replaces retained scores for every article", async () => 
   assert.match(requests[0].messages[1].content, /Score lines: 0, 1/);
   assert.equal(result.scores[compactArticleID(articles[0].url)].notification, 64);
   assert.equal(result.scores[compactArticleID(articles[1].url)].notification, 68);
+});
+
+test("forced rescoring retries an incomplete response instead of retaining old scores", async () => {
+  const articles = [0, 1].map(index => ({
+    ...article({ title: `Release ${index}`, url: `https://example.com/${index}` }),
+    score_quality: 50,
+    score_notif: 20
+  }));
+  const before = structuredClone(articles);
+  const requests = [];
+  const result = await analyseArticles(articles, "test-model", async request => {
+    requests.push(request);
+    return { message: { content: JSON.stringify({
+      scores: requests.length === 1 ? [[80, 60]] : [[80, 60], [90, 70]],
+      marketing: [], off_topic: [], clusters: []
+    }) } };
+  }, { forceRescoring: true });
+
+  assert.equal(requests.length, 2);
+  assert.match(requests[1].messages.at(-1).content, /exactly 2/);
+  assert.deepEqual(articles.map(item => result.scores[compactArticleID(item.url)]), [
+    { quality: 80, notification: 60 }, { quality: 90, notification: 70 }
+  ]);
+  assert.deepEqual(articles, before);
+});
+
+test("full analysis rejects malformed scores before retained scores or clusters can mask them", () => {
+  const articles = [0, 1].map(index => ({
+    url: `https://example.com/${index}`, score_quality: 50, score_notif: 20
+  }));
+  const ids = articles.map(item => compactArticleID(item.url));
+  for (const scores of [
+    null, [], [[80, 60]], [[80, 60], [90, 70], [50, 40]],
+    [[80, 60, 10], [90, 70]], [{ quality: 80, notification: 60 }, [90, 70]],
+    [[80, 60], [90, "70"]], [[80, 60], [90, 70.5]],
+    [[80, 60], [90, -1]], [[80, 60], [90, 101]]
+  ]) {
+    assert.throws(() => normalizeAnalysis({
+      scores, marketing: [], off_topic: [], clusters: [{ lines: [0, 1] }]
+    }, ids, articles), /exactly 2 score pairs of integers from 0 to 100/, JSON.stringify(scores));
+  }
 });
 
 test("the same call names the marketing lines it wants removed", async () => {
