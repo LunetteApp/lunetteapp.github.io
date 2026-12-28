@@ -1,6 +1,6 @@
 {
-  "content_hash": "e5fa17e934e3e5218c0b5e4c091b9686f0c58e720b7bc3db9215c4135c3757bc",
-  "last_updated": "2026-12-28T06:46:31.889Z",
+  "content_hash": "82c51dfcf946be9473c7c7166daad4a2fc95c3aa3eab9f19de1948fcb841a66c",
+  "last_updated": "2026-12-28T07:47:17.922Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-28T06:00:23.000Z"
     },
     {
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-27T15:27:50.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-28T06:56:37.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,32 @@
     }
   ],
   "items": [
+    {
+      "title": "Seiko Astron GPS Solar 2027: Wenn am Handgelenk ein Stern entsteht",
+      "url": "https://www.uhrenkosmos.com/seiko-astron-gps-solar-2027/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Seiko-Astron-GPS-Solar-2027-Limited-Edition-HAB013-und-HAA001-Aufmacher.jpg",
+      "peek_preview": "Ein Protostern liefert das Vorbild, Satelliten liefern die Zeit: Die Seiko Astron GPS Solar 2027 Starry Sky umfasst den Chronographen HAB013 und die Dreizeigeruhr HAA001 aus schwarzem Titan. Die Geschichte dahinter begi...",
+      "categories": [
+        "GMT- & Weltzeituhren",
+        "Seiko",
+        "GPS",
+        "Quarzuhr",
+        "Seiko Astron",
+        "Seiko Astron 35SQ",
+        "Seiko Astron GPS Solar",
+        "Solar-Zifferblatt",
+        "Solaruhr",
+        "Titanuhr"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-28T06:56:37.000Z",
+      "score_quality": 57,
+      "score_notif": 65,
+      "cluster": "20261228-d265f67ae5ad",
+      "cluster_main": false
+    },
     {
       "title": "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions",
       "url": "https://www.fratellowatches.com/hands-on-the-seiko-astron-haa001-and-hab013-starry-sky-limited-editions/",
@@ -2449,23 +2475,6 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261219-ecc4753e7a2d",
-      "cluster_main": true
-    },
-    {
-      "title": "Rolex France alerte ses contacts après un vol de données personnelles",
-      "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/rolex-vol-de-donnees-une-1940x1280-1.jpg",
-      "peek_preview": "Ce samedi 19 décembre 2026 à 19 h 43 (oui, nous sommes précis), la rédaction a reçu un email de Rolex France. Selon la filiale française, les données dérobées pourraient inclure les noms, les prénoms et les...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-19T19:21:38.000Z",
-      "score_quality": 81,
-      "score_notif": 34,
-      "cluster": "20261219-7aa86a50f5b5",
       "cluster_main": true
     }
   ]
