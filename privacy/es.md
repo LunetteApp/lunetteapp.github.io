@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-**Última actualización:** 19 de octubre de 2026
+**Última actualización:** 24 de diciembre de 2026
 
 Michael Siddi, en Italia, es el responsable de los datos personales descritos aquí. Para consultas o solicitudes de privacidad, escribe a [hello@michaelsiddi.com](mailto:hello@michaelsiddi.com).
 
@@ -10,7 +10,7 @@ La cámara, las fotos, el micrófono y la ubicación solo se usan en las funcion
 
 La app se conecta a servidores horarios públicos, a la API de Lunette para actualizar el catálogo, las noticias, las plantillas y los tipos de cambio y a los sitios de anuncios que añades a tu Wishlist. Estos servicios reciben datos técnicos de conexión, como tu dirección IP. El proveedor de alojamiento de nuestro sitio web y Google Fonts también pueden recibir datos similares. La app nunca nos envía tu colección.
 
-Las estadísticas de uso nos ayudan a mejorar Lunette. Los eventos registran un nombre de acción fijo, una hora UTC y un número de orden, por ejemplo al abrir noticias, guardar un reloj, usar el cronocomparador de audio o completar una compra Pro. Cada sesión tiene un código aleatorio y una hora de inicio. Las solicitudes también indican la versión de la app, la del sistema operativo y el entorno de distribución, como TestFlight. No incluyen cuentas ni identificadores del dispositivo, contenido de la colección, identificadores de relojes, URL de artículos o anuncios, búsquedas, fotos, documentos, entradas del diario, audio, mediciones, recibos ni identificadores de transacciones.
+Las estadísticas de uso nos ayudan a mejorar Lunette. Los eventos registran un nombre de acción fijo, una hora UTC y un número de orden, por ejemplo al abrir noticias, guardar un reloj o usar el cronocomparador de audio. Cada sesión tiene un código aleatorio y una hora de inicio. Las solicitudes también indican la versión de la app, la del sistema operativo y el entorno de distribución, como TestFlight. No incluyen cuentas ni identificadores del dispositivo, contenido de la colección, identificadores de relojes, URL de artículos o anuncios, búsquedas, fotos, documentos, entradas del diario, audio, mediciones, recibos ni identificadores de transacciones.
 
 Cada nuevo inicio de la app crea una sesión. Si vuelves tras menos de cinco minutos en segundo plano, se conserva la sesión y se registra su reanudación. Tras cinco minutos o más se crea otra sesión. No usamos el código para identificarte ni vincular tu actividad entre sesiones.
 

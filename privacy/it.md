@@ -1,6 +1,6 @@
 # Informativa sulla Privacy
 
-**Ultimo aggiornamento:** 19 ottobre 2026
+**Ultimo aggiornamento:** 24 dicembre 2026
 
 Il titolare del trattamento dei dati personali descritti qui è Michael Siddi, in Italia. Per domande o richieste sulla privacy, scrivi a [hello@michaelsiddi.com](mailto:hello@michaelsiddi.com).
 
@@ -10,7 +10,7 @@ Fotocamera, foto, microfono e posizione vengono usati solo per le funzioni che l
 
 L'App si collega a server temporali pubblici, all'API di Lunette per aggiornamenti del catalogo, notizie, modelli e tassi di cambio e ai siti di annunci che aggiungi alla Wishlist. Questi servizi ricevono dati tecnici di connessione, come il tuo indirizzo IP. Anche il servizio che ospita il sito e Google Fonts possono ricevere dati simili. L'App non ci invia mai la tua collezione.
 
-Le statistiche di utilizzo ci aiutano a migliorare Lunette. Gli eventi contengono un nome di azione predefinito, un orario UTC e un numero progressivo, ad esempio per aprire una notizia, salvare un orologio, usare il cronocomparatore audio o completare un acquisto Pro. Ogni sessione ha un codice casuale e un orario di inizio. Le richieste indicano anche la versione dell’app, la versione del sistema operativo e l’ambiente di distribuzione, come TestFlight. Non contengono account o identificativi del dispositivo, contenuti della collezione, identificativi degli orologi, URL di notizie o annunci, ricerche, foto, documenti, voci del diario, audio, misurazioni, ricevute o identificativi delle transazioni.
+Le statistiche di utilizzo ci aiutano a migliorare Lunette. Gli eventi contengono un nome di azione predefinito, un orario UTC e un numero progressivo, ad esempio per aprire una notizia, salvare un orologio o usare il cronocomparatore audio. Ogni sessione ha un codice casuale e un orario di inizio. Le richieste indicano anche la versione dell’app, la versione del sistema operativo e l’ambiente di distribuzione, come TestFlight. Non contengono account o identificativi del dispositivo, contenuti della collezione, identificativi degli orologi, URL di notizie o annunci, ricerche, foto, documenti, voci del diario, audio, misurazioni, ricevute o identificativi delle transazioni.
 
 Ogni nuovo avvio dell’app crea una nuova sessione. Se torni dopo meno di cinque minuti in background, la sessione continua e viene registrato un evento di ripresa. Dopo almeno cinque minuti viene creata una nuova sessione. Non usiamo il codice per identificarti o collegare attività di sessioni diverse.
 

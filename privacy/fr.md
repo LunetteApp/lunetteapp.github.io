@@ -1,6 +1,6 @@
 # Politique de Confidentialité
 
-**Dernière mise à jour :** 19 octobre 2026
+**Dernière mise à jour :** 24 décembre 2026
 
 Michael Siddi, en Italie, est responsable des données personnelles décrites ici. Pour toute question ou demande relative à la confidentialité, écrivez à [hello@michaelsiddi.com](mailto:hello@michaelsiddi.com).
 
@@ -10,7 +10,7 @@ L'appareil photo, les photos, le micro et la localisation ne servent qu'aux fonc
 
 L'app se connecte à des serveurs horaires publics, à l'API de Lunette pour le catalogue, les actualités, les modèles et les taux de change ainsi qu'aux sites d'annonces que vous ajoutez à votre liste de souhaits. Ces services reçoivent des données techniques de connexion, comme votre adresse IP. L'hébergeur de notre site et Google Fonts peuvent recevoir des données similaires. L'app ne nous envoie jamais votre collection.
 
-Les statistiques d’utilisation nous aident à améliorer Lunette. Les événements indiquent un nom d’action fixe, un horaire UTC et un numéro d’ordre, par exemple pour ouvrir une actualité, enregistrer une montre, utiliser le chronocomparateur audio ou effectuer un achat Pro. Chaque session possède un code aléatoire et une heure de début. Les requêtes indiquent aussi les versions de l’app et du système ainsi que l’environnement de distribution, comme TestFlight. Elles ne contiennent ni compte ni identifiant d’appareil, contenu de collection, identifiant de montre, URL d’article ou d’annonce, recherche, photo, document, entrée de journal, audio, mesure, reçu ou identifiant de transaction.
+Les statistiques d’utilisation nous aident à améliorer Lunette. Les événements indiquent un nom d’action fixe, un horaire UTC et un numéro d’ordre, par exemple pour ouvrir une actualité, enregistrer une montre ou utiliser le chronocomparateur audio. Chaque session possède un code aléatoire et une heure de début. Les requêtes indiquent aussi les versions de l’app et du système ainsi que l’environnement de distribution, comme TestFlight. Elles ne contiennent ni compte ni identifiant d’appareil, contenu de collection, identifiant de montre, URL d’article ou d’annonce, recherche, photo, document, entrée de journal, audio, mesure, reçu ou identifiant de transaction.
 
 Chaque nouveau lancement de l’app crée une session. Un retour après moins de cinq minutes en arrière-plan conserve la session et enregistre sa reprise. Après au moins cinq minutes, une nouvelle session est créée. Nous n’utilisons pas ce code pour vous identifier ou relier vos activités entre sessions.
 

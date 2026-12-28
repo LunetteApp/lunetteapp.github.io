@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** October 19, 2026
+**Last updated:** December 24, 2026
 
 Michael Siddi in Italy is responsible for the personal data described here. For privacy questions or requests, email [hello@michaelsiddi.com](mailto:hello@michaelsiddi.com).
 
@@ -10,7 +10,7 @@ Camera, photos, microphone and location are used only for the features that ask 
 
 The app connects to public time servers, Lunette's API for catalog updates, news, templates and exchange rates and listing sites you add to your Wishlist. These services receive technical connection data such as your IP address. Our website host and Google Fonts can receive similar data. The app never sends your collection to us.
 
-Usage statistics help us improve Lunette. Events record a fixed action name, a UTC timestamp and an order number, for example opening news, saving a watch, using the audio timegrapher or completing a Pro purchase. Each session has a randomly generated code and a start time. Requests also identify the app version, operating system version and distribution environment such as TestFlight. They contain no account or device identifier, collection contents, watch identifiers, article or listing URLs, search text, photos, documents, journal entries, audio, measurements, receipts or transaction identifiers.
+Usage statistics help us improve Lunette. Events record a fixed action name, a UTC timestamp and an order number, for example opening news, saving a watch or using the audio timegrapher. Each session has a randomly generated code and a start time. Requests also identify the app version, operating system version and distribution environment such as TestFlight. They contain no account or device identifier, collection contents, watch identifiers, article or listing URLs, search text, photos, documents, journal entries, audio, measurements, receipts or transaction identifiers.
 
 A fresh app launch creates a new session. Returning after less than five minutes in the background continues the same session and records a resume event. Returning after five minutes or more creates a new session. We do not use the session code to identify you or connect your activity across sessions.
 

@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Letzte Aktualisierung:** 19. Oktober 2026
+**Letzte Aktualisierung:** 24. Dezember 2026
 
 Für die hier beschriebenen personenbezogenen Daten ist Michael Siddi in Italien verantwortlich. Bei Fragen oder Anliegen zum Datenschutz schreibe an [hello@michaelsiddi.com](mailto:hello@michaelsiddi.com).
 
@@ -10,7 +10,7 @@ Kamera, Fotos, Mikrofon und Standort werden nur für die Funktionen genutzt, die
 
 Die App verbindet sich mit öffentlichen Zeitservern, mit der Lunette-API für Katalogupdates, Nachrichten, Vorlagen und Wechselkurse sowie mit Angebotsseiten, die du deiner Wunschliste hinzufügst. Diese Dienste erhalten technische Verbindungsdaten wie deine IP-Adresse. Auch unser Website-Host und Google Fonts können solche Daten erhalten. Die App sendet deine Sammlung nie an uns.
 
-Nutzungsstatistiken helfen uns, Lunette zu verbessern. Ereignisse enthalten einen festen Aktionsnamen, einen UTC-Zeitstempel und eine Reihenfolgenummer, etwa beim Öffnen von Nachrichten, Speichern einer Uhr, Verwenden der Audio-Zeitwaage oder Abschließen eines Pro-Kaufs. Jede Sitzung hat einen zufälligen Code und eine Startzeit. Anfragen enthalten auch App-Version, Betriebssystemversion und Vertriebsumgebung wie TestFlight. Sie enthalten weder Konto- noch Gerätekennungen, Sammlungsinhalte, Uhrenkennungen, Artikel- oder Inserat-URLs, Suchtexte, Fotos, Dokumente, Tagebucheinträge, Audio, Messwerte, Belege oder Transaktionskennungen.
+Nutzungsstatistiken helfen uns, Lunette zu verbessern. Ereignisse enthalten einen festen Aktionsnamen, einen UTC-Zeitstempel und eine Reihenfolgenummer, etwa beim Öffnen von Nachrichten, Speichern einer Uhr oder Verwenden der Audio-Zeitwaage. Jede Sitzung hat einen zufälligen Code und eine Startzeit. Anfragen enthalten auch App-Version, Betriebssystemversion und Vertriebsumgebung wie TestFlight. Sie enthalten weder Konto- noch Gerätekennungen, Sammlungsinhalte, Uhrenkennungen, Artikel- oder Inserat-URLs, Suchtexte, Fotos, Dokumente, Tagebucheinträge, Audio, Messwerte, Belege oder Transaktionskennungen.
 
 Jeder neue App-Start beginnt eine neue Sitzung. Bei einer Rückkehr nach weniger als fünf Minuten im Hintergrund läuft dieselbe Sitzung weiter und die Fortsetzung wird erfasst. Nach mindestens fünf Minuten beginnt eine neue Sitzung. Wir verwenden den Code nicht zur Identifizierung oder zur Verknüpfung verschiedener Sitzungen.
 
