@@ -1,6 +1,6 @@
 {
-  "content_hash": "0b4b53bcdf887c25c10b938c164cb9638ab8a83bea326ff6fa4fc010cdce2d53",
-  "last_updated": "2026-12-29T06:46:47.758Z",
+  "content_hash": "53c6ae5922235c2b391b81c77c39eb8bdaa414f9a9a88983f7cfe8f41e76491b",
+  "last_updated": "2026-12-29T08:46:36.589Z",
   "premium": {
     "links": []
   },
@@ -10,7 +10,7 @@
       "lang": "en",
       "estimated_articles_per_day": 3.3,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-29T06:00:13.000Z"
+      "latest_article_at": "2026-12-29T08:00:19.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T08:01:08.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-29T08:01:30.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -128,7 +128,7 @@
       "source_name": "Mr Montre",
       "lang": "fr",
       "estimated_articles_per_day": 0.8,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-29T06:30:00.000Z"
     },
     {
@@ -175,6 +175,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Team aBlogtoWatch’s Picks: The Weirdest Watches Of 2026",
+      "url": "https://www.ablogtowatch.com/team-ablogtowatchs-picks-the-weirdest-watches-of-2026/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/04/H-Moser-Cie-Streamliner-Pump-Reebok-WWG26-WIT-crop-1-5-768x512.jpg",
+      "peek_preview": "It’s been a shifting, experimental year for the watch industry in 2026. Amid more collaborative designs than ever before, exotic new complications, and more bizarre licensed partnerships than you can shake a stick at, t...",
+      "categories": [
+        "ABTW Editors' Lists",
+        "Watch Releases 2026"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-29T08:01:30.000Z",
+      "score_quality": 43,
+      "score_notif": 23,
+      "cluster": "20261229-2ad3dd3a8a88",
+      "cluster_main": true
+    },
+    {
+      "title": "Introducing: The Ultramarine Beluga",
+      "url": "https://www.fratellowatches.com/introducing-the-ultramarine-beluga/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Ultramarine-Beluga-9.jpg",
+      "peek_preview": "A brand called Ultramarine that does not make a dive watch… Maybe stranger things have happened in watchland, but this always felt like a missing piece. Finally, though, Ultramarine releases its debut diver. It does not...",
+      "categories": [
+        "Watch Releases",
+        "Watch Releases 2026"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-29T08:00:19.000Z",
+      "score_quality": 72,
+      "score_notif": 64,
+      "cluster": "20261229-c5e083d1c9b9",
+      "cluster_main": true
+    },
     {
       "title": "6 montres ovales accessibles alternatives à la Cartier Baignoire",
       "url": "https://www.welovewatches.fr/6-montres-ovales-accessibles-alternatives-a-la-cartier-baignoire.html",
@@ -490,7 +526,7 @@
       "featured": false,
       "published_at": "2026-12-28T08:01:08.000Z",
       "score_quality": 74,
-      "score_notif": 46,
+      "score_notif": 34,
       "cluster": "20261228-f4d5e7b1f93c",
       "cluster_main": true
     },
@@ -1293,24 +1329,6 @@
       "score_quality": 52,
       "score_notif": 26,
       "cluster": "20261225-afe0ba9dda4f",
-      "cluster_main": true
-    },
-    {
-      "title": "Introducing The Laurent Ferrier Square Auto Jubilé: Mixing And Matching",
-      "url": "https://www.fratellowatches.com/laurent-ferrier-square-auto-jubile/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle1-kopie.jpg",
-      "peek_preview": "Mixing and matching can be a good idea, but it can also go horribly wrong. Nothing good comes from clashing combinations. When proportions, textures, or styles don’t work together, the result often feels chaotic or unin...",
-      "categories": [
-        "Watch Releases",
-        "Watch Releases 2026"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-25T06:00:43.000Z",
-      "score_quality": 78,
-      "score_notif": 34,
-      "cluster": "20261222-8f60379dbfd2",
       "cluster_main": true
     },
     {
@@ -2226,7 +2244,7 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261222-8f60379dbfd2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Grand Seiko è reale: un viaggio Hi-Beat!",
@@ -2439,23 +2457,6 @@
       "score_quality": 25,
       "score_notif": 7,
       "cluster": "20261221-10b1a9318607",
-      "cluster_main": true
-    },
-    {
-      "title": "Nezumi sharpens the Aviera Traveler GMT for its fourth generation",
-      "url": "https://timeandtidewatches.com/nezumi-aviera-gmt-introducing/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/nezumi-aviera-gmt.jpg",
-      "peek_preview": "Upgrading for its fourth generation, the Swedish micro brand brings us its latest vision of what an affordable true GMT looks like. The post Nezumi sharpens the Aviera Traveler GMT for its fourth generation appeared fir...",
-      "categories": [
-        "Introducing"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-21T14:30:55.000Z",
-      "score_quality": 63,
-      "score_notif": 34,
-      "cluster": "20261221-039304e6f9d4",
       "cluster_main": true
     }
   ]
