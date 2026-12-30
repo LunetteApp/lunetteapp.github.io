@@ -1,6 +1,6 @@
 {
-  "content_hash": "6c04b69da87df132c538f4b100a1151518c448b72bfce40f985b9e21005fa1ae",
-  "last_updated": "2026-12-30T19:46:57.588Z",
+  "content_hash": "6480b3cea5c32135db64c44fd1e9aa4ed5cb49ee2c2a7a8f97d3a7b0d777a9dc",
+  "last_updated": "2026-12-30T20:47:11.598Z",
   "premium": {
     "links": []
   },
@@ -15,8 +15,8 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1.3,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T19:00:18.000Z"
     },
     {
@@ -65,8 +65,8 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T18:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T14:59:58.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T16:09:11.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Essays: The Brand Everyone Was Talking About This Year",
+      "url": "https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
+      "image": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "From A-listers to collectors and everyone in between, 2026 kept coming back to Vacheron Constantin.",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-30T20:00:00.000Z",
+      "score_quality": 55,
+      "score_notif": 24,
+      "cluster": "20261230-111c880daab2",
+      "cluster_main": true
+    },
     {
       "title": "My Year in Watches: The View from the Other Side",
       "url": "https://wornandwound.com/my-year-in-watches-the-view-from-the-other-side/",
@@ -222,6 +237,34 @@
       "score_quality": 63,
       "score_notif": 31,
       "cluster": "20261230-5b5d9686c7d5",
+      "cluster_main": true
+    },
+    {
+      "title": "Trump Watches: „Eine der besten Uhren, die je hergestellt wurden“. Wirklich?",
+      "url": "https://www.uhrenkosmos.com/trump-watches-victory-tourbillon-und-fight/",
+      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2024/09/Trump-Watches-mit-Donald-Trump.jpg",
+      "peek_preview": "Donald Trump hat eine Uhrenmarke, und an Heiligabend 2026 nannte er die Trump Watch sogar seine Lieblingsuhr. Wir haben nachgesehen: Was wurde aus dem 100.000-Dollar-Tourbillon und das kosten die Trump Uhren heute.",
+      "categories": [
+        "BA111OD",
+        "Chrono Sapiens",
+        "Time Out",
+        "Watch of Fame",
+        "Ba111od",
+        "Donald Trump",
+        "Tourbillon",
+        "Trump Fight Fight Fight",
+        "Trump Tourbillon",
+        "Trump Uhren",
+        "Trump Victory Tourbillon",
+        "Trump Watches"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-30T16:09:11.000Z",
+      "score_quality": 68,
+      "score_notif": 46,
+      "cluster": "20261230-5d33390cb7c5",
       "cluster_main": true
     },
     {
@@ -450,7 +493,7 @@
       "featured": false,
       "published_at": "2026-12-29T20:00:00.000Z",
       "score_quality": 72,
-      "score_notif": 41,
+      "score_notif": 34,
       "cluster": "20261229-eaef43b0540b",
       "cluster_main": true
     },
@@ -1268,21 +1311,6 @@
       "score_quality": 42,
       "score_notif": 26,
       "cluster": "20261227-4da9b49bf551",
-      "cluster_main": true
-    },
-    {
-      "title": "Year In Review: The #9 Story of '26: Volume 17 Feature — Panerai, The Art of Less",
-      "url": "https://www.hodinkee.com/articles/the-9-story-of-26-volume-17-feature-panerai-the-art-of-less",
-      "image": "https://hodinkee.imgix.net/uploads/articles/94d62b3f-1db9-47de-a0b4-cf5041c2ed07/Panerai-Feature.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "On Panerai, Italian industrial design, and the strange perfection of an object stripped to its essentials.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-27T14:00:00.000Z",
-      "score_quality": 68,
-      "score_notif": 24,
-      "cluster": "20261227-ea51df9896d1",
       "cluster_main": true
     },
     {
@@ -2419,28 +2447,6 @@
       "score_quality": 53,
       "score_notif": 23,
       "cluster": "20261222-113c659076c2",
-      "cluster_main": true
-    },
-    {
-      "title": "L’alta orologeria nel mirino degli hacker",
-      "url": "https://www.perpetualpassion.com/2026/12/22/rolex-omega-fp-journe-mbf-attacchi-hacker/",
-      "image": "https://www.perpetualpassion.com/wp-content/uploads/2026/12/01-Rolex-and-Architecture.jpg",
-      "peek_preview": "Una serie di incidenti informatici ha interessato alcune delle più importanti realtà dell’orologeria svizzera, riportando al centro del [...] L'articolo L’alta orologeria nel mirino degli hacker proviene da PERPETUAL PA...",
-      "categories": [
-        "F.P. Journe",
-        "MB&F",
-        "News",
-        "news",
-        "Omega",
-        "Rolex"
-      ],
-      "source_name": "Perpetual Passion",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-22T12:13:37.000Z",
-      "score_quality": 58,
-      "score_notif": 34,
-      "cluster": "20261222-05322c44fc73",
       "cluster_main": true
     }
   ]
