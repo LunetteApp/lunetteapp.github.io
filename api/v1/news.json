@@ -1,6 +1,6 @@
 {
-  "content_hash": "5261eda48b98cb7a6fda643be87116f5ad5d90554d1c650fd5ac6c291f095292",
-  "last_updated": "2026-12-29T20:46:31.961Z",
+  "content_hash": "387fc56e4c2f64887e0d743cc9ef2c03ed18dfb71d0a611c2ee4d344efaa784d",
+  "last_updated": "2026-12-30T01:47:04.025Z",
   "premium": {
     "links": []
   },
@@ -44,7 +44,7 @@
       "source_name": "Teddy Baldassarre",
       "lang": "en",
       "estimated_articles_per_day": 0.7,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-29T19:48:45.000Z"
     },
     {
@@ -65,15 +65,15 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-29T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.9,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T01:00:25.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T01:00:15.000Z"
     },
     {
       "source_name": "Time+Tide",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Shaping the Tourbillon: Auguste Grether",
+      "url": "https://watchesbysjx.com/2026/12/historical-tourbillon-constructors-auguste-grether.html",
+      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/auguste-grether-tourbillon-header-3x2-v2-300x200.jpg",
+      "peek_preview": "On September 19, 1875, a costing sheet credited Auguste Grether of Les Ponts-de-Martel with 650 francs for a tourbillon. The sheet is a printed form kept for a single watch — movement No. 14’166 — which began as a 20-li...",
+      "categories": [
+        "Knowledge"
+      ],
+      "source_name": "SJX Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-30T01:00:15.000Z",
+      "score_quality": 88,
+      "score_notif": 28,
+      "cluster": "20261230-e59db4ee2262",
+      "cluster_main": true
+    },
     {
       "title": "Gatherings: An Evening With Blancpain's Carrousel Incliné Brings A New Angle To 57th Street",
       "url": "https://www.hodinkee.com/articles/blancpain-new-york-gatherings-incline",
@@ -2454,23 +2471,6 @@
       "score_quality": 47,
       "score_notif": 22,
       "cluster": "20261222-7269d53fdb9b",
-      "cluster_main": true
-    },
-    {
-      "title": "Eberhard & Co. Tazio Nuvolari: il tempo di una leggenda senza rivali",
-      "url": "https://italianwatchspotter.com/eberhard-tazio-nuvolari-cronografo-40-mm/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/image-122-1024x901.png",
-      "peek_preview": "Ci sono uomini le cui imprese hanno finito per assumere i contorni della leggenda, protagonisti di un’epoca che ancora oggi vorremmo aver avuto la fortuna di vivere. Un’epoca in cui le corse automobilistiche erano una q...",
-      "categories": [
-        "Nuovi Orologi 2026"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-22T07:00:00.000Z",
-      "score_quality": 34,
-      "score_notif": 34,
-      "cluster": "20261222-f9ae30e94f7e",
       "cluster_main": true
     }
   ]
