@@ -1,6 +1,6 @@
 {
-  "content_hash": "209764c56e7563377ba966523c0d11fbb2d97792ece5aba418adf4cc5521c09e",
-  "last_updated": "2026-12-30T10:46:46.419Z",
+  "content_hash": "575829e8eccd0529b1904e871307ebc8da41dd371e006931aa2511d118f724e7",
+  "last_updated": "2026-12-30T11:46:38.869Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T10:00:37.000Z"
     },
     {
@@ -114,8 +114,8 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.5,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T10:55:21.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T10:54:15.000Z"
     },
     {
       "source_name": "Italian Watch Spotter",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Il nuovo Tazio Nuvolari di Eberhard & Co. e la lezione dei cruscotti da corsa",
+      "url": "https://giornaleorologi.it/2026/12/30/eberhard-co-tazio-nuvolari/",
+      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/Eberhard_Tazio_Nuvolari_Cover_1200x800-1024x683.jpg",
+      "peek_preview": "Per l'articolo completo - Il nuovo Tazio Nuvolari di Eberhard & Co. e la lezione dei cruscotti da corsa Tutti conoscono l’esperienza di Eberhard & Co. nei cronografi. Fin dall’inizio del Novecento, la Maison de l’Aigle...",
+      "categories": [
+        "Attualità"
+      ],
+      "source_name": "Giornale degli Orologi",
+      "lang": "it",
+      "featured": false,
+      "published_at": "2026-12-30T10:54:15.000Z",
+      "score_quality": 58,
+      "score_notif": 63,
+      "cluster": "20261230-7192ae8b34f2",
+      "cluster_main": true
+    },
     {
       "title": "Hands-On With The Favre Leuba Sea Sky Revival In Green",
       "url": "https://www.fratellowatches.com/hands-on-with-the-favre-leuba-sea-sky-revival-in-green/",
@@ -2441,27 +2458,6 @@
       "score_quality": 67,
       "score_notif": 34,
       "cluster": "20261222-8f60379dbfd2",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: Bravur Grand Tour Chronograph Gets A New Bracelet With The Grimpeur Edition",
-      "url": "https://www.ablogtowatch.com/hands-on-bravur-grand-tour-chronograph-gets-a-new-bracelet-with-the-grimpeur-edition/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Bravur-Grand-Tour-Grimpeur-RAZ-Crop-06-768x346.jpg",
-      "peek_preview": "The Swedes at Bravur are back with another edition of the Grand Tour chronograph. As with the previous iterations, the new Bravur Grand Tour Grimpeur chronograph incorporates a bounty of cycling easter eggs without ruin...",
-      "categories": [
-        "Hands-On",
-        "Chronograph Watches",
-        "Watch Releases 2026",
-        "Watch Reviews Over $500",
-        "Watches & Sports"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T08:01:48.000Z",
-      "score_quality": 69,
-      "score_notif": 34,
-      "cluster": "20261222-d9c63acac1f9",
       "cluster_main": true
     }
   ]
