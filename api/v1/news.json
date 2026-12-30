@@ -1,6 +1,6 @@
 {
-  "content_hash": "6990508080d2f0881f091051cca49ea9b517077912359a10252a31e4ce283b90",
-  "last_updated": "2026-12-30T07:46:30.448Z",
+  "content_hash": "1d02875df94545e2d8f7d34509c3aef004badd7507d4e61a8f53da7186b1a605",
+  "last_updated": "2026-12-30T08:46:28.775Z",
   "premium": {
     "links": []
   },
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 2.8,
+      "estimated_articles_per_day": 2.7,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-29T16:00:47.000Z"
     },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-29T08:01:30.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T08:01:28.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T07:01:05.000Z"
     },
     {
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Year In Review: The 10 Articles aBlogtoWatch Readers Commented On The Most",
+      "url": "https://www.ablogtowatch.com/year-in-review-the-10-articles-ablogtowatch-readers-commented-on-the-most-2/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2023/02/WCR-Essentials-2-768x511.jpg",
+      "peek_preview": "Ah, the comments section. No matter what site you go to, it’s where you can find the widest variety of humanity, though it often skews toward the depraved and combative. aBlogtoWatch is fortunate that our comments secti...",
+      "categories": [
+        "ABTW Editors' Lists"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-30T08:01:28.000Z",
+      "score_quality": 24,
+      "score_notif": 12,
+      "cluster": "20261230-b4cf9d6c2db5",
+      "cluster_main": true
+    },
     {
       "title": "Our 6 favourite Time+Tide videos of 2026",
       "url": "https://timeandtidewatches.com/our-6-favourite-timetide-videos-of-2026-lists/",
@@ -548,7 +565,7 @@
       "featured": false,
       "published_at": "2026-12-29T08:00:19.000Z",
       "score_quality": 72,
-      "score_notif": 64,
+      "score_notif": 34,
       "cluster": "20261229-c5e083d1c9b9",
       "cluster_main": true
     },
@@ -2421,7 +2438,7 @@
       "score_quality": 67,
       "score_notif": 34,
       "cluster": "20261222-8f60379dbfd2",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "Hands-On: Bravur Grand Tour Chronograph Gets A New Bracelet With The Grimpeur Edition",
@@ -2442,26 +2459,6 @@
       "score_quality": 69,
       "score_notif": 34,
       "cluster": "20261222-d9c63acac1f9",
-      "cluster_main": true
-    },
-    {
-      "title": "Laurent Ferrier Square Auto Jubilé: 80th Anniversary Watch",
-      "url": "https://deployant.com/laurent-ferrier-square-auto-jubile-80th-anniversary/?utm_source=rss&utm_medium=rss&utm_campaign=laurent-ferrier-square-auto-jubile-80th-anniversary",
-      "image": "https://deployant.com/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle1-for-deployant.jpeg",
-      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors The Laurent Ferrier Square Auto Jubilé marks the watchmaker's 80th birthday with a bronze-green dial, revised hands and indexes, and the first date display in...",
-      "categories": [
-        "Announcements",
-        "News",
-        "Watches",
-        "Laurent Ferrier"
-      ],
-      "source_name": "Deployant",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "score_quality": 74,
-      "score_notif": 34,
-      "cluster": "20261222-8f60379dbfd2",
       "cluster_main": true
     }
   ]
