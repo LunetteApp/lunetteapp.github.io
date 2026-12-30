@@ -1,6 +1,6 @@
 {
-  "content_hash": "3ec379954f357a6fd809d9002e7c9790621558d865b2747d3552b59048946571",
-  "last_updated": "2026-12-30T14:47:16.520Z",
+  "content_hash": "755c4e8c0f86cefd29ca5bb7f4b29547a90129bb62fcfcba71bdd74bae014f10",
+  "last_updated": "2026-12-30T15:46:56.565Z",
   "premium": {
     "links": []
   },
@@ -29,7 +29,7 @@
     {
       "source_name": "aBlogtoWatch",
       "lang": "en",
-      "estimated_articles_per_day": 2,
+      "estimated_articles_per_day": 1.9,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T08:01:28.000Z"
     },
@@ -65,7 +65,7 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T14:00:00.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T14:30:59.000Z"
     },
     {
@@ -141,9 +141,9 @@
     {
       "source_name": "Uhrenkosmos",
       "lang": "de",
-      "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-29T13:32:12.000Z"
+      "estimated_articles_per_day": 1.4,
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T14:59:58.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -2435,27 +2435,6 @@
       "score_quality": 64,
       "score_notif": 27,
       "cluster": "20261222-531ca0c7618a",
-      "cluster_main": true
-    },
-    {
-      "title": "Patek Philippe 7129J: l’audacia di un classico",
-      "url": "https://giornaleorologi.it/2026/12/22/patek-philippe-7129j/",
-      "image": "https://giornaleorologi.it/wp-content/uploads/2026/12/Patek_7129J_apertura_1200x800-1024x683.jpg",
-      "peek_preview": "Per l'articolo completo - Patek Philippe 7129J: l’audacia di un classico Fino a che punto si può cambiare l’aspetto di un classico senza alterarne l’identità? Il nuovo Ore del Mondo Patek Philippe 7129J-001 è un caso em...",
-      "categories": [
-        "Attualità",
-        "Calibro 240 HU",
-        "Louis Cottier",
-        "Ore del Mondo",
-        "Patek Philippe"
-      ],
-      "source_name": "Giornale degli Orologi",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-22T10:27:52.000Z",
-      "score_quality": 48,
-      "score_notif": 34,
-      "cluster": "20261222-edb0736abed5",
       "cluster_main": true
     }
   ]
