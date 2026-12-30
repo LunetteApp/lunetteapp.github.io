@@ -1,6 +1,6 @@
 {
-  "content_hash": "575829e8eccd0529b1904e871307ebc8da41dd371e006931aa2511d118f724e7",
-  "last_updated": "2026-12-30T11:46:38.869Z",
+  "content_hash": "71d4c8952a8f41fbd2061f53dffdcd1cb8fb01568d03086d35917920540e7465",
+  "last_updated": "2026-12-30T13:46:57.352Z",
   "premium": {
     "links": []
   },
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-29T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -114,7 +114,7 @@
       "source_name": "Giornale degli Orologi",
       "lang": "it",
       "estimated_articles_per_day": 0.5,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T10:54:15.000Z"
     },
     {
@@ -175,6 +175,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Longines Master Collection Year of the Goat 2027",
+      "url": "https://deployant.com/longines-master-collection-year-of-the-goat-2027/?utm_source=rss&utm_medium=rss&utm_campaign=longines-master-collection-year-of-the-goat-2027",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/MasterCollection_YearGoat2027_L2.950.4.69.2_L2.449.4.89.2_ATL_sRGB_4x3-2-for-deployant.jpeg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors Longines marks the 2027 Year of the Goat with two Master Collection editions in 41mm and 30mm sizes. Created with Chinese artist Zhao Ning, the watches featur...",
+      "categories": [
+        "Announcements",
+        "News",
+        "Watches",
+        "longines"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-30T13:30:00.000Z",
+      "score_quality": 63,
+      "score_notif": 62,
+      "cluster": "20261230-d728627271c8",
+      "cluster_main": true
+    },
     {
       "title": "Il nuovo Tazio Nuvolari di Eberhard & Co. e la lezione dei cruscotti da corsa",
       "url": "https://giornaleorologi.it/2026/12/30/eberhard-co-tazio-nuvolari/",
@@ -530,7 +550,7 @@
       "featured": false,
       "published_at": "2026-12-29T13:30:00.000Z",
       "score_quality": 67,
-      "score_notif": 61,
+      "score_notif": 34,
       "cluster": "20261229-db0c9eac0503",
       "cluster_main": true
     },
@@ -2435,29 +2455,6 @@
       "score_quality": 48,
       "score_notif": 34,
       "cluster": "20261222-edb0736abed5",
-      "cluster_main": true
-    },
-    {
-      "title": "Laurent Ferrier Square Auto Jubilé: Eine runde Sache",
-      "url": "https://www.uhrenkosmos.com/laurent-ferrier-square-auto-jubile-in-rotgold/",
-      "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Laurent-Ferrier-Square-Auto-Jubile-Aufmacher.jpg",
-      "peek_preview": "Laurent Ferrier feiert seinen 80. Geburtstag, und die Marke lanciert zu diesem Anlass eine Uhr: Die Square Auto Jubilé kommt in Rotgold, mit bronzegrünem Zifferblatt, neuen Zeigern und dem ersten Datum der Square-Kollek...",
-      "categories": [
-        "Dresswatches",
-        "Laurent Ferrier",
-        "Golduhr",
-        "Independent",
-        "Laurent Ferrier Square Auto Jubilé",
-        "Mikrorotor",
-        "Rotgold"
-      ],
-      "source_name": "Uhrenkosmos",
-      "lang": "de",
-      "featured": false,
-      "published_at": "2026-12-22T09:50:35.000Z",
-      "score_quality": 67,
-      "score_notif": 34,
-      "cluster": "20261222-8f60379dbfd2",
       "cluster_main": true
     }
   ]
