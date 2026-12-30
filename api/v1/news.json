@@ -1,6 +1,6 @@
 {
-  "content_hash": "387fc56e4c2f64887e0d743cc9ef2c03ed18dfb71d0a611c2ee4d344efaa784d",
-  "last_updated": "2026-12-30T01:47:04.025Z",
+  "content_hash": "aaf773d20a961ead92ed259ee90af1642c9c195db580d62adec6402a29c914ce",
+  "last_updated": "2026-12-30T06:46:36.640Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-29T14:00:03.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-30T06:00:32.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -72,7 +72,7 @@
       "source_name": "SJX Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.9,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T01:00:15.000Z"
     },
     {
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "The Watch And The Wearer: The Mary Rose Diver’s Rolex MilSub",
+      "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-the-mary-rose-divers-rolex-milsub/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Rolex-Milsub-Cover.jpg",
+      "peek_preview": "Military Submariners are some of the most hunted Rolex watches out there. Most are discussed by their markings and serial numbers. This one is better known for the man who wore it and the famous shipwreck he dived on. T...",
+      "categories": [
+        "People",
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-30T06:00:32.000Z",
+      "score_quality": 72,
+      "score_notif": 28,
+      "cluster": "20261230-58b687042a86",
+      "cluster_main": true
+    },
     {
       "title": "Shaping the Tourbillon: Auguste Grether",
       "url": "https://watchesbysjx.com/2026/12/historical-tourbillon-constructors-auguste-grether.html",
@@ -2444,33 +2462,6 @@
       "score_quality": 74,
       "score_notif": 34,
       "cluster": "20261222-8f60379dbfd2",
-      "cluster_main": true
-    },
-    {
-      "title": "Grand Seiko è reale: un viaggio Hi-Beat!",
-      "url": "https://italianwatchspotter.com/grand-seiko-viaggio-manifatture-giappone/",
-      "image": "https://italianwatchspotter.com/wp-content/uploads/2026/12/IMG_3452-edited-1024x768.jpeg",
-      "peek_preview": "Nel 2010 Grand Seiko si presenta ufficialmente al pubblico internazionale, dopo essere stato per decenni un brand riservato esclusivamente al mercato nipponico. Sono sempre stato vicino al brand giapponese e sono cresci...",
-      "categories": [
-        "Interviste",
-        "Evolution 9",
-        "Giappone",
-        "grand seiko",
-        "Grand Seiko Kodo",
-        "Hi-Beat",
-        "Manifatture Orologiere",
-        "Orologeria Giapponese",
-        "Reportage",
-        "seiko",
-        "Spring Drive"
-      ],
-      "source_name": "Italian Watch Spotter",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "score_quality": 47,
-      "score_notif": 22,
-      "cluster": "20261222-7269d53fdb9b",
       "cluster_main": true
     }
   ]
