@@ -1,6 +1,6 @@
 {
-  "content_hash": "0c0b14ace28b7273f48b99ed53d264654a02ab9c623e26d53d1e27e37d2730a3",
-  "last_updated": "2026-12-31T14:46:40.187Z",
+  "content_hash": "47f893b5c85f219bf14be99b8b1af17319fdff7badfbea8bbabb095228f56af8",
+  "last_updated": "2026-12-31T15:47:02.626Z",
   "premium": {
     "links": []
   },
@@ -66,7 +66,7 @@
       "lang": "en",
       "estimated_articles_per_day": 2.3,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-31T14:00:01.000Z"
+      "latest_article_at": "2026-12-31T15:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -79,15 +79,15 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-31T14:30:44.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T16:15:26.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T14:50:09.000Z"
     },
     {
       "source_name": "Perpetual Passion",
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-31T14:04:21.000Z"
     },
     {
@@ -175,6 +175,38 @@
     }
   ],
   "items": [
+    {
+      "title": "Video: The Watch I Wore Most In 2026, By Members Of The Hodinkee Family Around The World",
+      "url": "https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
+      "image": "https://hodinkee.imgix.net/uploads/articles/fb3e65ef-92f1-49e5-87b9-91449c6dc33d/Watch-I-Wore-Most-2026-Thumbnail_16x9-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "Our annual tradition is back and features a record number of watches!",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T15:00:00.000Z",
+      "score_quality": 34,
+      "score_notif": 24,
+      "cluster": "20261231-3f72ce4daf06",
+      "cluster_main": true
+    },
+    {
+      "title": "From the Editor: My Hour on SUPERLATIVE—Maybe You Collect Watches for the Wrong Reasons",
+      "url": "https://www.watchcollectinglifestyle.com/home/watch-collecting-superlative-podcast-about",
+      "image": "https://images.squarespace-cdn.com/content/v1/512f9596e4b0ed945e3306aa/1798728235543-RI2W6GAROSFD3BELMT1K/Superlative+Podcast+Watch+Collecting+Halim+Trujillo.jpg?format=1500w",
+      "peek_preview": "Some conversations take thirteen years to make. I first met Ariel Adams, founder of aBlogtoWatch, at the salon in Geneva in 2014, about a year after I launched Watch Collecting Lifestyle. He recently invited me onto his...",
+      "categories": [
+        "From the Editor"
+      ],
+      "source_name": "Watch Collecting Lifestyle",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T14:50:09.000Z",
+      "score_quality": 44,
+      "score_notif": 26,
+      "cluster": "20261231-52e900966d17",
+      "cluster_main": true
+    },
     {
       "title": "The top 5 Grand Seiko watches of 2026 we went hands-on with",
       "url": "https://timeandtidewatches.com/the-top-5-grand-seiko-watches-of-2026-lists/",
@@ -1201,21 +1233,6 @@
       "score_quality": 71,
       "score_notif": 34,
       "cluster": "20261228-f4bddbf3508a",
-      "cluster_main": true
-    },
-    {
-      "title": "Year In Review: The #7 Story of '26: Talking Watches With Pusha T – On Rolex, Rap, And The Luxury Of Time",
-      "url": "https://www.hodinkee.com/articles/the-7-story-of-26-talking-watches-with-pusha-t-on-rolex-rap-and-the-luxury-of-time",
-      "image": "https://hodinkee.imgix.net/uploads/articles/69e164f1-6d4d-4a25-89f2-f40b903e2d73/TW-Pusha-T.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "The Clipse rapper has spent more than two decades putting watches into his lyrics. Now he sits down to explain the factory-set Rolexes, hard-earned grails, and collecting rules behind the references.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-28T14:00:00.000Z",
-      "score_quality": 60,
-      "score_notif": 26,
-      "cluster": "20261228-7c3d33ff63a6",
       "cluster_main": true
     },
     {
@@ -2416,25 +2433,6 @@
       "score_notif": 34,
       "cluster": "20261223-1b8046f60cc2",
       "cluster_main": false
-    },
-    {
-      "title": "Upmarket, Down Deep: Timex Deepwater Reef 200 Automatic Titanium Diver’s Watch Review",
-      "url": "https://www.ablogtowatch.com/upmarket-down-deep-timex-deepwater-reef-200-automatic-titanium-divers-watch-review/",
-      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-4-768x432.jpg",
-      "peek_preview": "Even though this article title mentions “upmarket,” the pictured timepiece isn’t the most expensive dive watch currently offered by Timex. That honor currently goes to the Timex Deepwater Meridian 300 Titanium HEV Autom...",
-      "categories": [
-        "Wrist Time Reviews",
-        "Dive Watches",
-        "Watch Reviews Over $500"
-      ],
-      "source_name": "aBlogtoWatch",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-23T08:01:05.000Z",
-      "score_quality": 74,
-      "score_notif": 28,
-      "cluster": "20261223-82fe295d551d",
-      "cluster_main": true
     }
   ]
 }
