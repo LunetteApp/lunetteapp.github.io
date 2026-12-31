@@ -1,6 +1,6 @@
 {
-  "content_hash": "5702f086f7eb03a8d52dc079a40089fe4cc133678008fe3baedbe28e6192aa20",
-  "last_updated": "2026-12-31T13:47:13.356Z",
+  "content_hash": "0c0b14ace28b7273f48b99ed53d264654a02ab9c623e26d53d1e27e37d2730a3",
+  "last_updated": "2026-12-31T14:46:40.187Z",
   "premium": {
     "links": []
   },
@@ -37,7 +37,7 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-31T13:10:38.000Z"
     },
     {
@@ -58,15 +58,15 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-31T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T20:00:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T14:00:01.000Z"
     },
     {
       "source_name": "SJX Watches",
@@ -80,7 +80,7 @@
       "lang": "en",
       "estimated_articles_per_day": 2.1,
       "new_articles_since_last_update": 1,
-      "latest_article_at": "2026-12-31T12:00:22.000Z"
+      "latest_article_at": "2026-12-31T14:30:44.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T16:09:11.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T14:04:21.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -175,6 +175,60 @@
     }
   ],
   "items": [
+    {
+      "title": "The top 5 Grand Seiko watches of 2026 we went hands-on with",
+      "url": "https://timeandtidewatches.com/the-top-5-grand-seiko-watches-of-2026-lists/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/08/Grand-Seiko-Evolution-9-2026-Core-Lineup-Refresh-23.jpg",
+      "peek_preview": "As Time+Tide's resident Grand Seikophile, Zach shares his top 5 Grand Seiko watches launched in 2026 that we went hands-on with. The post The top 5 Grand Seiko watches of 2026 we went hands-on with appeared first on Tim...",
+      "categories": [
+        "Lists"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T14:30:44.000Z",
+      "score_quality": 54,
+      "score_notif": 27,
+      "cluster": "20261231-0f6af679b539",
+      "cluster_main": true
+    },
+    {
+      "title": "Uhrenjahr 2026: 48 Uhren, die Lust auf 2027 machen",
+      "url": "https://www.uhrenkosmos.com/uhrenjahr-2026-rueckblick-48-uhren/",
+      "image": "https://www.youtube.com/embed/NEvNPlnXviI",
+      "peek_preview": "Schwanengesang? Von wegen. 48 Uhren aus zwölf Monaten zeigen, wie bunt, überraschend und einfallsreich das Uhrenjahr 2026 war. Ohne Vorgabe, ohne Jury, aber mit viel Vorfreude auf 2027.",
+      "categories": [
+        "Uhren",
+        "Jahresrückblick Uhren",
+        "Rückblick 2026",
+        "Uhren des Jahres",
+        "Uhren des Jahres 2026",
+        "Uhrenjahr 2026"
+      ],
+      "source_name": "Uhrenkosmos",
+      "lang": "de",
+      "featured": false,
+      "published_at": "2026-12-31T14:04:21.000Z",
+      "score_quality": 48,
+      "score_notif": 24,
+      "cluster": "20261231-9b50c23d4ed5",
+      "cluster_main": true
+    },
+    {
+      "title": "Year In Review: The #1 Story of '26: Talking Watches With Brad Pitt And David Fincher",
+      "url": "https://www.hodinkee.com/articles/the-1-story-of-26-talking-watches-with-brad-pitt-and-david-fincher",
+      "image": "https://hodinkee.imgix.net/uploads/articles/f10bd12e-4b55-4b12-a34f-b68a90a3e087/L1005518.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+      "peek_preview": "A behind-the-scenes look at the watches of 'The Further Mis-Adventures of Cliff Booth.\"",
+      "categories": [],
+      "source_name": "HODINKEE",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T14:00:01.000Z",
+      "score_quality": 78,
+      "score_notif": 29,
+      "cluster": "20261231-fbcddbb3abde",
+      "cluster_main": true
+    },
     {
       "title": "Countdown: Top 10 Most Popular Posts for 2026",
       "url": "https://deployant.com/top-10-most-popular-posts-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-most-popular-posts-2026",
@@ -1381,21 +1435,6 @@
       "cluster_main": true
     },
     {
-      "title": "Year In Review: The #8 Story of '26: Making A Tudor — A Behind-The-Scenes Look, From Raw Material To Finished Product [Video]",
-      "url": "https://www.hodinkee.com/articles/the-8-story-of-26-making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-vide",
-      "image": "https://hodinkee.imgix.net/uploads/articles/998a7cb4-8b2f-47a8-9147-020ccc6f7b7c/Making-Tudor.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-      "peek_preview": "In this video, we spend multiple days inside Tudor's Swiss manufacturing network, watching the case, dial, and movement of a single watch come together.",
-      "categories": [],
-      "source_name": "HODINKEE",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-27T18:00:00.000Z",
-      "score_quality": 78,
-      "score_notif": 31,
-      "cluster": "20261227-1b7a53608ecf",
-      "cluster_main": true
-    },
-    {
       "title": "Panerai und Sylvester Stallone: Dieser Zufall hatte ein Drehbuch",
       "url": "https://www.uhrenkosmos.com/panerai-und-sylvester-stallone-kein-zufall/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/Panerai-und-Sylvester-Stallone-Arnold-Schwarzenegger-Monty-Shadow-und-Johann-Rupert.jpg",
@@ -2145,23 +2184,6 @@
       "cluster_main": true
     },
     {
-      "title": "Zach’s top 5 Longines watches launched in 2026",
-      "url": "https://timeandtidewatches.com/top-5-longines-watches-launched-in-2026-lists/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/top-longines-watches-of-2026-feature.webp",
-      "peek_preview": "What were the best Longines watches of 2026? Zach serves up his top 5. No. 1 may not be much of a surprise, but what else made the list? The post Zach’s top 5 Longines watches launched in 2026 appeared first on Time+Tid...",
-      "categories": [
-        "Lists"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-24T07:01:39.000Z",
-      "score_quality": 30,
-      "score_notif": 22,
-      "cluster": "20261224-189eacb9d868",
-      "cluster_main": true
-    },
-    {
       "title": "La Mido Multifort TV Chronograph passe à l’orange",
       "url": "https://www.welovewatches.fr/la-mido-multifort-tv-chronograph-passe-a-lorange.html",
       "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-montre-mido-multifort-tv-chronograph-bleu-nuit-orange.jpg",
@@ -2412,36 +2434,6 @@
       "score_quality": 74,
       "score_notif": 28,
       "cluster": "20261223-82fe295d551d",
-      "cluster_main": true
-    },
-    {
-      "title": "Best of 2026: Conversations",
-      "url": "https://watchesbysjx.com/2026/12/best-of-2026-conversations.html",
-      "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-interviews-3x2-header-300x200.jpg",
-      "peek_preview": "Our best conversations of 2026 explored the decisions behind the watches, from product development and manufacturing to the practical limits of growth. Conversations with independent watchmakers, industry suppliers, and...",
-      "categories": [
-        "Opinions",
-        "1776 Atelier",
-        "A. Lange & Söhne",
-        "Audemars Piguet",
-        "Bulgari",
-        "Editorials",
-        "Greubel Forsey",
-        "Jacob & Co.",
-        "Jaeger-LeCoultre",
-        "Rexhep Rexhepi",
-        "Roventa-Henex",
-        "Vianney Halter",
-        "Year in review",
-        "Zenith"
-      ],
-      "source_name": "SJX Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-23T01:00:57.000Z",
-      "score_quality": 58,
-      "score_notif": 22,
-      "cluster": "20261223-695b794cb3d8",
       "cluster_main": true
     }
   ]
