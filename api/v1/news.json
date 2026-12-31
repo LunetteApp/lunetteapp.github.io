@@ -1,6 +1,6 @@
 {
-  "content_hash": "6480b3cea5c32135db64c44fd1e9aa4ed5cb49ee2c2a7a8f97d3a7b0d777a9dc",
-  "last_updated": "2026-12-30T20:47:11.598Z",
+  "content_hash": "bdb7d528d402060620fd3adb6252ad81f36171622a60c7853774cc4e198cc26a",
+  "last_updated": "2026-12-31T05:46:52.375Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.3,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T10:00:37.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T05:00:44.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -65,13 +65,13 @@
       "source_name": "HODINKEE",
       "lang": "en",
       "estimated_articles_per_day": 2.3,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T20:00:00.000Z"
     },
     {
       "source_name": "SJX Watches",
       "lang": "en",
-      "estimated_articles_per_day": 0.9,
+      "estimated_articles_per_day": 0.8,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T01:00:15.000Z"
     },
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-30T16:09:11.000Z"
     },
     {
@@ -162,7 +162,7 @@
     {
       "source_name": "webChronos",
       "lang": "ja",
-      "estimated_articles_per_day": 1.9,
+      "estimated_articles_per_day": 1.8,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-28T03:00:55.000Z"
     },
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Fratello Talks: How Much Does Watch Size Really Matter?",
+      "url": "https://www.fratellowatches.com/fratello-talks-how-much-does-watch-size-really-matter/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/01/Five-Watch-Collection-Nacho-Conde-Garzon.jpg",
+      "peek_preview": "Watch sizes have changed considerably over the decades. While smaller cases were once the norm, the past few decades have seen a steady appetite for larger watches. Today, though, the pendulum seems to be swinging back....",
+      "categories": [
+        "Podcast"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T05:00:44.000Z",
+      "score_quality": 58,
+      "score_notif": 26,
+      "cluster": "20261231-2304bff94e90",
+      "cluster_main": true
+    },
     {
       "title": "Essays: The Brand Everyone Was Talking About This Year",
       "url": "https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
@@ -2428,25 +2445,6 @@
       "score_quality": 65,
       "score_notif": 24,
       "cluster": "20261222-3f7378513cb0",
-      "cluster_main": true
-    },
-    {
-      "title": "My Year in Watches: Heralding in the Heritage Models for Both Modern and Vintage Collectors",
-      "url": "https://wornandwound.com/my-year-in-watches-heralding-in-the-heritage-models-for-both-modern-and-vintage-collectors/",
-      "image": "https://wornandwound.com/library/uploads/2026/03/WOLBROOK_JETFLYER_15.jpg",
-      "peek_preview": "Editor’s Note: In this end of year essay, Tommy DeMauro, a die-hard vintage enthusiast, reflects on the current state of the heritage reissue, and how they can still surprise and delight fans of both vintage and contemp...",
-      "categories": [
-        "Editorial",
-        "Best of 2026",
-        "My Year in Watches"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T15:00:16.000Z",
-      "score_quality": 53,
-      "score_notif": 23,
-      "cluster": "20261222-113c659076c2",
       "cluster_main": true
     }
   ]
