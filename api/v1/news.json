@@ -1,6 +1,6 @@
 {
-  "content_hash": "98bc2299b6c2b4fe2049e33c2680bc6379929c1cd75638b56328e40c22c142c9",
-  "last_updated": "2026-12-31T12:46:53.014Z",
+  "content_hash": "5702f086f7eb03a8d52dc079a40089fe4cc133678008fe3baedbe28e6192aa20",
+  "last_updated": "2026-12-31T13:47:13.356Z",
   "premium": {
     "links": []
   },
@@ -23,7 +23,7 @@
       "source_name": "Monochrome Watches",
       "lang": "en",
       "estimated_articles_per_day": 2.6,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2026-12-31T12:00:20.000Z"
     },
     {
@@ -37,8 +37,8 @@
       "source_name": "Unpolished Watches",
       "lang": "en",
       "estimated_articles_per_day": 0.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-28T17:14:24.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T13:10:38.000Z"
     },
     {
       "source_name": "Teddy Baldassarre",
@@ -58,8 +58,8 @@
       "source_name": "Deployant",
       "lang": "en",
       "estimated_articles_per_day": 1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T13:30:00.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T13:30:00.000Z"
     },
     {
       "source_name": "HODINKEE",
@@ -79,8 +79,8 @@
       "source_name": "Time+Tide",
       "lang": "en",
       "estimated_articles_per_day": 2.1,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2026-12-30T14:30:59.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2026-12-31T12:00:22.000Z"
     },
     {
       "source_name": "Watch Collecting Lifestyle",
@@ -175,6 +175,58 @@
     }
   ],
   "items": [
+    {
+      "title": "Countdown: Top 10 Most Popular Posts for 2026",
+      "url": "https://deployant.com/top-10-most-popular-posts-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-most-popular-posts-2026",
+      "image": "https://deployant.com/wp-content/uploads/2026/12/AdobeStock_583619601-Large.jpeg",
+      "peek_preview": "DEPLOYANT - The watch magazine for collectors, by collectors As 2026 draws to a close, we look back at the 10 most-read articles on Deployant this year. Japanese watches, G-SHOCK collaborations, Citizen reviews and watc...",
+      "categories": [
+        "Opinion",
+        "Watches",
+        "top 10"
+      ],
+      "source_name": "Deployant",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T13:30:00.000Z",
+      "score_quality": 14,
+      "score_notif": 5,
+      "cluster": "20261231-72327af84af6",
+      "cluster_main": true
+    },
+    {
+      "title": "15 Predictions and Rumors for 2027",
+      "url": "https://www.unpolishedwatches.com/p/15-predictions-and-rumors-for-2027",
+      "image": "https://substackcdn.com/image/fetch/$s_!LzOg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0658544-3750-42a0-8a3d-c69a9a01dcc9_2200x1440.png",
+      "peek_preview": "A smaller Patek Philippe perpetual calendar, a shrinking Rolex premium, and the brand I think passes Daniel Roth.",
+      "categories": [],
+      "source_name": "Unpolished Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T13:10:38.000Z",
+      "score_quality": 37,
+      "score_notif": 31,
+      "cluster": "20261231-80991bb97853",
+      "cluster_main": true
+    },
+    {
+      "title": "What defines the Avant-Garde in French watchmaking today?",
+      "url": "https://timeandtidewatches.com/what-defines-the-avant-garde-in-french-watchmaking-today-video/",
+      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/avant-garde-french-watchmaking-panel-1.jpg",
+      "peek_preview": "A lively discussion with four French watch brands that covers off some of the most creative areas of the industry today. The post What defines the Avant-Garde in French watchmaking today? appeared first on Time+Tide Wat...",
+      "categories": [
+        "Video",
+        "meta:short"
+      ],
+      "source_name": "Time+Tide",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2026-12-31T12:00:22.000Z",
+      "score_quality": 57,
+      "score_notif": 27,
+      "cluster": "20261231-d1e1f586b0b9",
+      "cluster_main": true
+    },
     {
       "title": "Recap – The Best Vintage-Inspired Watches of 2026",
       "url": "https://monochrome-watches.com/recap-best-vintage-inspired-watches-of-2026/",
@@ -455,7 +507,7 @@
       "featured": false,
       "published_at": "2026-12-30T13:30:00.000Z",
       "score_quality": 63,
-      "score_notif": 62,
+      "score_notif": 34,
       "cluster": "20261230-d728627271c8",
       "cluster_main": true
     },
@@ -2244,24 +2296,6 @@
       "cluster_main": true
     },
     {
-      "title": "Our top microbrand watches of 2026",
-      "url": "https://timeandtidewatches.com/our-top-microbrand-watches-of-2026/",
-      "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-best-microbrands-2026-2.jpg",
-      "peek_preview": "The Time+Tide editorial team picks its favourite microbrand watches of 2026, including releases from Furlan Marri, Studio Underd0g and Anoma. The post Our top microbrand watches of 2026 appeared first on Time+Tide Watch...",
-      "categories": [
-        "Lists",
-        "meta:boost"
-      ],
-      "source_name": "Time+Tide",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-23T14:30:36.000Z",
-      "score_quality": 33,
-      "score_notif": 22,
-      "cluster": "20261223-445294182bd5",
-      "cluster_main": true
-    },
-    {
       "title": "Business News: DKSH (Finally) Sells Maurice Lacroix",
       "url": "https://watchesbysjx.com/2026/12/dksh-maurice-lacroix-saat-saat.html",
       "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/maurice-lacroix-manufacture-Saignelegier-300x200.jpg",
@@ -2408,42 +2442,6 @@
       "score_quality": 58,
       "score_notif": 22,
       "cluster": "20261223-695b794cb3d8",
-      "cluster_main": true
-    },
-    {
-      "title": "Review: the Santurce Pitirre True GMT Automatic",
-      "url": "https://wornandwound.com/review/review-the-santurce-pitirre-true-gmt-automatic/",
-      "image": "https://wornandwound.com/library/uploads/2026/12/2026_11_Santurce_Pitirre_GMT_002_WR.jpg",
-      "peek_preview": "Across the Caribbean, the gray kingbird is known as el pitirre, a nickname that mimics the vocalizations that can be heard across the coastlines. The little flycatcher is beloved for a fearless ability to dive bomb inse...",
-      "categories": [
-        "Review",
-        "Santurce"
-      ],
-      "source_name": "Worn & Wound",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-22T19:00:39.000Z",
-      "score_quality": 76,
-      "score_notif": 33,
-      "cluster": "20261222-82245492369c",
-      "cluster_main": true
-    },
-    {
-      "title": "Gli orologi del 2026 di cui parleremo ancora tra dieci anni",
-      "url": "https://www.orologidiclasse.com/orologi-2026-da-ricordare/",
-      "image": "https://www.orologidiclasse.com/wp-content/uploads/2026/12/orologi-2026-da-ricordare-750x422.webp",
-      "peek_preview": "A dicembre, assegnati i premi del GPHG e passate le ultime novità, viene naturale fare un bilancio. Stavolta mi sono posto una domanda diversa: se nel dicembre del 2036 dovessi raccontare che cosa accadde di notabile ne...",
-      "categories": [
-        "Orologi e Passioni",
-        "Migliori"
-      ],
-      "source_name": "Orologi di Classe",
-      "lang": "it",
-      "featured": false,
-      "published_at": "2026-12-22T17:50:09.000Z",
-      "score_quality": 35,
-      "score_notif": 14,
-      "cluster": "20261222-903c8533a455",
       "cluster_main": true
     }
   ]
