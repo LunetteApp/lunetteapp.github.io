@@ -1,6 +1,6 @@
 {
-  "content_hash": "6ffd4583116a321f83f232b566bd9796f4aa5e6a0e6de0eaa7784c6587ef7b30",
-  "last_updated": "2027-01-01T20:47:03.075Z",
+  "content_hash": "57752f74ab64d4b2c49c2a132320c9956cccffa9f832b2cfe852c546d3b4c215",
+  "last_updated": "2027-01-01T21:46:41.701Z",
   "premium": {
     "links": []
   },
@@ -15,8 +15,8 @@
     {
       "source_name": "Worn & Wound",
       "lang": "en",
-      "estimated_articles_per_day": 1.3,
-      "new_articles_since_last_update": 1,
+      "estimated_articles_per_day": 1.2,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-01T20:00:41.000Z"
     },
     {
@@ -142,7 +142,7 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-01T20:15:13.000Z"
     },
     {
@@ -2437,6 +2437,21 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261221-21764f6168eb",
+      "cluster_main": true
+    },
+    {
+      "title": "ガーミンが衛星通信に対応するGPSウォッチの第3世代「MARQ Gen 3」全6モデルを発売",
+      "url": "https://www.webchronos.net/news/184081/",
+      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/MARQ3_Family_1.webp",
+      "peek_preview": "ガーミンは、最上位のプレミアムGPSウォッチ「MARQ Gen 3」全6モデルを2026年12月下旬から順次発売する。グレード5チタン製ケースにセラミックベゼルを組み合わせて高級感のある外装に仕上げており、LTE通信と衛 […]",
+      "categories": [],
+      "source_name": "webChronos",
+      "lang": "ja",
+      "featured": false,
+      "published_at": "2026-12-24T03:00:49.000Z",
+      "score_quality": 55,
+      "score_notif": 22,
+      "cluster": "20261224-b2d8f9dbc217",
       "cluster_main": true
     }
   ]
