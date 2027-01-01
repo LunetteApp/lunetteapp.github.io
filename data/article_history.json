@@ -16090,7 +16090,8 @@
       "categories": [
         "Lists",
         "LIST",
-        "meta"
+        "meta",
+        "meta:boost"
       ],
       "event_cluster_id": "20261230-93c042e6a809",
       "event_first_published_at": "2026-12-30T14:30:59.000Z",
@@ -16198,6 +16199,7 @@
         "grand seiko",
         "Jaeger-lecoultre",
         "LIST",
+        "meta:boost",
         "nomos",
         "rexhep rexhepi",
         "Vacheron Constantin"
@@ -24015,6 +24017,23 @@
       "scoring_pending": false,
       "clustering_pending": false,
       "marketing": true
+    },
+    "https://wornandwound.com/ebay-finds-vintage-watches-from-seiko-benrus-omega-and-more/": {
+      "url": "https://wornandwound.com/ebay-finds-vintage-watches-from-seiko-benrus-omega-and-more/",
+      "title": "eBay Finds: Vintage Watches from Seiko, Benrus, Omega, and More!",
+      "lang": "en",
+      "published_at": "2027-01-01T20:00:41.000Z",
+      "first_seen_at": "2027-01-01T20:46:03.000Z",
+      "categories": [
+        "Featured",
+        "eBay Finds"
+      ],
+      "event_cluster_id": "20270101-de2f04144916",
+      "event_first_published_at": "2027-01-01T20:00:41.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "marketing": true,
+      "topic_reviewed": true
     },
     "https://wornandwound.com/edward-r-murrows-gold-bulova-chronograph-hits-the-auction-block-next-month/": {
       "url": "https://wornandwound.com/edward-r-murrows-gold-bulova-chronograph-hits-the-auction-block-next-month/",
@@ -50499,6 +50518,26 @@
       "lang": "de",
       "published_at": "2026-06-25T11:35:53.000Z",
       "first_seen_at": "2026-06-25T11:35:53.000Z"
+    },
+    "https://www.uhrenkosmos.com/mido-multifort-tv-chronograph/": {
+      "url": "https://www.uhrenkosmos.com/mido-multifort-tv-chronograph/",
+      "title": "Mido Multifort TV Chronograph: Farbfernsehen fürs Handgelenk",
+      "lang": "de",
+      "published_at": "2027-01-01T20:15:13.000Z",
+      "first_seen_at": "2027-01-01T20:46:03.000Z",
+      "categories": [
+        "Chronographen",
+        "Luxus-Sportuhren",
+        "Mido",
+        "Automatik Chronograph",
+        "Mido Multifort TV",
+        "Mido Multifort TV Chronograph"
+      ],
+      "event_cluster_id": "20261221-21764f6168eb",
+      "event_first_published_at": "2026-12-21T08:00:11.000Z",
+      "scoring_pending": false,
+      "clustering_pending": false,
+      "topic_reviewed": true
     },
     "https://www.uhrenkosmos.com/minerva-unveiled-comeback-manufaktur-villeret/": {
       "url": "https://www.uhrenkosmos.com/minerva-unveiled-comeback-manufaktur-villeret/",
