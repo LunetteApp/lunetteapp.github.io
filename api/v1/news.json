@@ -1,6 +1,6 @@
 {
-  "content_hash": "0cce57d20b1556434c21bbcf2a087d2d53c70b6452a5a238eb27de46c6aa31af",
-  "last_updated": "2027-01-02T06:47:00.594Z",
+  "content_hash": "4a79255423ed51d3dddeedc86bb89e5f7c3d50726e580273b920a98e57d4bbc8",
+  "last_updated": "2027-01-02T08:46:53.597Z",
   "premium": {
     "links": []
   },
@@ -9,7 +9,7 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 1,
+      "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-02T06:00:29.000Z"
     },
     {
@@ -22,7 +22,7 @@
     {
       "source_name": "Monochrome Watches",
       "lang": "en",
-      "estimated_articles_per_day": 2.5,
+      "estimated_articles_per_day": 2.4,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-01T15:00:01.000Z"
     },
@@ -30,8 +30,8 @@
       "source_name": "aBlogtoWatch",
       "lang": "en",
       "estimated_articles_per_day": 1.8,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2027-01-01T08:01:37.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2027-01-02T08:01:12.000Z"
     },
     {
       "source_name": "Unpolished Watches",
@@ -175,6 +175,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Rudis Sylva Harmonious Oscillator RS23 Gold Watch Hands-On: Dual-Balance Wheel Resonance Through A Geared Connection",
+      "url": "https://www.ablogtowatch.com/rudis-sylva-harmonious-oscillator-rs23-gold-watch-hands-on-dual-balance-wheel-resonance-through-a-geared-connection/",
+      "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Rudis-Sylva-RS23-Gold-HARMONIOUS-OSCILLATOR-watch-13-768x346.jpg",
+      "peek_preview": "This is the first article I’ve written about the Swiss watchmaker Rudis Sylva, but the brand’s innovative regulation system technology is not new, and it’s worth regular discussion and understanding for any fan of horol...",
+      "categories": [
+        "Hands-On"
+      ],
+      "source_name": "aBlogtoWatch",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2027-01-02T08:01:12.000Z",
+      "score_quality": 82,
+      "score_notif": 62,
+      "cluster": "20270102-48e52fc59995",
+      "cluster_main": true
+    },
     {
       "title": "The Watch And The Wearer: André Laban’s Tudor Submariner",
       "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-andre-labans-tudor-submariner/",
@@ -2165,7 +2182,7 @@
       "title": "Rolex Preise 2027: So viel sollen Submariner, GMT-Master II, Daytona und Datejust kosten",
       "url": "https://www.uhrenkosmos.com/rolex-preise-2027-preiserhoehung/",
       "image": "https://www.uhrenkosmos.com/wp-content/uploads/2026/12/rolex-gmt-master-ii-126710blnr-aufmacher.jpg",
-      "peek_preview": "Eine vorab bekannt gewordene Rolex-Preisliste für 2027 sieht bei manchen Stahluhren zweistellige Erhöhungen vor. Die Daytona soll in Deutschland wie in den USA um 13 Prozent teurer werden. Viele Goldmodelle bleiben prei...",
+      "peek_preview": "Seit 1. Januar 2027 gelten bei Rolex neue Preise, mit zweistelligen Erhöhungen bei manchen Stahluhren. Die Daytona ist in Deutschland wie in den USA um 13 Prozent teurer. Viele Goldmodelle bleiben preislich dagegen unve...",
       "categories": [
         "Rolex",
         "Uhrenindustrie",
@@ -2437,21 +2454,6 @@
       "score_quality": 58,
       "score_notif": 34,
       "cluster": "20261221-21764f6168eb",
-      "cluster_main": true
-    },
-    {
-      "title": "ガーミンが衛星通信に対応するGPSウォッチの第3世代「MARQ Gen 3」全6モデルを発売",
-      "url": "https://www.webchronos.net/news/184081/",
-      "image": "https://www.webchronos.net/wp-content/uploads/2026/12/MARQ3_Family_1.webp",
-      "peek_preview": "ガーミンは、最上位のプレミアムGPSウォッチ「MARQ Gen 3」全6モデルを2026年12月下旬から順次発売する。グレード5チタン製ケースにセラミックベゼルを組み合わせて高級感のある外装に仕上げており、LTE通信と衛 […]",
-      "categories": [],
-      "source_name": "webChronos",
-      "lang": "ja",
-      "featured": false,
-      "published_at": "2026-12-24T03:00:49.000Z",
-      "score_quality": 55,
-      "score_notif": 22,
-      "cluster": "20261224-b2d8f9dbc217",
       "cluster_main": true
     }
   ]
