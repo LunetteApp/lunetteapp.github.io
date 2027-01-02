@@ -1,6 +1,6 @@
 {
-  "content_hash": "08d84254279824ab068b05c2151e9dacd018bcd44e038e744523266f746b2b18",
-  "last_updated": "2027-01-02T09:46:20.695Z",
+  "content_hash": "55415b0d11832911a5e55a60bc1fc3c1a059e3c998b38e5268ffa745b06309f1",
+  "last_updated": "2027-01-02T10:46:24.771Z",
   "premium": {
     "links": []
   },
@@ -8,7 +8,7 @@
     {
       "source_name": "Fratello Watches",
       "lang": "en",
-      "estimated_articles_per_day": 3.2,
+      "estimated_articles_per_day": 3.1,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-02T06:00:29.000Z"
     },
@@ -142,8 +142,8 @@
       "source_name": "Uhrenkosmos",
       "lang": "de",
       "estimated_articles_per_day": 1.4,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2027-01-01T20:15:13.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2027-01-02T10:09:54.000Z"
     },
     {
       "source_name": "SaFonaGastroCrono",
@@ -230,7 +230,7 @@
       "score_quality": 50,
       "score_notif": 34,
       "cluster": "20261221-21764f6168eb",
-      "cluster_main": false
+      "cluster_main": true
     },
     {
       "title": "This Parmigiani Fleurier Toric Petite Seconde is a morning you don’t want to sleep in on",
@@ -2437,23 +2437,6 @@
       "score_quality": 36,
       "score_notif": 13,
       "cluster": "20261224-f761257ba552",
-      "cluster_main": true
-    },
-    {
-      "title": "La Mido Multifort TV Chronograph passe à l’orange",
-      "url": "https://www.welovewatches.fr/la-mido-multifort-tv-chronograph-passe-a-lorange.html",
-      "image": "https://www.welovewatches.fr/wp-content/uploads/2026/12/presentation-montre-mido-multifort-tv-chronograph-bleu-nuit-orange.jpg",
-      "peek_preview": "Souvenez-vous : en 2025, Mido ajoutait un chronographe à sa collection Multifort TV, plus de cinquante ans après l'apparition, en 1973, de son fameux boîtier en forme de téléviseur. Le lancement a été plus que...",
-      "categories": [
-        "Actualités des montres"
-      ],
-      "source_name": "Mr Montre",
-      "lang": "fr",
-      "featured": false,
-      "published_at": "2026-12-24T06:30:00.000Z",
-      "score_quality": 58,
-      "score_notif": 34,
-      "cluster": "20261221-21764f6168eb",
       "cluster_main": true
     }
   ]
