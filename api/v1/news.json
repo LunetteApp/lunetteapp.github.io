@@ -1,6 +1,6 @@
 {
-  "content_hash": "57752f74ab64d4b2c49c2a132320c9956cccffa9f832b2cfe852c546d3b4c215",
-  "last_updated": "2027-01-01T21:46:41.701Z",
+  "content_hash": "0cce57d20b1556434c21bbcf2a087d2d53c70b6452a5a238eb27de46c6aa31af",
+  "last_updated": "2027-01-02T06:47:00.594Z",
   "premium": {
     "links": []
   },
@@ -9,8 +9,8 @@
       "source_name": "Fratello Watches",
       "lang": "en",
       "estimated_articles_per_day": 3.2,
-      "new_articles_since_last_update": 0,
-      "latest_article_at": "2027-01-01T14:30:13.000Z"
+      "new_articles_since_last_update": 1,
+      "latest_article_at": "2027-01-02T06:00:29.000Z"
     },
     {
       "source_name": "Worn & Wound",
@@ -85,7 +85,7 @@
     {
       "source_name": "Watch Collecting Lifestyle",
       "lang": "en",
-      "estimated_articles_per_day": 1,
+      "estimated_articles_per_day": 0.9,
       "new_articles_since_last_update": 0,
       "latest_article_at": "2027-01-01T15:02:17.000Z"
     },
@@ -175,6 +175,24 @@
     }
   ],
   "items": [
+    {
+      "title": "The Watch And The Wearer: André Laban’s Tudor Submariner",
+      "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-andre-labans-tudor-submariner/",
+      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Laban-Tudor-sub-cover.jpg",
+      "peek_preview": "With Tudor having just celebrated its 100th anniversary in 2026, there’s no shortage of stories about the brand’s watches on famous wrists. This one belonged to someone most watch fans have never heard of. He was a chem...",
+      "categories": [
+        "People",
+        "Watch Talk"
+      ],
+      "source_name": "Fratello Watches",
+      "lang": "en",
+      "featured": false,
+      "published_at": "2027-01-02T06:00:29.000Z",
+      "score_quality": 66,
+      "score_notif": 28,
+      "cluster": "20270102-a9b89f7a8d6f",
+      "cluster_main": true
+    },
     {
       "title": "Mido Multifort TV Chronograph: Farbfernsehen fürs Handgelenk",
       "url": "https://www.uhrenkosmos.com/mido-multifort-tv-chronograph/",
@@ -1301,24 +1319,6 @@
       "score_quality": 36,
       "score_notif": 24,
       "cluster": "20261229-5e436709be03",
-      "cluster_main": true
-    },
-    {
-      "title": "Hands-On: The Rolex Ref. 5100 “Texano” In 18K Yellow Gold",
-      "url": "https://www.fratellowatches.com/hands-on-rolex-ref-5100-texano/",
-      "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Rolex-5100-Texano-19.jpg",
-      "peek_preview": "These days, I rarely fall for a watch at first sight. But when a collector brought a Rolex ref. 5100 “Texano” to our office, I was smitten — not only because it’s a big chunk of gold but also because of its unusual shap...",
-      "categories": [
-        "Hands-On",
-        "Vintage Watches"
-      ],
-      "source_name": "Fratello Watches",
-      "lang": "en",
-      "featured": false,
-      "published_at": "2026-12-29T12:00:28.000Z",
-      "score_quality": 78,
-      "score_notif": 32,
-      "cluster": "20261229-6f97c37ca395",
       "cluster_main": true
     },
     {
